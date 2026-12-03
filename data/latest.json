@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T08:33:57.805Z",
-  "dataQuality": "stale",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T13:08:48.073Z",
+  "dataQuality": "live",
   "lenses": [
     {
       "lens": "costOfLiving",
       "severity": 2,
       "oneLiner": "Prices You Pay: elevated today. How fast prices are rising — 0.35%.",
-      "narrative": "Prices you pay are still elevated, and they're rising 0.35%. Housing costs are up 0.30%, food costs are up 0.47%, and energy costs are up 0.70%. Gas is $4.08 a gallon, and the change is -0.4%.",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising: 0.35%. Price at the pump: $3.64/gal (-4.3% wk/wk). Housing costs: 0.30%. Food costs: 0.47%. Energy costs: 0.70%.",
       "metrics": [
         {
           "label": "How fast prices are rising",
@@ -16,7 +16,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         },
         {
@@ -35,37 +35,37 @@
           "sourceName": "BLS"
         }
       ],
-      "dataQuality": "stale"
+      "dataQuality": "live"
     },
     {
       "lens": "investments",
-      "severity": 1,
-      "oneLiner": "Your Savings: watch today. The stock market today — 0.84%.",
-      "narrative": "Your savings are in watch mode. The stock market is up 0.84% today. The biggest industry swing is 2.28%, and the long-term borrowing cost is 4.69%.",
+      "severity": 2,
+      "oneLiner": "Your Savings: elevated today. The stock market today — -0.03%.",
+      "narrative": "Your Savings is elevated today. The stock market today: -0.03%. Biggest industry swing: 1.27%. Cost of long-term borrowing: 5.06% (+0.13pt today).",
       "metrics": [
         {
           "label": "The stock market today",
-          "value": "0.84%",
+          "value": "-0.03%",
           "sourceName": "Alpha Vantage (S&P 500)"
         },
         {
           "label": "Biggest industry swing",
-          "value": "2.28%",
+          "value": "1.27%",
           "sourceName": "Alpha Vantage"
         },
         {
           "label": "Cost of long-term borrowing",
-          "value": "4.69% (+0.06pt today)",
+          "value": "5.06% (+0.13pt today)",
           "sourceName": "FRED (DGS10)"
         }
       ],
-      "dataQuality": "stale"
+      "dataQuality": "live"
     },
     {
       "lens": "standardOfLiving",
       "severity": 1,
       "oneLiner": "Jobs & Paychecks: watch today. Jobs picture — -0.10pt unemployment.",
-      "narrative": "Unemployment is at -0.10. Paychecks are keeping up with prices by +0.02. The economy is growing by +1.05.",
+      "narrative": "Jobs & Paychecks is watch today. Jobs picture: -0.10pt unemployment. Are paychecks keeping up with prices?: +0.02pt vs inflation. Is the economy growing?: +1.05% GDP.",
       "metrics": [
         {
           "label": "Jobs picture",
@@ -89,7 +89,7 @@
       "lens": "security",
       "severity": 3,
       "oneLiner": "Safety & Tension: high today. Global tension level — -10.0.",
-      "narrative": "The global tension level is -10.0. The biggest recent earthquake was M7.4. Safety is at a high level.",
+      "narrative": "Safety & Tension is high today. Global tension level: -10.0. Biggest recent earthquake: M7.4.",
       "metrics": [
         {
           "label": "Global tension level",
@@ -106,17 +106,17 @@
     },
     {
       "lens": "dailyRoutine",
-      "severity": 0,
-      "oneLiner": "Everyday Life: calm today. Cost of getting around — -0.4% this week.",
-      "narrative": "The cost of getting around is -0.4% this week. Everyday life is calm right now.",
+      "severity": 1,
+      "oneLiner": "Everyday Life: watch today. Cost of getting around — -4.3% this week.",
+      "narrative": "Everyday Life is watch today. Cost of getting around: -4.3% this week.",
       "metrics": [
         {
           "label": "Cost of getting around",
-          "value": "-0.4% this week",
+          "value": "-4.3% this week",
           "sourceName": "EIA"
         }
       ],
-      "dataQuality": "stale"
+      "dataQuality": "live"
     }
   ],
   "trends": [
@@ -489,56 +489,56 @@
       "unit": "$/gal",
       "points": [
         {
-          "date": "2026-05-11",
-          "value": 4.5
+          "date": "2026-08-31",
+          "value": 4.071
         },
         {
-          "date": "2026-05-18",
-          "value": 4.49
+          "date": "2026-09-07",
+          "value": 4.157
         },
         {
-          "date": "2026-05-25",
-          "value": 4.475
+          "date": "2026-09-14",
+          "value": 4.319
         },
         {
-          "date": "2026-06-01",
-          "value": 4.305
+          "date": "2026-09-21",
+          "value": 4.478
         },
         {
-          "date": "2026-06-08",
-          "value": 4.146
+          "date": "2026-09-28",
+          "value": 4.465
         },
         {
-          "date": "2026-06-15",
-          "value": 4.052
+          "date": "2026-10-05",
+          "value": 4.354
         },
         {
-          "date": "2026-06-22",
-          "value": 3.914
+          "date": "2026-10-12",
+          "value": 4.331
         },
         {
-          "date": "2026-06-29",
-          "value": 3.831
+          "date": "2026-10-19",
+          "value": 4.284
         },
         {
-          "date": "2026-07-06",
-          "value": 3.777
+          "date": "2026-10-26",
+          "value": 4.269
         },
         {
-          "date": "2026-07-13",
-          "value": 3.855
+          "date": "2026-11-02",
+          "value": 4.153
         },
         {
-          "date": "2026-07-20",
-          "value": 4.001
+          "date": "2026-11-09",
+          "value": 3.995
         },
         {
-          "date": "2026-07-27",
-          "value": 4.096
+          "date": "2026-11-16",
+          "value": 3.805
         },
         {
-          "date": "2026-08-03",
-          "value": 4.079
+          "date": "2026-11-23",
+          "value": 3.642
         }
       ]
     },
@@ -548,123 +548,123 @@
       "unit": "index",
       "points": [
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "value": 0
         },
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.63
         },
         {
-          "date": "2026-11-05",
+          "date": "2026-11-06",
           "value": 1.25
         },
         {
-          "date": "2026-11-06",
+          "date": "2026-11-07",
           "value": 1.85
         },
         {
-          "date": "2026-11-07",
+          "date": "2026-11-08",
           "value": 2.41
         },
         {
-          "date": "2026-11-08",
+          "date": "2026-11-09",
           "value": 2.93
         },
         {
-          "date": "2026-11-09",
+          "date": "2026-11-10",
           "value": 3.4
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "value": 3.81
         },
         {
-          "date": "2026-11-11",
+          "date": "2026-11-12",
           "value": 4.17
         },
         {
-          "date": "2026-11-12",
+          "date": "2026-11-13",
           "value": 4.46
         },
         {
-          "date": "2026-11-13",
+          "date": "2026-11-14",
           "value": 4.7
         },
         {
-          "date": "2026-11-14",
+          "date": "2026-11-15",
           "value": 4.88
         },
         {
-          "date": "2026-11-15",
+          "date": "2026-11-16",
           "value": 5.01
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-11-17",
           "value": 5.11
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "value": 5.17
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-11-19",
           "value": 5.21
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-20",
           "value": 5.25
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-21",
           "value": 5.28
         },
         {
-          "date": "2026-11-21",
+          "date": "2026-11-22",
           "value": 5.34
         },
         {
-          "date": "2026-11-22",
+          "date": "2026-11-23",
           "value": 5.42
         },
         {
-          "date": "2026-11-23",
+          "date": "2026-11-24",
           "value": 5.53
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "value": 5.69
         },
         {
-          "date": "2026-11-25",
+          "date": "2026-11-26",
           "value": 5.91
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-11-27",
           "value": 6.18
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-11-28",
           "value": 6.51
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "value": 6.89
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-11-30",
           "value": 7.34
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "value": 7.84
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "value": 8.39
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "value": 10
         }
       ]
@@ -672,400 +672,655 @@
   ],
   "events": [
     {
-      "id": "gdelt-1336014972",
-      "date": "2026-12-02",
-      "title": "HOSPITAL engaged in diplomatic cooperation with SHARAD PAWAR — Mumbai, Maharashtra, India",
-      "description": "Avg tone -1.0, 24 mentions.",
-      "lat": 18.975,
-      "lon": 72.8258,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.ibtimes.co.in/having-tea-pm-modi-treated-crime-supriya-sule-defends-ncp-sp-s-stand-delimitation-bill-908835"
-    },
-    {
-      "id": "gdelt-1336014766",
-      "date": "2026-12-02",
-      "title": "CHINESE coerced ROLLS ROYCE — China",
-      "description": "Avg tone -5.7, 20 mentions.",
-      "lat": 35,
-      "lon": 105,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.dailymail.com/news/article-16338177/LanLans-wild-night-drinking-champagne-3am-rowdy-Chinatown-bar-horror-crash-thrust-international-spotlight.html"
-    },
-    {
-      "id": "gdelt-1336015098",
-      "date": "2026-12-02",
-      "title": "CONGRESS rejected CHINA — Beijing, Beijing, China",
-      "description": "Avg tone -2.9, 20 mentions.",
-      "lat": 39.9289,
-      "lon": 116.388,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.ibtimes.co.in/congress-hearing-huang-denies-knowing-woman-affair-was-china-spy-providing-chips-beijing-908844"
-    },
-    {
-      "id": "gdelt-1336014756",
-      "date": "2026-12-02",
-      "title": "GENEVA made an appeal to UNITED NATIONS — Noakhali, Bangladesh (general), Bangladesh",
-      "description": "Avg tone -10.7, 18 mentions.",
-      "lat": 22.8333,
-      "lon": 90.6667,
+      "id": "gdelt-1336244732",
+      "date": "2026-12-03",
+      "title": "UNITED NATIONS made an appeal to VIENNA — Austria",
+      "description": "Avg tone 0.8, 30 mentions.",
+      "lat": 47.333333,
+      "lon": 13.333333,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 3,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.prokerala.com/news/articles/a1843766.html"
+      "sourceUrl": "https://nationalpost.com/press-releases/globe-newswire/how2cards-by-acxessible-receives-a-zero-project-award-2027/"
     },
     {
-      "id": "gdelt-1336015019",
-      "date": "2026-12-02",
-      "title": "CORK engaged in diplomatic cooperation — Ballincollig, Cork, Ireland",
-      "description": "Avg tone 5.1, 12 mentions.",
-      "lat": 51.8833,
-      "lon": -8.58333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.echolive.ie/corknews/arid-41944716.html"
-    },
-    {
-      "id": "gdelt-1336014542",
-      "date": "2026-11-02",
-      "title": "TAIWAN fought — Taiwan",
-      "description": "Avg tone -5.7, 10 mentions.",
-      "lat": 24,
-      "lon": 121,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868761"
-    },
-    {
-      "id": "gdelt-1336014558",
-      "date": "2026-12-02",
-      "title": "ANGUILLA fought — Anguilla",
-      "description": "Avg tone 2.1, 10 mentions.",
-      "lat": 18.216667,
-      "lon": -63.05,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.virginislandsdailynews.com/wma-reports-fire-at-anguilla-landfill-extinguished/article_6c08e272-8453-4e40-946c-c9ea4182b91a.html"
-    },
-    {
-      "id": "gdelt-1336014559",
-      "date": "2026-12-02",
-      "title": "ARMENIA engaged in diplomatic cooperation — Syunik, Syunik', Armenia",
-      "description": "Avg tone 5.6, 10 mentions.",
-      "lat": 39.2079,
-      "lon": 46.4825,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.panorama.am/en/news/2026/12/02/EIB-Armenia/3174725"
-    },
-    {
-      "id": "gdelt-1336014596",
-      "date": "2026-12-02",
-      "title": "EUROPE engaged in diplomatic cooperation — London, London, City of, United Kingdom",
-      "description": "Avg tone 3.2, 10 mentions.",
-      "lat": 51.5,
-      "lon": -0.116667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.finanznachrichten.de/nachrichten-2026-12/70281173-clickup-appoints-roderick-de-greef-as-emea-sales-leader-004.htm"
-    },
-    {
-      "id": "gdelt-1336014628",
-      "date": "2026-12-02",
-      "title": "NIGERIA expressed intent to cooperate — Lagos, Lagos, Nigeria",
-      "description": "Avg tone 1.2, 10 mentions.",
-      "lat": 6.45306,
-      "lon": 3.39583,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.africanews.com/2026/12/02/nigerias-dangote-shares-jump-around-30-per-cent-after-historic-ipo/"
-    },
-    {
-      "id": "gdelt-1336014631",
-      "date": "2026-12-02",
-      "title": "WEST BANK assaulted — Roman Catholic, West Bank (general), West Bank",
-      "description": "Avg tone -7.6, 10 mentions.",
-      "lat": 31.8573,
-      "lon": 35.4564,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -9,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.jpost.com/israel-news/defense-news/article-916811"
-    },
-    {
-      "id": "gdelt-1336014659",
-      "date": "2026-12-02",
-      "title": "UNITED ARAB EMIRATES engaged in material cooperation — United Arab Emirates",
-      "description": "Avg tone -7.6, 10 mentions.",
-      "lat": 24,
-      "lon": 54,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 6.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.freepressjournal.in/business/crude-oil-prices-steady-after-nearly-5-surge-as-hormuz-tanker-attacks-raise-supply-concerns"
-    },
-    {
-      "id": "gdelt-1336014660",
-      "date": "2026-12-02",
-      "title": "UNITED ARAB EMIRATES rejected — United Arab Emirates",
-      "description": "Avg tone -7.6, 10 mentions.",
-      "lat": 24,
-      "lon": 54,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.freepressjournal.in/business/crude-oil-prices-steady-after-nearly-5-surge-as-hormuz-tanker-attacks-raise-supply-concerns"
-    },
-    {
-      "id": "gdelt-1336014733",
-      "date": "2026-12-02",
-      "title": "BUSINESS expressed intent to cooperate with SCOTLAND — Inverness, Highland, United Kingdom",
-      "description": "Avg tone 3.1, 10 mentions.",
-      "lat": 57.4667,
-      "lon": -4.23333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.inverness-courier.co.uk/news/430-small-businesses-would-be-eligible-for-business-rates-ex-451469/"
-    },
-    {
-      "id": "gdelt-1336014762",
-      "date": "2026-12-02",
-      "title": "CHINA engaged in material cooperation with STATE OWNED — China",
-      "description": "Avg tone -7.6, 10 mentions.",
+      "id": "gdelt-1336244330",
+      "date": "2026-12-03",
+      "title": "CHINA reduced relations with CHINESE — China",
+      "description": "Avg tone -2.9, 24 mentions.",
       "lat": 35,
       "lon": 105,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 6.4,
+      "goldstein": -8,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.freepressjournal.in/business/crude-oil-prices-steady-after-nearly-5-surge-as-hormuz-tanker-attacks-raise-supply-concerns"
+      "sourceUrl": "https://www.gulfcoastnewsnow.com/article/lawmakers-concerned-nvidia-ceo-national-security-risk/74597583"
     },
     {
-      "id": "gdelt-1336014791",
-      "date": "2026-12-02",
-      "title": "POLICE coerced KOCHI — Kerala, Kerala, India",
-      "description": "Avg tone -9.3, 10 mentions.",
-      "lat": 10,
-      "lon": 76.5,
+      "id": "gdelt-1336244185",
+      "date": "2026-12-03",
+      "title": "SOMALIA reduced relations — Garowe, Nugaal, Somalia",
+      "description": "Avg tone -6.5, 20 mentions.",
+      "lat": 8.40536,
+      "lon": 48.4845,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": -5,
+      "goldstein": -8,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.prokerala.com/news/articles/a1843785.html"
+      "sourceUrl": "https://www.garoweonline.com/en/news/somalia/us-warns-against-weakening-arms-embargo-on-al-shabaab-in-somalia"
     },
     {
-      "id": "gdelt-1336014832",
-      "date": "2026-12-02",
-      "title": "GERMAN coerced — France",
-      "description": "Avg tone 0.6, 10 mentions.",
-      "lat": 46,
-      "lon": 2,
+      "id": "gdelt-1336244756",
+      "date": "2026-12-03",
+      "title": "MUMBAI yielded — Mumbai, Maharashtra, India",
+      "description": "Avg tone -0.7, 16 mentions.",
+      "lat": 18.975,
+      "lon": 72.8258,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": -9.2,
+      "goldstein": 5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.finanznachrichten.de/nachrichten-2026-12/70281171-totalenergies-se-germany-totalenergies-strengthens-its-integrated-power-business-with-the-acquisition-of-enerparc-s-solar-assets-004.htm"
+      "sourceUrl": "https://www.nyoooz.com/mumbai/court-acquits-rajendra-chabukswar-in-case-over-two-rs-20-2026-12-03"
     },
     {
-      "id": "gdelt-1336014856",
-      "date": "2026-12-02",
-      "title": "ALGERIAN assaulted BRITISH — United Kingdom",
-      "description": "Avg tone -6.9, 10 mentions.",
-      "lat": 54,
-      "lon": -4,
+      "id": "gdelt-1336244668",
+      "date": "2026-12-03",
+      "title": "PRESIDENT engaged in diplomatic cooperation with OMAN — Oman",
+      "description": "Avg tone 11.0, 15 mentions.",
+      "lat": 21,
+      "lon": 57,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": -9,
+      "goldstein": 3.4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.dailymail.com/news/article-16338359/Two-Algerians-teenage-British-tourist-rape-hell-posing-taxi-drivers-Benidorm-jailed.html"
+      "sourceUrl": "https://timesofoman.com/article/179893-ambassador-of-oman-presents-credentials-to-president-of-angola"
     },
     {
-      "id": "gdelt-1336014887",
-      "date": "2026-12-02",
-      "title": "CHAMPAGNE coerced — China",
-      "description": "Avg tone -5.7, 10 mentions.",
-      "lat": 35,
-      "lon": 105,
+      "id": "gdelt-1336245289",
+      "date": "2026-12-03",
+      "title": "DAMASCUS fought SYRIA — Riyadh, Ar Riya?, Saudi Arabia",
+      "description": "Avg tone -6.8, 14 mentions.",
+      "lat": 24.6408,
+      "lon": 46.7728,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": -5,
+      "goldstein": -10,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.dailymail.com/news/article-16338177/LanLans-wild-night-drinking-champagne-3am-rowdy-Chinatown-bar-horror-crash-thrust-international-spotlight.html"
+      "sourceUrl": "http://www.dailyadvance.com/news/world/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/article_efc8b58b-6cd0-5825-873d-703c0a0cca61.html"
     },
     {
-      "id": "gdelt-1336014901",
-      "date": "2026-12-02",
-      "title": "WALES threatened — Bridgend, Bridgend, United Kingdom",
-      "description": "Avg tone -7.4, 10 mentions.",
-      "lat": 51.5058,
-      "lon": -3.57722,
+      "id": "gdelt-1336244183",
+      "date": "2026-12-03",
+      "title": "SOMALIA threatened — Garowe, Nugaal, Somalia",
+      "description": "Avg tone -6.5, 12 mentions.",
+      "lat": 8.40536,
+      "lon": 48.4845,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": -4.4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://metro.co.uk/2026/12/02/disrupted-travel-routes-revealed-90-flood-alerts-warnings-issued-across-uk-29831737/"
+      "sourceUrl": "https://www.garoweonline.com/en/news/somalia/us-warns-against-weakening-arms-embargo-on-al-shabaab-in-somalia"
     },
     {
-      "id": "gdelt-1336014903",
-      "date": "2026-12-02",
-      "title": "SCOTLAND expressed intent to cooperate with BUSINESS — Inverness, Highland, United Kingdom",
-      "description": "Avg tone 3.1, 10 mentions.",
-      "lat": 57.4667,
-      "lon": -4.23333,
+      "id": "gdelt-1336244087",
+      "date": "2025-12-03",
+      "title": "COMPANY expressed intent to cooperate with UNITED KINGDOM — County Durham, Durham, United Kingdom",
+      "description": "Avg tone 0.0, 10 mentions.",
+      "lat": 54.6667,
+      "lon": -1.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5.2,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://econotimes.com/Amazon-Names-New-UK-Country-Manager-as-Boumphrey-Steps-Down-1782930"
+    },
+    {
+      "id": "gdelt-1336244159",
+      "date": "2026-12-03",
+      "title": "ISRAEL engaged in material cooperation — Israel",
+      "description": "Avg tone -6.8, 10 mentions.",
+      "lat": 31.5,
+      "lon": 34.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.bankingnews.gr/diethni/articles/914720/whoever-allies-with-the-arab-parties-to-bring-down-netanyahu-is-a-traitor-to-israel-fierce-attack-by-smotrich-on-eisenkot"
+    },
+    {
+      "id": "gdelt-1336244164",
+      "date": "2026-12-03",
+      "title": "JAPAN engaged in diplomatic cooperation — Tokyo, Tokyo, Japan",
+      "description": "Avg tone 3.6, 10 mentions.",
+      "lat": 35.685,
+      "lon": 139.751,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://jp.ibtimes.com/cisco-japan-signs-watt-bit-pact-university-tokyo-105375"
+    },
+    {
+      "id": "gdelt-1336244203",
+      "date": "2026-12-03",
+      "title": "LUSAKA held consultations — Lusaka, Lusaka, Zambia",
+      "description": "Avg tone 4.6, 10 mentions.",
+      "lat": -15.4167,
+      "lon": 28.2833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.comesa.int/comesa-policy-organs-meetings-open-in-lusaka/"
+    },
+    {
+      "id": "gdelt-1336244206",
+      "date": "2026-12-03",
+      "title": "AFRICA made an appeal — Somalia",
+      "description": "Avg tone -8.4, 10 mentions.",
+      "lat": 6,
+      "lon": 48,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.globalissues.org/news/2026/12/02/44744"
+    },
+    {
+      "id": "gdelt-1336244207",
+      "date": "2026-12-03",
+      "title": "AFRICA yielded — Pretoria, Gauteng, South Africa",
+      "description": "Avg tone 3.8, 10 mentions.",
+      "lat": -25.7069,
+      "lon": 28.2294,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.africa-newsroom.com/press/home-affairs-releases-map-illustrating-423-increase-in-smart-identification-card-id-card-service"
+    },
+    {
+      "id": "gdelt-1336244208",
+      "date": "2026-12-03",
+      "title": "AFRICA yielded — Kinshasa, Kinshasa, Democratic Republic Of The Congo",
+      "description": "Avg tone 1.8, 10 mentions.",
+      "lat": -4.32972,
+      "lon": 15.315,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.africa-newsroom.com/press/positive-masculinity-and-the-fight-against-genderbased-violence-gbv-a-day-of-awarenessraising-for-the-armed-forces-of-the-democratic-republic-of-the-congo-fardc-in-kinshasa"
+    },
+    {
+      "id": "gdelt-1336244210",
+      "date": "2026-12-03",
+      "title": "AFRICA held consultations with GOVERNMENT — Johannesburg, Gauteng, South Africa",
+      "description": "Avg tone -2.6, 10 mentions.",
+      "lat": -26.2,
+      "lon": 28.0833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.straitstimes.com/world/south-africas-ramaphosa-says-ball-is-in-das-court-on-future-of-coalition"
+    },
+    {
+      "id": "gdelt-1336244212",
+      "date": "2026-12-03",
+      "title": "AFRICA yielded to MINIST FOR FOREIGN — Japan",
+      "description": "Avg tone 3.0, 10 mentions.",
+      "lat": 36,
+      "lon": 138,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.africa-newsroom.com/press/meeting-between-parliamentary-viceminister-for-foreign-affairs-ozora-and-hon-maj-gen-otafiire-minister-of-water-and-environment-of-the-republic-of-uganda"
+    },
+    {
+      "id": "gdelt-1336244215",
+      "date": "2026-12-03",
+      "title": "AFRICA yielded to PAN AFRICAN PARLIAMENT — Addis Ababa, (ET10), Ethiopia",
+      "description": "Avg tone 2.8, 10 mentions.",
+      "lat": 9.03333,
+      "lon": 38.7,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.africa-newsroom.com/press/panafrican-parliament-and-alliance-for-food-sovereignty-in-africa-afsa-to-bring-farmers-and-communities-voices-into-food-policy"
+    },
+    {
+      "id": "gdelt-1336244216",
+      "date": "2026-12-03",
+      "title": "AFRICA yielded to UNITED NATIONS — Abuja, Abuja Federal Capital Territory, Nigeria",
+      "description": "Avg tone 4.2, 10 mentions.",
+      "lat": 9.08333,
+      "lon": 7.53333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.africa-newsroom.com/press/the-united-nations-un-deputy-secretarygeneral-pays-courtesy-visit-to-economic-community-of-west-african-states-ecowas-commission-president-reaffirms-commitment-to-stronger-unecowas-cooperation"
+    },
+    {
+      "id": "gdelt-1336244217",
+      "date": "2026-12-03",
+      "title": "AFRICA yielded to UNITED NATIONS — Unity State, Wilayat al Wahda, South Sudan",
+      "description": "Avg tone -3.3, 10 mentions.",
+      "lat": 8.65,
+      "lon": 29.85,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.africa-newsroom.com/press/united-nations-mission-in-south-sudan-unmiss-helps-strengthen-protection-efforts-for-displaced-families"
+    },
+    {
+      "id": "gdelt-1336244218",
+      "date": "2026-12-03",
+      "title": "AFRICA made an appeal to JOURNALIST — Lagos, Lagos, Nigeria",
+      "description": "Avg tone -8.3, 10 mentions.",
+      "lat": 6.45306,
+      "lon": 3.39583,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://punchng.com/rhodes-vivour-condemns-soyombo-ojukwus-detention-demands-immediate-release/"
+    },
+    {
+      "id": "gdelt-1336244220",
+      "date": "2026-12-03",
+      "title": "AFRICA yielded to UNITED STATES — United States",
+      "description": "Avg tone 2.4, 10 mentions.",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.africa-newsroom.com/press/the-united-states-mobilizes-exchange-alumni-to-expand-trade-among-cote-divoire-mali-burkina-faso-and-guinea"
+    },
+    {
+      "id": "gdelt-1336244243",
+      "date": "2026-12-03",
+      "title": "BURKINA FASO held consultations with GOVERNMENT — Burkina Faso",
+      "description": "Avg tone 2.4, 10 mentions.",
+      "lat": 13,
+      "lon": -2,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.africa-newsroom.com/press/the-united-states-mobilizes-exchange-alumni-to-expand-trade-among-cote-divoire-mali-burkina-faso-and-guinea"
+    },
+    {
+      "id": "gdelt-1336244269",
+      "date": "2026-12-03",
+      "title": "COMPANY expressed intent to cooperate with VANCOUVER — California, United States",
+      "description": "Avg tone 5.3, 10 mentions.",
+      "lat": 36.17,
+      "lon": -119.746,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.inverness-courier.co.uk/news/430-small-businesses-would-be-eligible-for-business-rates-ex-451469/"
+      "sourceUrl": "https://www.finanznachrichten.de/nachrichten-2026-12/70296294-kapa-gold-inc-kapa-gold-announces-option-agreement-on-the-telbear-copper-silver-gold-project-northern-california-296.htm"
     },
     {
-      "id": "gdelt-1336015023",
-      "date": "2026-12-02",
-      "title": "IRAN engaged in material cooperation with OIL TANKER — Saudi Arabia",
-      "description": "Avg tone -7.6, 10 mentions.",
-      "lat": 25,
-      "lon": 45,
+      "id": "gdelt-1336244280",
+      "date": "2026-12-03",
+      "title": "BANK expressed intent to cooperate with ATTICA — Malta",
+      "description": "Avg tone 4.5, 10 mentions.",
+      "lat": 35.916667,
+      "lon": 14.433333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.bankingnews.gr/trapezika-nea/articles/914738/surprises-ahead-from-credia-bank-180-million-euros-in-profits-20-billion-in-assets-and-a-dividend-in-2028%20title="
+    },
+    {
+      "id": "gdelt-1336244284",
+      "date": "2026-12-03",
+      "title": "AIRLINE expressed intent to cooperate with ISRAEL — Ben Gurion, HaMerkaz, Israel",
+      "description": "Avg tone -3.0, 10 mentions.",
+      "lat": 32.0114,
+      "lon": 34.8867,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.straitstimes.com/world/middle-east/flydubai-resumes-flights-to-israel-halted-after-september-pilot-crash-attempt"
+    },
+    {
+      "id": "gdelt-1336244291",
+      "date": "2026-12-03",
+      "title": "COMPANY engaged in diplomatic cooperation with PERU — Silver City, Idaho, United States",
+      "description": "Avg tone 2.5, 10 mentions.",
+      "lat": 43.0168,
+      "lon": -116.733,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.finanznachrichten.de/nachrichten-2026-12/70296293-excellon-resources-inc-excellon-closes-stream-amendment-and-reports-warrant-exercises-296.htm"
+    },
+    {
+      "id": "gdelt-1336244308",
+      "date": "2026-12-03",
+      "title": "CANADA yielded — Canada",
+      "description": "Avg tone 0.0, 10 mentions.",
+      "lat": 60,
+      "lon": -96,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://nationalpost.com/opinion/bring-cannabis-edibles-under-cfia-oversight/"
+    },
+    {
+      "id": "gdelt-1336244337",
+      "date": "2026-12-03",
+      "title": "CANTON engaged in diplomatic cooperation with JAPANESE — Japan",
+      "description": "Avg tone 1.5, 10 mentions.",
+      "lat": 36,
+      "lon": 138,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://jp.ibtimes.com/nomura-research-institute-digital-asset-sign-canton-network-pact-tokenized-assets-105369"
+    },
+    {
+      "id": "gdelt-1336244431",
+      "date": "2026-12-03",
+      "title": "HUNTER yielded to SCOTLAND — Loch Ness, Highland, United Kingdom",
+      "description": "Avg tone -1.4, 10 mentions.",
+      "lat": 57.3,
+      "lon": -4.45,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://2.boredpanda.com/beavers-return-to-loch-ness-after-500-years/"
+    },
+    {
+      "id": "gdelt-1336244492",
+      "date": "2026-12-03",
+      "title": "SCHOOL engaged in diplomatic cooperation with HARYANA — London, London, City of, United Kingdom",
+      "description": "Avg tone 1.3, 10 mentions.",
+      "lat": 51.5,
+      "lon": -0.116667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nyoooz.com/gurugram/gedu-plans-800-crore-investment-as-queen-elizabeths-school-2026-12-03"
+    },
+    {
+      "id": "gdelt-1336244520",
+      "date": "2026-12-03",
+      "title": "EUROPE engaged in material cooperation — India",
+      "description": "Avg tone 0.8, 10 mentions.",
+      "lat": 20,
+      "lon": 77,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 6.4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.freepressjournal.in/business/crude-oil-prices-steady-after-nearly-5-surge-as-hormuz-tanker-attacks-raise-supply-concerns"
+      "sourceUrl": "https://discoverestevan.com/articles/turning-flax-straw-into-global-products"
     },
     {
-      "id": "gdelt-1336015156",
-      "date": "2026-12-02",
-      "title": "ROLLS ROYCE assaulted CHAMPAGNE — China",
-      "description": "Avg tone -5.7, 10 mentions.",
-      "lat": 35,
-      "lon": 105,
+      "id": "gdelt-1336244529",
+      "date": "2026-12-03",
+      "title": "FINNISH engaged in diplomatic cooperation with MALDIVE — Helsinki, Eteläuomen Läi, Finland",
+      "description": "Avg tone 4.9, 10 mentions.",
+      "lat": 60.1756,
+      "lon": 24.9342,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": -9.5,
+      "goldstein": 3.4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.dailymail.com/news/article-16338177/LanLans-wild-night-drinking-champagne-3am-rowdy-Chinatown-bar-horror-crash-thrust-international-spotlight.html"
+      "sourceUrl": "https://divernet.com/scuba-news/health-safety/death/finnish-divers-honoured-for-maldives-cave-recovery/"
     },
     {
-      "id": "gdelt-1336015160",
-      "date": "2026-12-02",
-      "title": "NETFLIX issued a demand to ITALY — Italy",
-      "description": "Avg tone 0.4, 10 mentions.",
-      "lat": 42.833333,
-      "lon": 12.833333,
+      "id": "gdelt-1336244612",
+      "date": "2026-12-03",
+      "title": "GOVERNMENT held consultations with AFRICA — Johannesburg, Gauteng, South Africa",
+      "description": "Avg tone -2.6, 10 mentions.",
+      "lat": -26.2,
+      "lon": 28.0833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.straitstimes.com/world/south-africas-ramaphosa-says-ball-is-in-das-court-on-future-of-coalition"
+    },
+    {
+      "id": "gdelt-1336244754",
+      "date": "2026-12-03",
+      "title": "RAJASTHAN provided aid — Jaipur, Rajasthan, India",
+      "description": "Avg tone 3.5, 10 mentions.",
+      "lat": 26.9167,
+      "lon": 75.8167,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nyoooz.com/jaipur/funding-dispute-holds-up-final-approval-for-jaipurs-northern-2026-12-03"
+    },
+    {
+      "id": "gdelt-1336244755",
+      "date": "2026-12-03",
+      "title": "RAJASTHAN provided aid — Jaipur, Rajasthan, India",
+      "description": "Avg tone 3.5, 10 mentions.",
+      "lat": 26.9167,
+      "lon": 75.8167,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nyoooz.com/jaipur/funding-dispute-holds-up-final-approval-for-jaipurs-northern-2026-12-03"
+    },
+    {
+      "id": "gdelt-1336244763",
+      "date": "2026-12-03",
+      "title": "HARYANA engaged in diplomatic cooperation with SCHOOL — London, London, City of, United Kingdom",
+      "description": "Avg tone 1.3, 10 mentions.",
+      "lat": 51.5,
+      "lon": -0.116667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nyoooz.com/gurugram/gedu-plans-800-crore-investment-as-queen-elizabeths-school-2026-12-03"
+    },
+    {
+      "id": "gdelt-1336244836",
+      "date": "2026-12-03",
+      "title": "ISRAEL engaged in material cooperation — Israel",
+      "description": "Avg tone -6.8, 10 mentions.",
+      "lat": 31.5,
+      "lon": 34.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.bankingnews.gr/diethni/articles/914720/whoever-allies-with-the-arab-parties-to-bring-down-netanyahu-is-a-traitor-to-israel-fierce-attack-by-smotrich-on-eisenkot"
+    },
+    {
+      "id": "gdelt-1336244877",
+      "date": "2026-12-03",
+      "title": "JAPAN engaged in diplomatic cooperation — Tokyo, Tokyo, Japan",
+      "description": "Avg tone 3.6, 10 mentions.",
+      "lat": 35.685,
+      "lon": 139.751,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://jp.ibtimes.com/cisco-japan-signs-watt-bit-pact-university-tokyo-105375"
+    },
+    {
+      "id": "gdelt-1336244889",
+      "date": "2026-12-03",
+      "title": "TOHOKU engaged in diplomatic cooperation with TOHOKU — Tohoku, Japan (general), Japan",
+      "description": "Avg tone 4.1, 10 mentions.",
+      "lat": 39,
+      "lon": 141,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://jp.ibtimes.com/mitsui-fudosan-joins-tohoku-university-nationwide-semiconductor-pact-105391"
+    },
+    {
+      "id": "gdelt-1336244903",
+      "date": "2026-12-03",
+      "title": "TOHOKU engaged in diplomatic cooperation with TOHOKU — Tohoku, Japan (general), Japan",
+      "description": "Avg tone 4.1, 10 mentions.",
+      "lat": 39,
+      "lon": 141,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://jp.ibtimes.com/mitsui-fudosan-joins-tohoku-university-nationwide-semiconductor-pact-105391"
+    },
+    {
+      "id": "gdelt-1336244939",
+      "date": "2026-12-03",
+      "title": "APPEALS COURT yielded to SOUTH KOREA — Seoul, Soul-t'ukpyolsi, South Korea",
+      "description": "Avg tone 2.0, 10 mentions.",
+      "lat": 37.5664,
+      "lon": 127,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.hurriyetdailynews.com/south-korean-top-court-upholds-ex-first-ladys-sentence-230115"
+    },
+    {
+      "id": "gdelt-1336245072",
+      "date": "2026-12-03",
+      "title": "COLONEL engaged in diplomatic cooperation with ECOWAS — Ahmadu, Borno, Nigeria",
+      "description": "Avg tone 0.9, 10 mentions.",
+      "lat": 10.4892,
+      "lon": 12.1675,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://punchng.com/full-list-army-promotes-45-brigadier-generals-53-colonels/"
+    },
+    {
+      "id": "gdelt-1336245162",
+      "date": "2026-12-03",
+      "title": "MUSCAT coerced PHILIPPINE — Philippines",
+      "description": "Avg tone 3.3, 10 mentions.",
+      "lat": 13,
+      "lon": 122,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": -5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.ynetnews.com/culture/article/sjml1htyql"
+      "sourceUrl": "https://timesofoman.com/article/179898-oman-philippines-hold-sixth-session-of-political-consultations"
     },
     {
-      "id": "gdelt-1336015174",
-      "date": "2026-12-02",
-      "title": "NIGERIA issued a demand — Nigeria",
-      "description": "Avg tone -6.0, 10 mentions.",
-      "lat": 10,
-      "lon": 8,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.opinionnigeria.com/the-imperative-for-tolerance-among-nigerians-by-ike-willie-nwobu/"
-    },
-    {
-      "id": "gdelt-1336015212",
-      "date": "2026-12-02",
-      "title": "LAHORE expressed intent to cooperate — Lahore, Punjab, Pakistan",
-      "description": "Avg tone -1.2, 10 mentions.",
-      "lat": 31.5497,
-      "lon": 74.3436,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://dnd.com.pk/dr-qurratulaen-liaqat-to-discuss-human-machine-entanglements-in-pakistani-fiction-at-urise-2027/330942/"
-    },
-    {
-      "id": "gdelt-1336015232",
-      "date": "2026-12-02",
+      "id": "gdelt-1336245178",
+      "date": "2026-12-03",
       "title": "POLAND exhibited military posturing toward UKRAINE — Poland",
-      "description": "Avg tone -2.8, 10 mentions.",
+      "description": "Avg tone -4.7, 10 mentions.",
       "lat": 52,
       "lon": 20,
       "severity": 3,
@@ -1074,13 +1329,13 @@
       ],
       "goldstein": -7.2,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/02/poland-urges-nato-to-consider-destroying-russian-missiles-and-drones-before-they-land-in-europe"
+      "sourceUrl": "https://naharnet.com/stories/en/324148-poland-urges-nato-to-destroy-russian-missiles-and-drones-before-they-land-in-europe"
     },
     {
-      "id": "gdelt-1336015233",
-      "date": "2026-12-02",
+      "id": "gdelt-1336245179",
+      "date": "2026-12-03",
       "title": "POLAND exhibited military posturing toward UKRAINE — Kyiv, Kyyiv, Misto, Ukraine",
-      "description": "Avg tone -2.8, 10 mentions.",
+      "description": "Avg tone -4.7, 10 mentions.",
       "lat": 50.4333,
       "lon": 30.5167,
       "severity": 3,
@@ -1089,337 +1344,82 @@
       ],
       "goldstein": -7.2,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/02/poland-urges-nato-to-consider-destroying-russian-missiles-and-drones-before-they-land-in-europe"
+      "sourceUrl": "https://naharnet.com/stories/en/324148-poland-urges-nato-to-destroy-russian-missiles-and-drones-before-they-land-in-europe"
     },
     {
-      "id": "gdelt-1336015247",
-      "date": "2026-12-02",
-      "title": "PALESTINIAN expressed intent to cooperate — Jerusalem, Israel (general), Israel",
-      "description": "Avg tone 0.4, 10 mentions.",
-      "lat": 31.7667,
-      "lon": 35.2333,
+      "id": "gdelt-1336245229",
+      "date": "2026-12-03",
+      "title": "RUSSIA threatened UKRAINE — Kyiv, Kyyiv, Misto, Ukraine",
+      "description": "Avg tone -7.0, 10 mentions.",
+      "lat": 50.4333,
+      "lon": 30.5167,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 4,
+      "goldstein": -7,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.i24news.tv/en/news/middle-east/palestinian-territories/artc-unesco-recognizes-ka-ak-al-quds-or-jerusalem-bagel-as-palestinian-cultural-heritage"
+      "sourceUrl": "https://naharnet.com/stories/en/324124-russia-fires-drones-at-ukraine-as-zelensky-warns-of-possible-ballistic-missile-attack"
     },
     {
-      "id": "gdelt-1336015275",
-      "date": "2026-12-02",
-      "title": "SINGAPORE rejected — Singapore",
-      "description": "Avg tone -0.4, 10 mentions.",
-      "lat": 1.366667,
-      "lon": 103.8,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.straitstimes.com/business/mizuho-froze-some-commodity-financing-after-radiant-world-fallout-source-and-documents-say"
-    },
-    {
-      "id": "gdelt-1336014706",
-      "date": "2026-12-02",
-      "title": "BULGARIA expressed intent to cooperate with ROMANIA — Cotroceni, Romania (general), Romania",
-      "description": "Avg tone 2.3, 8 mentions.",
-      "lat": 44.7833,
-      "lon": 24.9,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.stiripesurse.ro/republic-of-bulgaria-president-iliana-iotova-to-pay-official-visit-to-romania-on-wednesday-1_3941397"
-    },
-    {
-      "id": "gdelt-1336014886",
-      "date": "2026-12-02",
-      "title": "EUROPE provided aid to ARMENIA — Syunik, Syunik', Armenia",
-      "description": "Avg tone 5.6, 8 mentions.",
-      "lat": 39.2079,
-      "lon": 46.4825,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.panorama.am/en/news/2026/12/02/EIB-Armenia/3174725"
-    },
-    {
-      "id": "gdelt-1336014952",
-      "date": "2026-12-02",
-      "title": "KINGDOM engaged in diplomatic cooperation with SAUDI ARABIA — Makkah, Makkah, Saudi Arabia",
-      "description": "Avg tone 5.3, 8 mentions.",
-      "lat": 21.4267,
-      "lon": 39.8261,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 8,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://tradearabia.com:443/News/490760/IHG-signs-236-room-voco-hotel-in-Madinah/TTN"
-    },
-    {
-      "id": "gdelt-1336015024",
-      "date": "2026-12-02",
-      "title": "TEHRAN fought NAVAL — Gilan, Kerman, Iran",
-      "description": "Avg tone -2.1, 8 mentions.",
-      "lat": 28.7055,
-      "lon": 56.6823,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -9.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://ksevradio.com/cargo-ship-carrying-russian-corn-sinks-off-irans-caspian-port-of-anzali-15-crew-missing/"
-    },
-    {
-      "id": "gdelt-1336015216",
-      "date": "2026-12-02",
-      "title": "PAKISTAN engaged in diplomatic cooperation with RESIDENTS — Jammu, Jammu and Kashmir, India",
-      "description": "Avg tone -4.7, 8 mentions.",
-      "lat": 32.7333,
-      "lon": 74.8667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.prokerala.com/news/articles/a1843774.html"
-    },
-    {
-      "id": "gdelt-1336015273",
-      "date": "2026-12-02",
-      "title": "SAUDI ARABIA engaged in diplomatic cooperation with KINGDOM — Jeddah, Makkah, Saudi Arabia",
-      "description": "Avg tone 5.3, 8 mentions.",
-      "lat": 21.5169,
-      "lon": 39.2192,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 8,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://tradearabia.com:443/News/490760/IHG-signs-236-room-voco-hotel-in-Madinah/TTN"
-    },
-    {
-      "id": "gdelt-1336015139",
-      "date": "2026-12-02",
-      "title": "MANAGING EDITOR made an appeal to JORDAN — Jordan",
-      "description": "Avg tone 2.9, 7 mentions.",
-      "lat": 31,
-      "lon": 36,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://dailytrojan.com/2026/12/02/toranj-offers-tasty-chicken-and-a-rice-time/"
-    },
-    {
-      "id": "gdelt-1336014614",
-      "date": "2026-12-02",
-      "title": "KOCHI coerced — Bangladesh",
-      "description": "Avg tone -9.3, 6 mentions.",
-      "lat": 24,
-      "lon": 90,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.prokerala.com/news/articles/a1843785.html"
-    },
-    {
-      "id": "gdelt-1336014890",
-      "date": "2026-12-02",
-      "title": "FRENCH engaged in diplomatic cooperation with MICROSOFT — Nebraska, United States",
-      "description": "Avg tone 4.8, 6 mentions.",
-      "lat": 41.1289,
-      "lon": -98.2883,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.ibtimes.co.in/warren-buffett-net-worth-how-much-wealth-did-oracle-omaha-leave-behind-after-his-death-908848"
-    },
-    {
-      "id": "gdelt-1336014942",
-      "date": "2026-12-02",
-      "title": "FOREIGN AFFAIRS MINIST expressed intent to cooperate with NATO — Helsinki, Eteläuomen Läi, Finland",
-      "description": "Avg tone 1.9, 6 mentions.",
-      "lat": 60.1756,
-      "lon": 24.9342,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.stiripesurse.ro/formin-neculaescu-to-attend-nato-and-osce-ministerial-meetings_3941406"
-    },
-    {
-      "id": "gdelt-1336015001",
-      "date": "2026-12-02",
-      "title": "ASSAM coerced — Bangladesh",
-      "description": "Avg tone -4.8, 6 mentions.",
-      "lat": 24,
-      "lon": 90,
+      "id": "gdelt-1336245230",
+      "date": "2026-12-03",
+      "title": "RUSSIAN coerced UKRAINE — Kyiv, Kyyiv, Misto, Ukraine",
+      "description": "Avg tone -6.7, 10 mentions.",
+      "lat": 50.4333,
+      "lon": 30.5167,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": -9.2,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.prokerala.com/news/articles/a1843782.html"
+      "sourceUrl": "https://naharnet.com/stories/en/324135-uk-summons-top-russian-diplomat-after-kyiv-shrapnel-hit"
     },
     {
-      "id": "gdelt-1336015100",
-      "date": "2026-12-02",
-      "title": "CONGRESS fought HARYANA — Haryana, Haryana, India",
-      "description": "Avg tone -6.6, 6 mentions.",
-      "lat": 29.6161,
-      "lon": 76.9806,
+      "id": "gdelt-1336245232",
+      "date": "2026-12-03",
+      "title": "RUSSIA fought UKRAINE — Odesa, Odes'ka Oblast, Ukraine",
+      "description": "Avg tone -7.0, 10 mentions.",
+      "lat": 46.4639,
+      "lon": 30.7386,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": -10,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.straitstimes.com/asia/south-asia/indias-congress-party-leader-shot-dead-at-tea-stall-in-northern-haryana-state"
+      "sourceUrl": "https://naharnet.com/stories/en/324124-russia-fires-drones-at-ukraine-as-zelensky-warns-of-possible-ballistic-missile-attack"
     },
     {
-      "id": "gdelt-1336015173",
-      "date": "2026-12-02",
-      "title": "NIGERIA expressed intent to cooperate — Lamu, Kohgiluyeh va Buyer A?mad, Iran",
-      "description": "Avg tone 1.2, 6 mentions.",
-      "lat": 31.1123,
-      "lon": 50.8575,
+      "id": "gdelt-1336245400",
+      "date": "2026-12-03",
+      "title": "AMERICAN expressed intent to cooperate with FINNISH — Finland",
+      "description": "Avg tone 6.5, 10 mentions.",
+      "lat": 64,
+      "lon": 26,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.africanews.com/2026/12/02/nigerias-dangote-shares-jump-around-30-per-cent-after-historic-ipo/"
+      "sourceUrl": "https://www.kbear102.com/2026/12/03/hancock-continues-long-established-tradition-of-celebrating-finlands-independence/"
     },
     {
-      "id": "gdelt-1336015227",
-      "date": "2026-12-02",
-      "title": "POLAND fought EUROPE — Dubna, Kaluzhskaya Oblast', Russia",
-      "description": "Avg tone -2.8, 6 mentions.",
-      "lat": 53.7902,
-      "lon": 35.4671,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/02/poland-urges-nato-to-consider-destroying-russian-missiles-and-drones-before-they-land-in-europe"
-    },
-    {
-      "id": "gdelt-1336015229",
-      "date": "2026-12-02",
-      "title": "POLAND made an appeal to NATO — Dubna, Kaluzhskaya Oblast', Russia",
-      "description": "Avg tone -2.8, 6 mentions.",
-      "lat": 53.7902,
-      "lon": 35.4671,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.winnipegfreepress.com/world/2026/12/02/poland-urges-nato-to-consider-destroying-russian-missiles-and-drones-before-they-land-in-europe"
-    },
-    {
-      "id": "gdelt-1336015240",
-      "date": "2026-12-02",
-      "title": "NORTH KOREA engaged in diplomatic cooperation with CHINA — Pyongyang, P'yongyang-si, North Korea",
-      "description": "Avg tone 3.1, 6 mentions.",
-      "lat": 39.0194,
-      "lon": 125.755,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-push-closer-tied-trade/articleshow/136358346.cms"
-    },
-    {
-      "id": "gdelt-1336015313",
-      "date": "2026-12-02",
-      "title": "TAIWANESE engaged in diplomatic cooperation with JAPAN — Tokyo, Tokyo, Japan",
-      "description": "Avg tone 5.2, 6 mentions.",
-      "lat": 35.685,
-      "lon": 139.751,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://focustaiwan.tw:443/politics/202612020013"
-    },
-    {
-      "id": "gdelt-1336014835",
-      "date": "2026-12-02",
-      "title": "GERMANY engaged in diplomatic cooperation with PARIS — Leuna, Sachsen-Anhalt, Germany",
-      "description": "Avg tone 0.6, 5 mentions.",
-      "lat": 51.3167,
-      "lon": 12.0167,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 8,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.finanznachrichten.de/nachrichten-2026-12/70281171-totalenergies-se-germany-totalenergies-strengthens-its-integrated-power-business-with-the-acquisition-of-enerparc-s-solar-assets-004.htm"
-    },
-    {
-      "id": "gdelt-1336014888",
-      "date": "2026-12-02",
-      "title": "PARIS engaged in diplomatic cooperation with GERMANY — Leuna, Sachsen-Anhalt, Germany",
-      "description": "Avg tone 0.6, 5 mentions.",
-      "lat": 51.3167,
-      "lon": 12.0167,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 8,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.finanznachrichten.de/nachrichten-2026-12/70281171-totalenergies-se-germany-totalenergies-strengthens-its-integrated-power-business-with-the-acquisition-of-enerparc-s-solar-assets-004.htm"
-    },
-    {
-      "id": "gdelt-1336014907",
-      "date": "2026-12-02",
-      "title": "LONDON reduced relations with RUSSIA — Kremlin, Moskva, Russia",
-      "description": "Avg tone -5.2, 5 mentions.",
-      "lat": 55.7522,
-      "lon": 37.6156,
+      "id": "gdelt-1336245481",
+      "date": "2026-12-03",
+      "title": "US TREASURY reduced relations with PAKISTANI — Islamabad, Islamabad, Pakistan",
+      "description": "Avg tone -2.9, 10 mentions.",
+      "lat": 33.7,
+      "lon": 73.1667,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": -8,
       "sourceName": "GDELT",
-      "sourceUrl": "https://ksevradio.com/uk-targets-russias-space-ambitions-with-new-round-of-sanctions/"
+      "sourceUrl": "https://en.dailypakistan.com.pk/03-Dec-2026/are-ubls-pakistan-operations-protected-from-the-proposed-us-restrictions-targeting-uae-branches"
     },
     {
       "id": "aka2026xvdqji",
@@ -1733,23 +1733,23 @@
   "sectors": [
     {
       "sector": "Energy",
-      "pctChange": 1.3983
+      "pctChange": 0.8718
     },
     {
       "sector": "Technology",
-      "pctChange": 2.2799
+      "pctChange": -0.888
     },
     {
       "sector": "Agriculture",
-      "pctChange": 0.8689
+      "pctChange": -0.2622
     },
     {
       "sector": "Defense",
-      "pctChange": 1.3204
+      "pctChange": 0.8041
     },
     {
       "sector": "Consumer Goods",
-      "pctChange": -0.7565
+      "pctChange": 1.2704
     }
   ],
   "metroReadings": [
@@ -1758,7 +1758,7 @@
       "metroName": "New York",
       "severity": 3,
       "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 0.60% since last month.",
-      "narrative": "Prices You Pay is high today. How fast prices are rising here: 0.60% since last month. Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 0.60% since last month. Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1767,7 +1767,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1778,7 +1778,7 @@
       "metroName": "Los Angeles",
       "severity": 3,
       "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 0.62% since last month.",
-      "narrative": "Prices You Pay is high today. How fast prices are rising here: 0.62% since last month. Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 0.62% since last month. Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1787,7 +1787,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1798,7 +1798,7 @@
       "metroName": "Chicago",
       "severity": 2,
       "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.31% since last month.",
-      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.31% since last month. Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.31% since last month. Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1807,7 +1807,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1818,7 +1818,7 @@
       "metroName": "Houston",
       "severity": 3,
       "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 1.26% since last published reading (2 months ago).",
-      "narrative": "Prices You Pay is high today. How fast prices are rising here: 1.26% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 1.26% since last published reading (2 months ago). Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1827,7 +1827,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1838,7 +1838,7 @@
       "metroName": "Miami",
       "severity": 2,
       "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.63% since last published reading (2 months ago).",
-      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.63% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.63% since last published reading (2 months ago). Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1847,7 +1847,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1858,7 +1858,7 @@
       "metroName": "Dallas",
       "severity": 2,
       "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.69% since last published reading (2 months ago).",
-      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.69% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.69% since last published reading (2 months ago). Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1867,7 +1867,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1878,7 +1878,7 @@
       "metroName": "San Francisco Bay Area",
       "severity": 1,
       "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — 0.46% since last published reading (2 months ago).",
-      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.46% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.46% since last published reading (2 months ago). Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1887,7 +1887,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1896,9 +1896,9 @@
     {
       "metroId": "seattle",
       "metroName": "Seattle",
-      "severity": 0,
-      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — -0.19% since last published reading (2 months ago).",
-      "narrative": "Prices You Pay is calm today. How fast prices are rising here: -0.19% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — -0.19% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: -0.19% since last published reading (2 months ago). Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1907,7 +1907,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1918,7 +1918,7 @@
       "metroName": "Boston",
       "severity": 2,
       "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.80% since last published reading (2 months ago).",
-      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.80% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.80% since last published reading (2 months ago). Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1927,7 +1927,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1938,7 +1938,7 @@
       "metroName": "Denver",
       "severity": 3,
       "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 1.21% since last published reading (2 months ago).",
-      "narrative": "Prices You Pay is high today. How fast prices are rising here: 1.21% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 1.21% since last published reading (2 months ago). Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1947,7 +1947,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1958,7 +1958,7 @@
       "metroName": "Washington",
       "severity": 2,
       "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.90% since last published reading (2 months ago).",
-      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.90% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.90% since last published reading (2 months ago). Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1967,7 +1967,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
@@ -1976,9 +1976,9 @@
     {
       "metroId": "atlanta",
       "metroName": "Atlanta",
-      "severity": 0,
-      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — 0.10% since last published reading (2 months ago).",
-      "narrative": "Prices You Pay is calm today. How fast prices are rising here: 0.10% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — 0.10% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.10% since last published reading (2 months ago). Price at the pump: $3.64/gal (-4.3% wk/wk).",
       "metrics": [
         {
           "label": "How fast prices are rising here",
@@ -1987,7 +1987,7 @@
         },
         {
           "label": "Price at the pump",
-          "value": "$4.08/gal (-0.4% wk/wk)",
+          "value": "$3.64/gal (-4.3% wk/wk)",
           "sourceName": "EIA"
         }
       ],
