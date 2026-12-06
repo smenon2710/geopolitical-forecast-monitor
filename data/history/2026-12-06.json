@@ -1,0 +1,2025 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T19:04:26.680Z",
+  "dataQuality": "live",
+  "lenses": [
+    {
+      "lens": "costOfLiving",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising — 0.35%.",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising: 0.35%. Price at the pump: $3.50/gal (-3.8% wk/wk). Housing costs: 0.30%. Food costs: 0.47%. Energy costs: 0.70%.",
+      "metrics": [
+        {
+          "label": "How fast prices are rising",
+          "value": "0.35%",
+          "sourceName": "FRED (CPIAUCSL)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        },
+        {
+          "label": "Housing costs",
+          "value": "0.30%",
+          "sourceName": "BLS"
+        },
+        {
+          "label": "Food costs",
+          "value": "0.47%",
+          "sourceName": "BLS"
+        },
+        {
+          "label": "Energy costs",
+          "value": "0.70%",
+          "sourceName": "BLS"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "lens": "investments",
+      "severity": 2,
+      "oneLiner": "Your Savings: elevated today. The stock market today — -1.50%.",
+      "narrative": "Your Savings is elevated today. The stock market today: -1.50%. Biggest industry swing: 3.76%. Cost of long-term borrowing: 5.08% (+0.01pt today).",
+      "metrics": [
+        {
+          "label": "The stock market today",
+          "value": "-1.50%",
+          "sourceName": "Alpha Vantage (S&P 500)"
+        },
+        {
+          "label": "Biggest industry swing",
+          "value": "3.76%",
+          "sourceName": "Alpha Vantage"
+        },
+        {
+          "label": "Cost of long-term borrowing",
+          "value": "5.08% (+0.01pt today)",
+          "sourceName": "FRED (DGS10)"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "lens": "standardOfLiving",
+      "severity": 0,
+      "oneLiner": "Jobs & Paychecks: calm today. Jobs picture — -0.10pt unemployment.",
+      "narrative": "Jobs & Paychecks is calm today. Jobs picture: -0.10pt unemployment. Are paychecks keeping up with prices?: +0.02pt vs inflation. Is the economy growing?: +1.05% GDP.",
+      "metrics": [
+        {
+          "label": "Jobs picture",
+          "value": "-0.10pt unemployment",
+          "sourceName": "FRED (UNRATE)"
+        },
+        {
+          "label": "Are paychecks keeping up with prices?",
+          "value": "+0.02pt vs inflation",
+          "sourceName": "FRED (wages vs CPI)"
+        },
+        {
+          "label": "Is the economy growing?",
+          "value": "+1.05% GDP",
+          "sourceName": "FRED (GDPC1)"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "lens": "security",
+      "severity": 3,
+      "oneLiner": "Safety & Tension: high today. Global tension level — -10.0.",
+      "narrative": "Safety & Tension is high today. Global tension level: -10.0. Biggest recent earthquake: M7.4.",
+      "metrics": [
+        {
+          "label": "Global tension level",
+          "value": "-10.0",
+          "sourceName": "GDELT (Goldstein scale, -10 tense to +10 cooperative)"
+        },
+        {
+          "label": "Biggest recent earthquake",
+          "value": "M7.4",
+          "sourceName": "USGS"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "lens": "dailyRoutine",
+      "severity": 1,
+      "oneLiner": "Everyday Life: watch today. Cost of getting around — -3.8% this week.",
+      "narrative": "Everyday Life is watch today. Cost of getting around: -3.8% this week.",
+      "metrics": [
+        {
+          "label": "Cost of getting around",
+          "value": "-3.8% this week",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    }
+  ],
+  "trends": [
+    {
+      "id": "cpi",
+      "label": "Price Level",
+      "unit": "index",
+      "points": [
+        {
+          "date": "2019-05-01",
+          "value": 255.296
+        },
+        {
+          "date": "2019-06-01",
+          "value": 255.213
+        },
+        {
+          "date": "2019-07-01",
+          "value": 255.802
+        },
+        {
+          "date": "2019-08-01",
+          "value": 256.036
+        },
+        {
+          "date": "2019-09-01",
+          "value": 256.43
+        },
+        {
+          "date": "2019-10-01",
+          "value": 257.155
+        },
+        {
+          "date": "2019-11-01",
+          "value": 257.879
+        },
+        {
+          "date": "2019-12-01",
+          "value": 258.63
+        },
+        {
+          "date": "2020-01-01",
+          "value": 259.127
+        },
+        {
+          "date": "2020-02-01",
+          "value": 259.25
+        },
+        {
+          "date": "2020-03-01",
+          "value": 258.076
+        },
+        {
+          "date": "2020-04-01",
+          "value": 256.032
+        },
+        {
+          "date": "2020-05-01",
+          "value": 255.802
+        },
+        {
+          "date": "2020-06-01",
+          "value": 257.042
+        },
+        {
+          "date": "2020-07-01",
+          "value": 258.352
+        },
+        {
+          "date": "2020-08-01",
+          "value": 259.316
+        },
+        {
+          "date": "2020-09-01",
+          "value": 259.997
+        },
+        {
+          "date": "2020-10-01",
+          "value": 260.319
+        },
+        {
+          "date": "2020-11-01",
+          "value": 260.911
+        },
+        {
+          "date": "2020-12-01",
+          "value": 262.045
+        },
+        {
+          "date": "2021-01-01",
+          "value": 262.687
+        },
+        {
+          "date": "2021-02-01",
+          "value": 263.579
+        },
+        {
+          "date": "2021-03-01",
+          "value": 264.961
+        },
+        {
+          "date": "2021-04-01",
+          "value": 266.614
+        },
+        {
+          "date": "2021-05-01",
+          "value": 268.383
+        },
+        {
+          "date": "2021-06-01",
+          "value": 270.654
+        },
+        {
+          "date": "2021-07-01",
+          "value": 271.903
+        },
+        {
+          "date": "2021-08-01",
+          "value": 272.676
+        },
+        {
+          "date": "2021-09-01",
+          "value": 273.91
+        },
+        {
+          "date": "2021-10-01",
+          "value": 276.55
+        },
+        {
+          "date": "2021-11-01",
+          "value": 278.919
+        },
+        {
+          "date": "2021-12-01",
+          "value": 280.845
+        },
+        {
+          "date": "2022-01-01",
+          "value": 282.543
+        },
+        {
+          "date": "2022-02-01",
+          "value": 284.5
+        },
+        {
+          "date": "2022-03-01",
+          "value": 287.674
+        },
+        {
+          "date": "2022-04-01",
+          "value": 288.561
+        },
+        {
+          "date": "2022-05-01",
+          "value": 291.298
+        },
+        {
+          "date": "2022-06-01",
+          "value": 294.957
+        },
+        {
+          "date": "2022-07-01",
+          "value": 294.913
+        },
+        {
+          "date": "2022-08-01",
+          "value": 295.097
+        },
+        {
+          "date": "2022-09-01",
+          "value": 296.349
+        },
+        {
+          "date": "2022-10-01",
+          "value": 298.007
+        },
+        {
+          "date": "2022-11-01",
+          "value": 298.786
+        },
+        {
+          "date": "2022-12-01",
+          "value": 298.832
+        },
+        {
+          "date": "2023-01-01",
+          "value": 300.42
+        },
+        {
+          "date": "2023-02-01",
+          "value": 301.45
+        },
+        {
+          "date": "2023-03-01",
+          "value": 301.821
+        },
+        {
+          "date": "2023-04-01",
+          "value": 302.845
+        },
+        {
+          "date": "2023-05-01",
+          "value": 303.334
+        },
+        {
+          "date": "2023-06-01",
+          "value": 304.014
+        },
+        {
+          "date": "2023-07-01",
+          "value": 304.609
+        },
+        {
+          "date": "2023-08-01",
+          "value": 306.082
+        },
+        {
+          "date": "2023-09-01",
+          "value": 307.276
+        },
+        {
+          "date": "2023-10-01",
+          "value": 307.696
+        },
+        {
+          "date": "2023-11-01",
+          "value": 308.148
+        },
+        {
+          "date": "2023-12-01",
+          "value": 308.741
+        },
+        {
+          "date": "2024-01-01",
+          "value": 309.698
+        },
+        {
+          "date": "2024-02-01",
+          "value": 310.967
+        },
+        {
+          "date": "2024-03-01",
+          "value": 312.345
+        },
+        {
+          "date": "2024-04-01",
+          "value": 313.023
+        },
+        {
+          "date": "2024-05-01",
+          "value": 313.175
+        },
+        {
+          "date": "2024-06-01",
+          "value": 313.044
+        },
+        {
+          "date": "2024-07-01",
+          "value": 313.569
+        },
+        {
+          "date": "2024-08-01",
+          "value": 314.062
+        },
+        {
+          "date": "2024-09-01",
+          "value": 314.732
+        },
+        {
+          "date": "2024-10-01",
+          "value": 315.631
+        },
+        {
+          "date": "2024-11-01",
+          "value": 316.528
+        },
+        {
+          "date": "2024-12-01",
+          "value": 317.604
+        },
+        {
+          "date": "2025-01-01",
+          "value": 318.961
+        },
+        {
+          "date": "2025-02-01",
+          "value": 319.679
+        },
+        {
+          "date": "2025-03-01",
+          "value": 319.785
+        },
+        {
+          "date": "2025-04-01",
+          "value": 320.302
+        },
+        {
+          "date": "2025-05-01",
+          "value": 320.62
+        },
+        {
+          "date": "2025-06-01",
+          "value": 321.435
+        },
+        {
+          "date": "2025-07-01",
+          "value": 322.169
+        },
+        {
+          "date": "2025-08-01",
+          "value": 323.291
+        },
+        {
+          "date": "2025-09-01",
+          "value": 324.245
+        },
+        {
+          "date": "2025-11-01",
+          "value": 325.063
+        },
+        {
+          "date": "2025-12-01",
+          "value": 326.031
+        },
+        {
+          "date": "2026-01-01",
+          "value": 326.588
+        },
+        {
+          "date": "2026-02-01",
+          "value": 327.46
+        },
+        {
+          "date": "2026-03-01",
+          "value": 330.293
+        },
+        {
+          "date": "2026-04-01",
+          "value": 332.407
+        },
+        {
+          "date": "2026-05-01",
+          "value": 333.979
+        },
+        {
+          "date": "2026-06-01",
+          "value": 332.568
+        },
+        {
+          "date": "2026-07-01",
+          "value": 332.813
+        },
+        {
+          "date": "2026-08-01",
+          "value": 334.131
+        },
+        {
+          "date": "2026-09-01",
+          "value": 336.298
+        },
+        {
+          "date": "2026-10-01",
+          "value": 337.476
+        }
+      ]
+    },
+    {
+      "id": "gas",
+      "label": "Gas Price",
+      "unit": "$/gal",
+      "points": [
+        {
+          "date": "2026-09-07",
+          "value": 4.157
+        },
+        {
+          "date": "2026-09-14",
+          "value": 4.319
+        },
+        {
+          "date": "2026-09-21",
+          "value": 4.478
+        },
+        {
+          "date": "2026-09-28",
+          "value": 4.465
+        },
+        {
+          "date": "2026-10-05",
+          "value": 4.354
+        },
+        {
+          "date": "2026-10-12",
+          "value": 4.331
+        },
+        {
+          "date": "2026-10-19",
+          "value": 4.284
+        },
+        {
+          "date": "2026-10-26",
+          "value": 4.269
+        },
+        {
+          "date": "2026-11-02",
+          "value": 4.153
+        },
+        {
+          "date": "2026-11-09",
+          "value": 3.995
+        },
+        {
+          "date": "2026-11-16",
+          "value": 3.805
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.642
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.505
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "label": "Global Tension",
+      "unit": "index",
+      "points": [
+        {
+          "date": "2026-11-07",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0.63
+        },
+        {
+          "date": "2026-11-09",
+          "value": 1.25
+        },
+        {
+          "date": "2026-11-10",
+          "value": 1.85
+        },
+        {
+          "date": "2026-11-11",
+          "value": 2.41
+        },
+        {
+          "date": "2026-11-12",
+          "value": 2.93
+        },
+        {
+          "date": "2026-11-13",
+          "value": 3.4
+        },
+        {
+          "date": "2026-11-14",
+          "value": 3.81
+        },
+        {
+          "date": "2026-11-15",
+          "value": 4.17
+        },
+        {
+          "date": "2026-11-16",
+          "value": 4.46
+        },
+        {
+          "date": "2026-11-17",
+          "value": 4.7
+        },
+        {
+          "date": "2026-11-18",
+          "value": 4.88
+        },
+        {
+          "date": "2026-11-19",
+          "value": 5.01
+        },
+        {
+          "date": "2026-11-20",
+          "value": 5.11
+        },
+        {
+          "date": "2026-11-21",
+          "value": 5.17
+        },
+        {
+          "date": "2026-11-22",
+          "value": 5.21
+        },
+        {
+          "date": "2026-11-23",
+          "value": 5.25
+        },
+        {
+          "date": "2026-11-24",
+          "value": 5.28
+        },
+        {
+          "date": "2026-11-25",
+          "value": 5.34
+        },
+        {
+          "date": "2026-11-26",
+          "value": 5.42
+        },
+        {
+          "date": "2026-11-27",
+          "value": 5.53
+        },
+        {
+          "date": "2026-11-28",
+          "value": 5.69
+        },
+        {
+          "date": "2026-11-29",
+          "value": 5.91
+        },
+        {
+          "date": "2026-11-30",
+          "value": 6.18
+        },
+        {
+          "date": "2026-12-01",
+          "value": 6.51
+        },
+        {
+          "date": "2026-12-02",
+          "value": 6.89
+        },
+        {
+          "date": "2026-12-03",
+          "value": 7.34
+        },
+        {
+          "date": "2026-12-04",
+          "value": 7.84
+        },
+        {
+          "date": "2026-12-05",
+          "value": 8.39
+        },
+        {
+          "date": "2026-12-06",
+          "value": 10
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "gdelt-1336720220",
+      "date": "2026-12-06",
+      "title": "DALIAN engaged in diplomatic cooperation — Dalian, Liaoning, China",
+      "description": "Avg tone 2.4, 20 mentions.",
+      "lat": 38.9122,
+      "lon": 121.602,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://tradearabia.com:443/News/490898/Shanfari-and-Partners-signs-MoU-with-China%E2%80%99s-DHME/IND"
+    },
+    {
+      "id": "gdelt-1336720245",
+      "date": "2026-12-06",
+      "title": "UNITED KINGDOM fought — United Kingdom",
+      "description": "Avg tone 3.8, 20 mentions.",
+      "lat": 54,
+      "lon": -4,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nbr.co.nz/your-business/holiday-recordss-vinyl-only-record-label-pushes-into-the-uk/"
+    },
+    {
+      "id": "gdelt-1336720372",
+      "date": "2026-12-06",
+      "title": "DALIAN engaged in diplomatic cooperation — Dalian, Liaoning, China",
+      "description": "Avg tone 2.4, 20 mentions.",
+      "lat": 38.9122,
+      "lon": 121.602,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://tradearabia.com:443/News/490898/Shanfari-and-Partners-signs-MoU-with-China%E2%80%99s-DHME/IND"
+    },
+    {
+      "id": "gdelt-1336720349",
+      "date": "2026-12-06",
+      "title": "BANGLADESH issued a demand to GOVERNMENT — Bangladesh",
+      "description": "Avg tone -4.9, 10 mentions.",
+      "lat": 24,
+      "lon": 90,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.cinaradio.com/2026/12/06/india-rejects-bangladesh-politicians-claims-over-chittagong-hill-unrest/"
+    },
+    {
+      "id": "gdelt-1336720350",
+      "date": "2026-12-06",
+      "title": "BANGLADESH protested against GOVERNMENT — Bangladesh",
+      "description": "Avg tone -4.9, 10 mentions.",
+      "lat": 24,
+      "lon": 90,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -6.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.cinaradio.com/2026/12/06/india-rejects-bangladesh-politicians-claims-over-chittagong-hill-unrest/"
+    },
+    {
+      "id": "gdelt-1336720354",
+      "date": "2026-12-06",
+      "title": "BANGLADESH coerced — Bangladesh",
+      "description": "Avg tone -3.5, 10 mentions.",
+      "lat": 24,
+      "lon": 90,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://bdnews24.com/business/6igp8cld4b"
+    },
+    {
+      "id": "gdelt-1336720355",
+      "date": "2026-12-06",
+      "title": "BANGLADESH assaulted RANGAMATI — Bandarban, Chittagong, Bangladesh",
+      "description": "Avg tone -4.8, 10 mentions.",
+      "lat": 22.1965,
+      "lon": 92.2262,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://bdnews24.com/bangladesh/1rgyuj6k38"
+    },
+    {
+      "id": "gdelt-1336720356",
+      "date": "2026-12-06",
+      "title": "BANGLADESH held consultations with BORDER GUARD — Bandarban, Chittagong, Bangladesh",
+      "description": "Avg tone -4.8, 10 mentions.",
+      "lat": 22.1965,
+      "lon": 92.2262,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://bdnews24.com/bangladesh/1rgyuj6k38"
+    },
+    {
+      "id": "gdelt-1336720357",
+      "date": "2026-12-06",
+      "title": "BANGLADESH provided aid to BORDER GUARD — Bandarban, Chittagong, Bangladesh",
+      "description": "Avg tone -4.8, 10 mentions.",
+      "lat": 22.1965,
+      "lon": 92.2262,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://bdnews24.com/bangladesh/1rgyuj6k38"
+    },
+    {
+      "id": "gdelt-1336720420",
+      "date": "2026-12-06",
+      "title": "MUNICH fought MANCHESTER — Barcelona, Comunidad Autonoma de Cataluna, Spain",
+      "description": "Avg tone -0.3, 10 mentions.",
+      "lat": 41.3833,
+      "lon": 2.18333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.caughtoffside.com/2026/12/06/phil-foden-transfer-requested-by-bayern-munich/"
+    },
+    {
+      "id": "gdelt-1336720476",
+      "date": "2026-12-06",
+      "title": "UNITED KINGDOM fought — United Kingdom",
+      "description": "Avg tone 3.8, 10 mentions.",
+      "lat": 54,
+      "lon": -4,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nbr.co.nz/your-business/holiday-recordss-vinyl-only-record-label-pushes-into-the-uk/"
+    },
+    {
+      "id": "gdelt-1336720485",
+      "date": "2026-12-06",
+      "title": "SCOT engaged in diplomatic cooperation with CREATIVITY — Kirkwall, Orkney Islands, United Kingdom",
+      "description": "Avg tone 9.3, 10 mentions.",
+      "lat": 58.9667,
+      "lon": -2.95,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://orcadian.co.uk/inspiring-teacher-inducted-into-scottish-traditional-music-hall-of-fame/"
+    },
+    {
+      "id": "gdelt-1336720564",
+      "date": "2026-12-06",
+      "title": "MINISTRY expressed intent to cooperate with UGANDA — Uganda",
+      "description": "Avg tone 5.2, 10 mentions.",
+      "lat": 2,
+      "lon": 33,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.ugandaonline.net/news/2026-12-06--uganda-s-ambassador-to-egypt-sam-ssebuliba-male-passes-away--fe3680ed9507/"
+    },
+    {
+      "id": "gdelt-1336720586",
+      "date": "2026-12-06",
+      "title": "INDONESIA provided aid — Bulacan, Camarines Norte, Philippines",
+      "description": "Avg tone 0.5, 10 mentions.",
+      "lat": 14.222,
+      "lon": 122.907,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.philstar.com/business/2026/12/07/2575008/vena-mgen-invest-p15-billion-battery-storage"
+    },
+    {
+      "id": "gdelt-1336720665",
+      "date": "2026-12-06",
+      "title": "HIGH COURT made an appeal to BANGLADESH — Bangladesh",
+      "description": "Avg tone -0.7, 10 mentions.",
+      "lat": 24,
+      "lon": 90,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://bdnews24.com/bangladesh/ly1b9rw8sl"
+    },
+    {
+      "id": "gdelt-1336720846",
+      "date": "2026-12-06",
+      "title": "POLITICIAN issued a demand to CHINA — Xinjiang, Jiangxi, China",
+      "description": "Avg tone -6.0, 10 mentions.",
+      "lat": 27.7481,
+      "lon": 116.274,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://weeklyblitz.net/2026/12/07/capitol-hills-china-obsession-exposes-a-dangerous-deficit-of-knowledge/"
+    },
+    {
+      "id": "gdelt-1336720867",
+      "date": "2026-12-06",
+      "title": "SAUDI fought — Riyadh, Ar Riya?, Saudi Arabia",
+      "description": "Avg tone -9.2, 10 mentions.",
+      "lat": 24.6408,
+      "lon": 46.7728,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.israelnationalnews.com/news/437989"
+    },
+    {
+      "id": "gdelt-1336720868",
+      "date": "2026-12-06",
+      "title": "SAUDI fought — Jazan, Jizan, Saudi Arabia",
+      "description": "Avg tone -9.2, 10 mentions.",
+      "lat": 16.8892,
+      "lon": 42.5511,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.israelnationalnews.com/news/437989"
+    },
+    {
+      "id": "gdelt-1336720885",
+      "date": "2026-12-06",
+      "title": "JUBA engaged in diplomatic cooperation — Sudan",
+      "description": "Avg tone 0.5, 10 mentions.",
+      "lat": 16,
+      "lon": 30,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.radiotamazuj.org/en/news/article/ssanu-elects-new-leaders-ahead-of-2027-elections"
+    },
+    {
+      "id": "gdelt-1336720893",
+      "date": "2026-12-06",
+      "title": "UGANDA rejected — Uganda",
+      "description": "Avg tone 5.2, 10 mentions.",
+      "lat": 2,
+      "lon": 33,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.ugandaonline.net/news/2026-12-06--uganda-s-ambassador-to-egypt-sam-ssebuliba-male-passes-away--fe3680ed9507/"
+    },
+    {
+      "id": "gdelt-1336720894",
+      "date": "2026-12-06",
+      "title": "UGANDA expressed intent to cooperate with MINISTRY — Uganda",
+      "description": "Avg tone 5.2, 10 mentions.",
+      "lat": 2,
+      "lon": 33,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.ugandaonline.net/news/2026-12-06--uganda-s-ambassador-to-egypt-sam-ssebuliba-male-passes-away--fe3680ed9507/"
+    },
+    {
+      "id": "gdelt-1336720268",
+      "date": "2026-12-06",
+      "title": "NEW ZEALAND expressed intent to cooperate — New Zealand",
+      "description": "Avg tone 2.7, 8 mentions.",
+      "lat": -42,
+      "lon": 174,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nbr.co.nz/market-outlook/convergence-of-central-bank-calls-take-centre-stage/"
+    },
+    {
+      "id": "gdelt-1336720269",
+      "date": "2026-12-06",
+      "title": "PAKISTANI made a public statement about — Balochistan, Balochistan, Pakistan",
+      "description": "Avg tone 0.6, 8 mentions.",
+      "lat": 28.4785,
+      "lon": 65.6436,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://dunyanews.tv/en/Pakistan/986818-quetta-corps-commander-visits-reko-diq-following-terror-attack"
+    },
+    {
+      "id": "gdelt-1336720309",
+      "date": "2026-12-06",
+      "title": "MURRAY rejected — United States",
+      "description": "Avg tone 0.6, 8 mentions.",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.mentalfloss.com/literature/books/books-people-regency-era-were-reading"
+    },
+    {
+      "id": "gdelt-1336720486",
+      "date": "2026-12-06",
+      "title": "LONDON exhibited military posturing toward RUSSIA — London, London, City of, United Kingdom",
+      "description": "Avg tone -4.3, 8 mentions.",
+      "lat": 51.5,
+      "lon": -0.116667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -7.2,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://weeklyblitz.net/2026/12/07/europe-and-london-preparing-for-war-with-russia-by-2030/"
+    },
+    {
+      "id": "gdelt-1336720795",
+      "date": "2026-12-06",
+      "title": "NEW ZEALAND expressed intent to cooperate — New Zealand",
+      "description": "Avg tone 2.7, 8 mentions.",
+      "lat": -42,
+      "lon": 174,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nbr.co.nz/market-outlook/convergence-of-central-bank-calls-take-centre-stage/"
+    },
+    {
+      "id": "gdelt-1336720871",
+      "date": "2026-12-06",
+      "title": "SAUDI made an appeal to EMPLOYEE — Sanaa, Sana', Yemen",
+      "description": "Avg tone -9.2, 8 mentions.",
+      "lat": 15.3547,
+      "lon": 44.2067,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.israelnationalnews.com/news/437989"
+    },
+    {
+      "id": "gdelt-1336720886",
+      "date": "2026-12-06",
+      "title": "SYRIAN assaulted — Lebanon",
+      "description": "Avg tone -3.1, 8 mentions.",
+      "lat": 33.833333,
+      "lon": 35.833333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.fairobserver.com/region/middle_east_north_africa/lebanons-sovereignty-test-who-holds-the-weapons/"
+    },
+    {
+      "id": "gdelt-1336721089",
+      "date": "2026-12-06",
+      "title": "REUTERS engaged in material cooperation with MOSCOW — Moscow, Moskva, Russia",
+      "description": "Avg tone 0.0, 8 mentions.",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://whbl.com/2026/12/06/us-registered-government-plane-lands-in-moscow-without-announced-visit-flight-data-show/"
+    },
+    {
+      "id": "gdelt-1336720453",
+      "date": "2026-12-06",
+      "title": "EGYPTIAN coerced AUTHORITIES — Ministry Of Education, Al Qahirah, Egypt",
+      "description": "Avg tone -2.5, 6 mentions.",
+      "lat": 30.0364,
+      "lon": 31.235,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.arabtimesonline.com/news/kuwait-school-closed-since-2020-turns-into-hiding-place-for-5-egyptian-expats/"
+    },
+    {
+      "id": "gdelt-1336720641",
+      "date": "2026-12-06",
+      "title": "ISRAELI engaged in diplomatic cooperation — United States",
+      "description": "Avg tone 2.2, 6 mentions.",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.israelnationalnews.com/news/437990"
+    },
+    {
+      "id": "gdelt-1336720659",
+      "date": "2026-12-06",
+      "title": "JAPAN engaged in material cooperation with GAZA — Japan",
+      "description": "Avg tone 0.2, 6 mentions.",
+      "lat": 36,
+      "lon": 138,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://english.wafa.ps/Pages/Details/177613"
+    },
+    {
+      "id": "gdelt-1336720660",
+      "date": "2026-12-06",
+      "title": "JAPAN provided aid to GAZA — Japan",
+      "description": "Avg tone 0.2, 6 mentions.",
+      "lat": 36,
+      "lon": 138,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://english.wafa.ps/Pages/Details/177613"
+    },
+    {
+      "id": "gdelt-1336720843",
+      "date": "2026-12-06",
+      "title": "GAZA held consultations with HAMAS — Gaza, Israel (general), Israel",
+      "description": "Avg tone -2.6, 6 mentions.",
+      "lat": 31.4167,
+      "lon": 34.3333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://dailycaller.com/2026/12/06/what-we-know-us-led-gaza-force/"
+    },
+    {
+      "id": "gdelt-1336720884",
+      "date": "2026-12-06",
+      "title": "SEPARATIST MILITANT fought PAKISTANI — Townsville, Queensland, Australia",
+      "description": "Avg tone -5.7, 6 mentions.",
+      "lat": -19.2664,
+      "lon": 146.806,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://home.nzcity.co.nz/news/article.aspx?id=459324"
+    },
+    {
+      "id": "gdelt-1336720932",
+      "date": "2026-12-06",
+      "title": "UKRAINIAN engaged in diplomatic cooperation with LONDON — London, London, City of, United Kingdom",
+      "description": "Avg tone 0.5, 6 mentions.",
+      "lat": 51.5,
+      "lon": -0.116667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://english.aawsat.com/world/5349781-zelensky-uk-visit-aimed-%E2%80%98strengthening%E2%80%99-cooperation"
+    },
+    {
+      "id": "gdelt-1336720935",
+      "date": "2026-12-06",
+      "title": "UKRAINIAN expressed intent to cooperate with UKRAINIAN — Moscow, Moskva, Russia",
+      "description": "Avg tone 0.5, 6 mentions.",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://english.aawsat.com/world/5349781-zelensky-uk-visit-aimed-%E2%80%98strengthening%E2%80%99-cooperation"
+    },
+    {
+      "id": "gdelt-1336720215",
+      "date": "2026-12-06",
+      "title": "AFRICA expressed intent to cooperate — Banjul, Banjul, Gambia",
+      "description": "Avg tone -5.6, 5 mentions.",
+      "lat": 13.4531,
+      "lon": -16.5775,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/"
+    },
+    {
+      "id": "gdelt-1336720611",
+      "date": "2026-12-06",
+      "title": "ISRAELI fought — Hebron, Israel (general), Israel",
+      "description": "Avg tone -7.0, 5 mentions.",
+      "lat": 31.5333,
+      "lon": 35.1,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://english.wafa.ps/Pages/Details/177615"
+    },
+    {
+      "id": "gdelt-1336720612",
+      "date": "2026-12-06",
+      "title": "ISRAELI fought — Hebron, Israel (general), Israel",
+      "description": "Avg tone -7.0, 5 mentions.",
+      "lat": 31.5333,
+      "lon": 35.1,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://english.wafa.ps/Pages/Details/177615"
+    },
+    {
+      "id": "gdelt-1336720691",
+      "date": "2026-12-06",
+      "title": "KUWAIT coerced — Kuwait",
+      "description": "Avg tone -1.5, 5 mentions.",
+      "lat": 29.5,
+      "lon": 47.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://article.wn.com/view/2026/12/06/Kuwait_hospitals_ban_perfumes_power_banks_among_items_visito/"
+    },
+    {
+      "id": "gdelt-1336720692",
+      "date": "2026-12-06",
+      "title": "KUWAIT coerced BANK — Kuwait",
+      "description": "Avg tone -1.5, 5 mentions.",
+      "lat": 29.5,
+      "lon": 47.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://article.wn.com/view/2026/12/06/Kuwait_hospitals_ban_perfumes_power_banks_among_items_visito/"
+    },
+    {
+      "id": "gdelt-1336720880",
+      "date": "2026-12-06",
+      "title": "SENEGAL expressed intent to cooperate with AFRICA — Banjul, Banjul, Gambia",
+      "description": "Avg tone -5.6, 5 mentions.",
+      "lat": 13.4531,
+      "lon": -16.5775,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/"
+    },
+    {
+      "id": "gdelt-1336720272",
+      "date": "2026-12-06",
+      "title": "RUSSIA engaged in diplomatic cooperation — Molodycz, Podkarpackie, Poland",
+      "description": "Avg tone -1.7, 4 mentions.",
+      "lat": 50.1597,
+      "lon": 22.8345,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.prokerala.com/news/articles/a1845590.html"
+    },
+    {
+      "id": "gdelt-1336720308",
+      "date": "2026-12-06",
+      "title": "AUSTRALIA yielded — Townsville, Queensland, Australia",
+      "description": "Avg tone -5.7, 4 mentions.",
+      "lat": -19.2664,
+      "lon": 146.806,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://home.nzcity.co.nz/news/article.aspx?id=459324"
+    },
+    {
+      "id": "gdelt-1336720366",
+      "date": "2026-12-06",
+      "title": "OTTAWA made an appeal — Ottawa, Ontario, Canada",
+      "description": "Avg tone 3.0, 4 mentions.",
+      "lat": 45.4167,
+      "lon": -75.7,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://cedarnews.net/newstasks/1245709/ottawa-launches-100k-new-funding-incentive-help/"
+    },
+    {
+      "id": "gdelt-1336720449",
+      "date": "2026-12-06",
+      "title": "EGYPT provided aid — Alexandria, Al Iskandariyah, Egypt",
+      "description": "Avg tone 0.8, 4 mentions.",
+      "lat": 31.1981,
+      "lon": 29.9192,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://nypost.com/2026/12/06/us-news/letitia-james-longtime-adviser-urges-her-to-run-for-schumers-seat/"
+    },
+    {
+      "id": "gdelt-1336720451",
+      "date": "2026-12-06",
+      "title": "EGYPTIAN coerced AUTHORITIES — Ministry Of Education, Al Qahirah, Egypt",
+      "description": "Avg tone -2.5, 4 mentions.",
+      "lat": 30.0364,
+      "lon": 31.235,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.arabtimesonline.com/news/kuwait-school-closed-since-2020-turns-into-hiding-place-for-5-egyptian-expats/"
+    },
+    {
+      "id": "gdelt-1336720466",
+      "date": "2026-12-06",
+      "title": "SPAIN engaged in diplomatic cooperation with PREMIER — Barcelona, Comunidad Autonoma de Cataluna, Spain",
+      "description": "Avg tone -0.3, 4 mentions.",
+      "lat": 41.3833,
+      "lon": 2.18333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.caughtoffside.com/2026/12/06/phil-foden-transfer-requested-by-bayern-munich/"
+    },
+    {
+      "id": "gdelt-1336720539",
+      "date": "2026-12-06",
+      "title": "PREMIER engaged in diplomatic cooperation with SPAIN — Barcelona, Comunidad Autonoma de Cataluna, Spain",
+      "description": "Avg tone -0.3, 4 mentions.",
+      "lat": 41.3833,
+      "lon": 2.18333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.caughtoffside.com/2026/12/06/phil-foden-transfer-requested-by-bayern-munich/"
+    },
+    {
+      "id": "us6000ufsm",
+      "date": "2026-12-04",
+      "title": "M6.4 earthquake — Fiji region",
+      "description": "Magnitude 6.4 recorded 2026-12-04T22:15:57.515Z.",
+      "lat": -21.8333,
+      "lon": -179.6413,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41584824",
+      "date": "2026-12-03",
+      "title": "M4.0 earthquake — 7 km WSW of Manhattan Beach, CA",
+      "description": "Magnitude 4.01 recorded 2026-12-03T20:05:50.510Z.",
+      "lat": 33.84967,
+      "lon": -118.47667,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "aka2026xvdqji",
+      "date": "2026-12-02",
+      "title": "M4.8 earthquake — 9 km NW of Point MacKenzie, Alaska",
+      "description": "Magnitude 4.8 recorded 2026-12-02T05:09:15.116Z.",
+      "lat": 61.414,
+      "lon": -150.122,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "aka2026xuzgkh",
+      "date": "2026-12-02",
+      "title": "M5.2 earthquake — 33 km WSW of Nanwalek, Alaska",
+      "description": "Magnitude 5.2 recorded 2026-12-02T02:57:25.806Z.",
+      "lat": 59.243,
+      "lon": -152.47,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "nn00927657",
+      "date": "2026-11-30",
+      "title": "M4.4 earthquake — 18 km SE of Silver Springs, Nevada",
+      "description": "Magnitude 4.44 recorded 2026-11-30T18:01:30.621Z.",
+      "lat": 39.2964,
+      "lon": -119.07,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000uei4",
+      "date": "2026-11-30",
+      "title": "M6.8 earthquake — 4 km ESE of Nueva Palestina, Mexico",
+      "description": "Magnitude 6.8 recorded 2026-11-30T13:36:01.024Z.",
+      "lat": 16.475,
+      "lon": -93.598,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000uee5",
+      "date": "2026-11-30",
+      "title": "M7.4 earthquake — 295 km ESE of Attu Station, Alaska",
+      "description": "Magnitude 7.4 recorded 2026-11-30T03:07:41.480Z.",
+      "lat": 51.7693,
+      "lon": 177.1494,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41582168",
+      "date": "2026-11-29",
+      "title": "M4.0 earthquake — 5 km WSW of Hermosa Beach, CA",
+      "description": "Magnitude 3.95 recorded 2026-11-29T04:08:59.750Z.",
+      "lat": 33.84833,
+      "lon": -118.45117,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41581824",
+      "date": "2026-11-28",
+      "title": "M4.0 earthquake — 7 km WSW of Manhattan Beach, CA",
+      "description": "Magnitude 4.02 recorded 2026-11-28T22:08:11.390Z.",
+      "lat": 33.851,
+      "lon": -118.47683,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41581512",
+      "date": "2026-11-28",
+      "title": "M4.5 earthquake — 7 km WSW of Manhattan Beach, CA",
+      "description": "Magnitude 4.5 recorded 2026-11-28T19:41:21.010Z.",
+      "lat": 33.852,
+      "lon": -118.47033,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41581136",
+      "date": "2026-11-28",
+      "title": "M5.0 earthquake — 5 km SW of Manhattan Beach, CA",
+      "description": "Magnitude 5.01 recorded 2026-11-28T17:30:29.730Z.",
+      "lat": 33.85717,
+      "lon": -118.45983,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000ue3p",
+      "date": "2026-11-28",
+      "title": "M6.7 earthquake — 62 km NNW of Yelizovo, Russia",
+      "description": "Magnitude 6.7 recorded 2026-11-28T13:15:07.475Z.",
+      "lat": 53.7048,
+      "lon": 157.9928,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "aka2026xnvqjt",
+      "date": "2026-11-28",
+      "title": "M4.0 earthquake — 10 km WSW of Point MacKenzie, Alaska",
+      "description": "Magnitude 4 recorded 2026-11-28T06:11:42.401Z.",
+      "lat": 61.333,
+      "lon": -150.163,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "aka2026xhgksb",
+      "date": "2026-11-24",
+      "title": "M4.2 earthquake — 10 km WSW of Point MacKenzie, Alaska",
+      "description": "Magnitude 4.2 recorded 2026-11-24T16:37:31.591Z.",
+      "lat": 61.32,
+      "lon": -150.154,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000ud6h",
+      "date": "2026-11-24",
+      "title": "M6.4 earthquake — Mauritius - Reunion region",
+      "description": "Magnitude 6.4 recorded 2026-11-24T11:06:14.036Z.",
+      "lat": -17.7049,
+      "lon": 65.6995,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000ucvm",
+      "date": "2026-11-23",
+      "title": "M6.5 earthquake — Vanuatu region",
+      "description": "Magnitude 6.5 recorded 2026-11-23T02:40:58.052Z.",
+      "lat": -13.5846,
+      "lon": 172.2672,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000ucly",
+      "date": "2026-11-21",
+      "title": "M5.9 earthquake — 238 km SW of Yanglong, China",
+      "description": "Magnitude 5.9 recorded 2026-11-21T10:45:33.230Z.",
+      "lat": 37.1958,
+      "lon": 96.6398,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000ucij",
+      "date": "2026-11-21",
+      "title": "M6.8 earthquake — 105 km NE of Lospalos, Timor Leste",
+      "description": "Magnitude 6.8 recorded 2026-11-21T09:42:09.120Z.",
+      "lat": -7.7324,
+      "lon": 127.5407,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000ucfm",
+      "date": "2026-11-21",
+      "title": "M6.7 earthquake — 7 km ENE of Carhuamayo, Peru",
+      "description": "Magnitude 6.7 recorded 2026-11-21T00:09:21.810Z.",
+      "lat": -10.8889,
+      "lon": -75.966,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41364111",
+      "date": "2026-11-20",
+      "title": "M3.9 earthquake — 1 km NW of Commerce, CA",
+      "description": "Magnitude 3.94 recorded 2026-11-20T11:25:35.140Z.",
+      "lat": 34.00633,
+      "lon": -118.1665,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "nc75468702",
+      "date": "2026-11-20",
+      "title": "M5.0 earthquake — 10 km NW of Pinnacles, CA",
+      "description": "Magnitude 4.98 recorded 2026-11-20T06:49:16.340Z.",
+      "lat": 36.6071666666667,
+      "lon": -121.208333333333,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us7000tyw8",
+      "date": "2026-11-18",
+      "title": "M5.3 earthquake — 16 km ESE of Comandău, Romania",
+      "description": "Magnitude 5.3 recorded 2026-11-18T00:48:55.603Z.",
+      "lat": 45.6902,
+      "lon": 26.4453,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us7000tymu",
+      "date": "2026-11-16",
+      "title": "M6.6 earthquake — 147 km WSW of Tual, Indonesia",
+      "description": "Magnitude 6.6 recorded 2026-11-16T21:11:20.489Z.",
+      "lat": -6.0196,
+      "lon": 131.4829,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us7000tx16",
+      "date": "2026-11-09",
+      "title": "M6.4 earthquake — 18 km SW of Lata, Solomon Islands",
+      "description": "Magnitude 6.4 recorded 2026-11-09T03:34:58.676Z.",
+      "lat": -10.8479,
+      "lon": 165.6834,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Energy",
+      "pctChange": 0.1273
+    },
+    {
+      "sector": "Technology",
+      "pctChange": -3.7585
+    },
+    {
+      "sector": "Agriculture",
+      "pctChange": -0.4511
+    },
+    {
+      "sector": "Defense",
+      "pctChange": -0.773
+    },
+    {
+      "sector": "Consumer Goods",
+      "pctChange": 1.0033
+    }
+  ],
+  "metroReadings": [
+    {
+      "metroId": "nyc",
+      "metroName": "New York",
+      "severity": 3,
+      "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 0.60% since last month.",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 0.60% since last month. Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.60% since last month",
+          "sourceName": "BLS (New York CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "la",
+      "metroName": "Los Angeles",
+      "severity": 3,
+      "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 0.62% since last month.",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 0.62% since last month. Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.62% since last month",
+          "sourceName": "BLS (Los Angeles CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "chicago",
+      "metroName": "Chicago",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.31% since last month.",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.31% since last month. Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.31% since last month",
+          "sourceName": "BLS (Chicago CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "houston",
+      "metroName": "Houston",
+      "severity": 3,
+      "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 1.26% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 1.26% since last published reading (2 months ago). Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "1.26% since last published reading (2 months ago)",
+          "sourceName": "BLS (Houston CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "miami",
+      "metroName": "Miami",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.63% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.63% since last published reading (2 months ago). Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.63% since last published reading (2 months ago)",
+          "sourceName": "BLS (Miami CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "dallas",
+      "metroName": "Dallas",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.69% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.69% since last published reading (2 months ago). Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.69% since last published reading (2 months ago)",
+          "sourceName": "BLS (Dallas CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "sf",
+      "metroName": "San Francisco Bay Area",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — 0.46% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.46% since last published reading (2 months ago). Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.46% since last published reading (2 months ago)",
+          "sourceName": "BLS (San Francisco Bay Area CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "seattle",
+      "metroName": "Seattle",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — -0.19% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: -0.19% since last published reading (2 months ago). Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.19% since last published reading (2 months ago)",
+          "sourceName": "BLS (Seattle CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "boston",
+      "metroName": "Boston",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.80% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.80% since last published reading (2 months ago). Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.80% since last published reading (2 months ago)",
+          "sourceName": "BLS (Boston CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "denver",
+      "metroName": "Denver",
+      "severity": 3,
+      "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 1.21% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 1.21% since last published reading (2 months ago). Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "1.21% since last published reading (2 months ago)",
+          "sourceName": "BLS (Denver CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "dc",
+      "metroName": "Washington",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.90% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.90% since last published reading (2 months ago). Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.90% since last published reading (2 months ago)",
+          "sourceName": "BLS (Washington CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "atlanta",
+      "metroName": "Atlanta",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — 0.10% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.10% since last published reading (2 months ago). Price at the pump: $3.50/gal (-3.8% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.10% since last published reading (2 months ago)",
+          "sourceName": "BLS (Atlanta CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.50/gal (-3.8% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    }
+  ]
+}
