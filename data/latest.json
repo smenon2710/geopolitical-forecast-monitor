@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T19:04:26.680Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T00:24:00.720Z",
   "dataQuality": "live",
   "lenses": [
     {
       "lens": "costOfLiving",
       "severity": 2,
       "oneLiner": "Prices You Pay: elevated today. How fast prices are rising — 0.35%.",
-      "narrative": "Prices You Pay is elevated today. How fast prices are rising: 0.35%. Price at the pump: $3.50/gal (-3.8% wk/wk). Housing costs: 0.30%. Food costs: 0.47%. Energy costs: 0.70%.",
+      "narrative": "Gas is $3.50/gal, with the weekly change as -3.8% wk/wk. Prices are rising 0.35%. Food costs are 0.47%, housing is 0.30%, and energy is 0.70%.",
       "metrics": [
         {
           "label": "How fast prices are rising",
@@ -39,23 +39,23 @@
     },
     {
       "lens": "investments",
-      "severity": 2,
-      "oneLiner": "Your Savings: elevated today. The stock market today — -1.50%.",
-      "narrative": "Your Savings is elevated today. The stock market today: -1.50%. Biggest industry swing: 3.76%. Cost of long-term borrowing: 5.08% (+0.01pt today).",
+      "severity": 1,
+      "oneLiner": "Your Savings: watch today. The stock market today — -0.95%.",
+      "narrative": "Stock market is -0.95%. Biggest industry swing was 2.23%, long-term borrowing is 5.01% and -0.07pt.",
       "metrics": [
         {
           "label": "The stock market today",
-          "value": "-1.50%",
+          "value": "-0.95%",
           "sourceName": "Alpha Vantage (S&P 500)"
         },
         {
           "label": "Biggest industry swing",
-          "value": "3.76%",
+          "value": "2.23%",
           "sourceName": "Alpha Vantage"
         },
         {
           "label": "Cost of long-term borrowing",
-          "value": "5.08% (+0.01pt today)",
+          "value": "5.01% (-0.07pt today)",
           "sourceName": "FRED (DGS10)"
         }
       ],
@@ -65,7 +65,7 @@
       "lens": "standardOfLiving",
       "severity": 0,
       "oneLiner": "Jobs & Paychecks: calm today. Jobs picture — -0.10pt unemployment.",
-      "narrative": "Jobs & Paychecks is calm today. Jobs picture: -0.10pt unemployment. Are paychecks keeping up with prices?: +0.02pt vs inflation. Is the economy growing?: +1.05% GDP.",
+      "narrative": "Unemployment is -0.10pt. Paychecks vs prices are +0.02pt. The economy growing is +1.05%.",
       "metrics": [
         {
           "label": "Jobs picture",
@@ -88,12 +88,12 @@
     {
       "lens": "security",
       "severity": 3,
-      "oneLiner": "Safety & Tension: high today. Global tension level — -10.0.",
-      "narrative": "Safety & Tension is high today. Global tension level: -10.0. Biggest recent earthquake: M7.4.",
+      "oneLiner": "Safety & Tension: high today. Global tension level — -9.0.",
+      "narrative": "Global tension is -9.0. The biggest recent earthquake was M7.4.",
       "metrics": [
         {
           "label": "Global tension level",
-          "value": "-10.0",
+          "value": "-9.0",
           "sourceName": "GDELT (Goldstein scale, -10 tense to +10 cooperative)"
         },
         {
@@ -108,7 +108,7 @@
       "lens": "dailyRoutine",
       "severity": 1,
       "oneLiner": "Everyday Life: watch today. Cost of getting around — -3.8% this week.",
-      "narrative": "Everyday Life is watch today. Cost of getting around: -3.8% this week.",
+      "narrative": "Getting around costs -3.8% this week. The cost to get around is -3.8% this week.",
       "metrics": [
         {
           "label": "Cost of getting around",
@@ -548,809 +548,179 @@
       "unit": "index",
       "points": [
         {
-          "date": "2026-11-07",
+          "date": "2026-11-09",
           "value": 0
         },
         {
-          "date": "2026-11-08",
-          "value": 0.63
-        },
-        {
-          "date": "2026-11-09",
-          "value": 1.25
-        },
-        {
           "date": "2026-11-10",
-          "value": 1.85
+          "value": 0.6
         },
         {
           "date": "2026-11-11",
-          "value": 2.41
+          "value": 1.18
         },
         {
           "date": "2026-11-12",
-          "value": 2.93
+          "value": 1.75
         },
         {
           "date": "2026-11-13",
-          "value": 3.4
+          "value": 2.28
         },
         {
           "date": "2026-11-14",
-          "value": 3.81
+          "value": 2.76
         },
         {
           "date": "2026-11-15",
-          "value": 4.17
+          "value": 3.2
         },
         {
           "date": "2026-11-16",
-          "value": 4.46
+          "value": 3.58
         },
         {
           "date": "2026-11-17",
-          "value": 4.7
+          "value": 3.9
         },
         {
           "date": "2026-11-18",
-          "value": 4.88
+          "value": 4.16
         },
         {
           "date": "2026-11-19",
-          "value": 5.01
+          "value": 4.36
         },
         {
           "date": "2026-11-20",
-          "value": 5.11
+          "value": 4.51
         },
         {
           "date": "2026-11-21",
-          "value": 5.17
+          "value": 4.61
         },
         {
           "date": "2026-11-22",
-          "value": 5.21
+          "value": 4.67
         },
         {
           "date": "2026-11-23",
-          "value": 5.25
+          "value": 4.7
         },
         {
           "date": "2026-11-24",
-          "value": 5.28
+          "value": 4.71
         },
         {
           "date": "2026-11-25",
-          "value": 5.34
+          "value": 4.71
         },
         {
           "date": "2026-11-26",
-          "value": 5.42
+          "value": 4.72
         },
         {
           "date": "2026-11-27",
-          "value": 5.53
+          "value": 4.74
         },
         {
           "date": "2026-11-28",
-          "value": 5.69
+          "value": 4.78
         },
         {
           "date": "2026-11-29",
-          "value": 5.91
+          "value": 4.86
         },
         {
           "date": "2026-11-30",
-          "value": 6.18
+          "value": 4.99
         },
         {
           "date": "2026-12-01",
-          "value": 6.51
+          "value": 5.17
         },
         {
           "date": "2026-12-02",
-          "value": 6.89
+          "value": 5.41
         },
         {
           "date": "2026-12-03",
-          "value": 7.34
+          "value": 5.71
         },
         {
           "date": "2026-12-04",
-          "value": 7.84
+          "value": 6.06
         },
         {
           "date": "2026-12-05",
-          "value": 8.39
+          "value": 6.47
         },
         {
           "date": "2026-12-06",
-          "value": 10
+          "value": 6.94
+        },
+        {
+          "date": "2026-12-07",
+          "value": 7.45
+        },
+        {
+          "date": "2026-12-08",
+          "value": 9
         }
       ]
     }
   ],
   "events": [
     {
-      "id": "gdelt-1336720220",
-      "date": "2026-12-06",
-      "title": "DALIAN engaged in diplomatic cooperation — Dalian, Liaoning, China",
-      "description": "Avg tone 2.4, 20 mentions.",
-      "lat": 38.9122,
-      "lon": 121.602,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 8,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://tradearabia.com:443/News/490898/Shanfari-and-Partners-signs-MoU-with-China%E2%80%99s-DHME/IND"
-    },
-    {
-      "id": "gdelt-1336720245",
-      "date": "2026-12-06",
-      "title": "UNITED KINGDOM fought — United Kingdom",
-      "description": "Avg tone 3.8, 20 mentions.",
-      "lat": 54,
-      "lon": -4,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -9.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.nbr.co.nz/your-business/holiday-recordss-vinyl-only-record-label-pushes-into-the-uk/"
-    },
-    {
-      "id": "gdelt-1336720372",
-      "date": "2026-12-06",
-      "title": "DALIAN engaged in diplomatic cooperation — Dalian, Liaoning, China",
-      "description": "Avg tone 2.4, 20 mentions.",
-      "lat": 38.9122,
-      "lon": 121.602,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 8,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://tradearabia.com:443/News/490898/Shanfari-and-Partners-signs-MoU-with-China%E2%80%99s-DHME/IND"
-    },
-    {
-      "id": "gdelt-1336720349",
-      "date": "2026-12-06",
-      "title": "BANGLADESH issued a demand to GOVERNMENT — Bangladesh",
-      "description": "Avg tone -4.9, 10 mentions.",
-      "lat": 24,
-      "lon": 90,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.cinaradio.com/2026/12/06/india-rejects-bangladesh-politicians-claims-over-chittagong-hill-unrest/"
-    },
-    {
-      "id": "gdelt-1336720350",
-      "date": "2026-12-06",
-      "title": "BANGLADESH protested against GOVERNMENT — Bangladesh",
-      "description": "Avg tone -4.9, 10 mentions.",
-      "lat": 24,
-      "lon": 90,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -6.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.cinaradio.com/2026/12/06/india-rejects-bangladesh-politicians-claims-over-chittagong-hill-unrest/"
-    },
-    {
-      "id": "gdelt-1336720354",
-      "date": "2026-12-06",
-      "title": "BANGLADESH coerced — Bangladesh",
-      "description": "Avg tone -3.5, 10 mentions.",
-      "lat": 24,
-      "lon": 90,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://bdnews24.com/business/6igp8cld4b"
-    },
-    {
-      "id": "gdelt-1336720355",
-      "date": "2026-12-06",
-      "title": "BANGLADESH assaulted RANGAMATI — Bandarban, Chittagong, Bangladesh",
-      "description": "Avg tone -4.8, 10 mentions.",
-      "lat": 22.1965,
-      "lon": 92.2262,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -9,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://bdnews24.com/bangladesh/1rgyuj6k38"
-    },
-    {
-      "id": "gdelt-1336720356",
-      "date": "2026-12-06",
-      "title": "BANGLADESH held consultations with BORDER GUARD — Bandarban, Chittagong, Bangladesh",
-      "description": "Avg tone -4.8, 10 mentions.",
-      "lat": 22.1965,
-      "lon": 92.2262,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://bdnews24.com/bangladesh/1rgyuj6k38"
-    },
-    {
-      "id": "gdelt-1336720357",
-      "date": "2026-12-06",
-      "title": "BANGLADESH provided aid to BORDER GUARD — Bandarban, Chittagong, Bangladesh",
-      "description": "Avg tone -4.8, 10 mentions.",
-      "lat": 22.1965,
-      "lon": 92.2262,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://bdnews24.com/bangladesh/1rgyuj6k38"
-    },
-    {
-      "id": "gdelt-1336720420",
-      "date": "2026-12-06",
-      "title": "MUNICH fought MANCHESTER — Barcelona, Comunidad Autonoma de Cataluna, Spain",
-      "description": "Avg tone -0.3, 10 mentions.",
-      "lat": 41.3833,
-      "lon": 2.18333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.caughtoffside.com/2026/12/06/phil-foden-transfer-requested-by-bayern-munich/"
-    },
-    {
-      "id": "gdelt-1336720476",
-      "date": "2026-12-06",
-      "title": "UNITED KINGDOM fought — United Kingdom",
-      "description": "Avg tone 3.8, 10 mentions.",
-      "lat": 54,
-      "lon": -4,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -9.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.nbr.co.nz/your-business/holiday-recordss-vinyl-only-record-label-pushes-into-the-uk/"
-    },
-    {
-      "id": "gdelt-1336720485",
-      "date": "2026-12-06",
-      "title": "SCOT engaged in diplomatic cooperation with CREATIVITY — Kirkwall, Orkney Islands, United Kingdom",
-      "description": "Avg tone 9.3, 10 mentions.",
-      "lat": 58.9667,
-      "lon": -2.95,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://orcadian.co.uk/inspiring-teacher-inducted-into-scottish-traditional-music-hall-of-fame/"
-    },
-    {
-      "id": "gdelt-1336720564",
-      "date": "2026-12-06",
-      "title": "MINISTRY expressed intent to cooperate with UGANDA — Uganda",
-      "description": "Avg tone 5.2, 10 mentions.",
-      "lat": 2,
-      "lon": 33,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.ugandaonline.net/news/2026-12-06--uganda-s-ambassador-to-egypt-sam-ssebuliba-male-passes-away--fe3680ed9507/"
-    },
-    {
-      "id": "gdelt-1336720586",
-      "date": "2026-12-06",
-      "title": "INDONESIA provided aid — Bulacan, Camarines Norte, Philippines",
-      "description": "Avg tone 0.5, 10 mentions.",
-      "lat": 14.222,
-      "lon": 122.907,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.philstar.com/business/2026/12/07/2575008/vena-mgen-invest-p15-billion-battery-storage"
-    },
-    {
-      "id": "gdelt-1336720665",
-      "date": "2026-12-06",
-      "title": "HIGH COURT made an appeal to BANGLADESH — Bangladesh",
-      "description": "Avg tone -0.7, 10 mentions.",
-      "lat": 24,
-      "lon": 90,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://bdnews24.com/bangladesh/ly1b9rw8sl"
-    },
-    {
-      "id": "gdelt-1336720846",
-      "date": "2026-12-06",
-      "title": "POLITICIAN issued a demand to CHINA — Xinjiang, Jiangxi, China",
-      "description": "Avg tone -6.0, 10 mentions.",
-      "lat": 27.7481,
-      "lon": 116.274,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://weeklyblitz.net/2026/12/07/capitol-hills-china-obsession-exposes-a-dangerous-deficit-of-knowledge/"
-    },
-    {
-      "id": "gdelt-1336720867",
-      "date": "2026-12-06",
-      "title": "SAUDI fought — Riyadh, Ar Riya?, Saudi Arabia",
-      "description": "Avg tone -9.2, 10 mentions.",
-      "lat": 24.6408,
-      "lon": 46.7728,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.israelnationalnews.com/news/437989"
-    },
-    {
-      "id": "gdelt-1336720868",
-      "date": "2026-12-06",
-      "title": "SAUDI fought — Jazan, Jizan, Saudi Arabia",
-      "description": "Avg tone -9.2, 10 mentions.",
-      "lat": 16.8892,
-      "lon": 42.5511,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.israelnationalnews.com/news/437989"
-    },
-    {
-      "id": "gdelt-1336720885",
-      "date": "2026-12-06",
-      "title": "JUBA engaged in diplomatic cooperation — Sudan",
-      "description": "Avg tone 0.5, 10 mentions.",
-      "lat": 16,
-      "lon": 30,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.radiotamazuj.org/en/news/article/ssanu-elects-new-leaders-ahead-of-2027-elections"
-    },
-    {
-      "id": "gdelt-1336720893",
-      "date": "2026-12-06",
-      "title": "UGANDA rejected — Uganda",
-      "description": "Avg tone 5.2, 10 mentions.",
-      "lat": 2,
-      "lon": 33,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.ugandaonline.net/news/2026-12-06--uganda-s-ambassador-to-egypt-sam-ssebuliba-male-passes-away--fe3680ed9507/"
-    },
-    {
-      "id": "gdelt-1336720894",
-      "date": "2026-12-06",
-      "title": "UGANDA expressed intent to cooperate with MINISTRY — Uganda",
-      "description": "Avg tone 5.2, 10 mentions.",
-      "lat": 2,
-      "lon": 33,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.ugandaonline.net/news/2026-12-06--uganda-s-ambassador-to-egypt-sam-ssebuliba-male-passes-away--fe3680ed9507/"
-    },
-    {
-      "id": "gdelt-1336720268",
-      "date": "2026-12-06",
-      "title": "NEW ZEALAND expressed intent to cooperate — New Zealand",
-      "description": "Avg tone 2.7, 8 mentions.",
-      "lat": -42,
-      "lon": 174,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.nbr.co.nz/market-outlook/convergence-of-central-bank-calls-take-centre-stage/"
-    },
-    {
-      "id": "gdelt-1336720269",
-      "date": "2026-12-06",
-      "title": "PAKISTANI made a public statement about — Balochistan, Balochistan, Pakistan",
-      "description": "Avg tone 0.6, 8 mentions.",
-      "lat": 28.4785,
-      "lon": 65.6436,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://dunyanews.tv/en/Pakistan/986818-quetta-corps-commander-visits-reko-diq-following-terror-attack"
-    },
-    {
-      "id": "gdelt-1336720309",
-      "date": "2026-12-06",
-      "title": "MURRAY rejected — United States",
-      "description": "Avg tone 0.6, 8 mentions.",
-      "lat": 39.828175,
-      "lon": -98.5795,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.mentalfloss.com/literature/books/books-people-regency-era-were-reading"
-    },
-    {
-      "id": "gdelt-1336720486",
-      "date": "2026-12-06",
-      "title": "LONDON exhibited military posturing toward RUSSIA — London, London, City of, United Kingdom",
-      "description": "Avg tone -4.3, 8 mentions.",
+      "id": "gdelt-1336914346",
+      "date": "2026-12-08",
+      "title": "UNITED KINGDOM coerced — London, London, City of, United Kingdom",
+      "description": "Avg tone -2.7, 55 mentions.",
       "lat": 51.5,
       "lon": -0.116667,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": -7.2,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://weeklyblitz.net/2026/12/07/europe-and-london-preparing-for-war-with-russia-by-2030/"
-    },
-    {
-      "id": "gdelt-1336720795",
-      "date": "2026-12-06",
-      "title": "NEW ZEALAND expressed intent to cooperate — New Zealand",
-      "description": "Avg tone 2.7, 8 mentions.",
-      "lat": -42,
-      "lon": 174,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.nbr.co.nz/market-outlook/convergence-of-central-bank-calls-take-centre-stage/"
-    },
-    {
-      "id": "gdelt-1336720871",
-      "date": "2026-12-06",
-      "title": "SAUDI made an appeal to EMPLOYEE — Sanaa, Sana', Yemen",
-      "description": "Avg tone -9.2, 8 mentions.",
-      "lat": 15.3547,
-      "lon": 44.2067,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.israelnationalnews.com/news/437989"
-    },
-    {
-      "id": "gdelt-1336720886",
-      "date": "2026-12-06",
-      "title": "SYRIAN assaulted — Lebanon",
-      "description": "Avg tone -3.1, 8 mentions.",
-      "lat": 33.833333,
-      "lon": 35.833333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.fairobserver.com/region/middle_east_north_africa/lebanons-sovereignty-test-who-holds-the-weapons/"
-    },
-    {
-      "id": "gdelt-1336721089",
-      "date": "2026-12-06",
-      "title": "REUTERS engaged in material cooperation with MOSCOW — Moscow, Moskva, Russia",
-      "description": "Avg tone 0.0, 8 mentions.",
-      "lat": 55.7522,
-      "lon": 37.6156,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 6,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://whbl.com/2026/12/06/us-registered-government-plane-lands-in-moscow-without-announced-visit-flight-data-show/"
-    },
-    {
-      "id": "gdelt-1336720453",
-      "date": "2026-12-06",
-      "title": "EGYPTIAN coerced AUTHORITIES — Ministry Of Education, Al Qahirah, Egypt",
-      "description": "Avg tone -2.5, 6 mentions.",
-      "lat": 30.0364,
-      "lon": 31.235,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
       "goldstein": -5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.arabtimesonline.com/news/kuwait-school-closed-since-2020-turns-into-hiding-place-for-5-egyptian-expats/"
+      "sourceUrl": "https://www.hillingdontimes.co.uk/news/national/26796989.nandy-reveals-fears-sons-online-experience-social-media-ban-set/"
     },
     {
-      "id": "gdelt-1336720641",
-      "date": "2026-12-06",
-      "title": "ISRAELI engaged in diplomatic cooperation — United States",
-      "description": "Avg tone 2.2, 6 mentions.",
-      "lat": 39.828175,
-      "lon": -98.5795,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.israelnationalnews.com/news/437990"
-    },
-    {
-      "id": "gdelt-1336720659",
-      "date": "2026-12-06",
-      "title": "JAPAN engaged in material cooperation with GAZA — Japan",
-      "description": "Avg tone 0.2, 6 mentions.",
-      "lat": 36,
-      "lon": 138,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 6,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://english.wafa.ps/Pages/Details/177613"
-    },
-    {
-      "id": "gdelt-1336720660",
-      "date": "2026-12-06",
-      "title": "JAPAN provided aid to GAZA — Japan",
-      "description": "Avg tone 0.2, 6 mentions.",
-      "lat": 36,
-      "lon": 138,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://english.wafa.ps/Pages/Details/177613"
-    },
-    {
-      "id": "gdelt-1336720843",
-      "date": "2026-12-06",
-      "title": "GAZA held consultations with HAMAS — Gaza, Israel (general), Israel",
-      "description": "Avg tone -2.6, 6 mentions.",
-      "lat": 31.4167,
-      "lon": 34.3333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://dailycaller.com/2026/12/06/what-we-know-us-led-gaza-force/"
-    },
-    {
-      "id": "gdelt-1336720884",
-      "date": "2026-12-06",
-      "title": "SEPARATIST MILITANT fought PAKISTANI — Townsville, Queensland, Australia",
-      "description": "Avg tone -5.7, 6 mentions.",
-      "lat": -19.2664,
-      "lon": 146.806,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://home.nzcity.co.nz/news/article.aspx?id=459324"
-    },
-    {
-      "id": "gdelt-1336720932",
-      "date": "2026-12-06",
-      "title": "UKRAINIAN engaged in diplomatic cooperation with LONDON — London, London, City of, United Kingdom",
-      "description": "Avg tone 0.5, 6 mentions.",
+      "id": "gdelt-1336914364",
+      "date": "2026-12-08",
+      "title": "UNITED KINGDOM coerced MEDIA — London, London, City of, United Kingdom",
+      "description": "Avg tone -2.7, 55 mentions.",
       "lat": 51.5,
       "lon": -0.116667,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 3.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://english.aawsat.com/world/5349781-zelensky-uk-visit-aimed-%E2%80%98strengthening%E2%80%99-cooperation"
-    },
-    {
-      "id": "gdelt-1336720935",
-      "date": "2026-12-06",
-      "title": "UKRAINIAN expressed intent to cooperate with UKRAINIAN — Moscow, Moskva, Russia",
-      "description": "Avg tone 0.5, 6 mentions.",
-      "lat": 55.7522,
-      "lon": 37.6156,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://english.aawsat.com/world/5349781-zelensky-uk-visit-aimed-%E2%80%98strengthening%E2%80%99-cooperation"
-    },
-    {
-      "id": "gdelt-1336720215",
-      "date": "2026-12-06",
-      "title": "AFRICA expressed intent to cooperate — Banjul, Banjul, Gambia",
-      "description": "Avg tone -5.6, 5 mentions.",
-      "lat": 13.4531,
-      "lon": -16.5775,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/"
-    },
-    {
-      "id": "gdelt-1336720611",
-      "date": "2026-12-06",
-      "title": "ISRAELI fought — Hebron, Israel (general), Israel",
-      "description": "Avg tone -7.0, 5 mentions.",
-      "lat": 31.5333,
-      "lon": 35.1,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://english.wafa.ps/Pages/Details/177615"
-    },
-    {
-      "id": "gdelt-1336720612",
-      "date": "2026-12-06",
-      "title": "ISRAELI fought — Hebron, Israel (general), Israel",
-      "description": "Avg tone -7.0, 5 mentions.",
-      "lat": 31.5333,
-      "lon": 35.1,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -9.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://english.wafa.ps/Pages/Details/177615"
-    },
-    {
-      "id": "gdelt-1336720691",
-      "date": "2026-12-06",
-      "title": "KUWAIT coerced — Kuwait",
-      "description": "Avg tone -1.5, 5 mentions.",
-      "lat": 29.5,
-      "lon": 47.75,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
       "goldstein": -5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://article.wn.com/view/2026/12/06/Kuwait_hospitals_ban_perfumes_power_banks_among_items_visito/"
+      "sourceUrl": "https://www.hillingdontimes.co.uk/news/national/26796989.nandy-reveals-fears-sons-online-experience-social-media-ban-set/"
     },
     {
-      "id": "gdelt-1336720692",
-      "date": "2026-12-06",
-      "title": "KUWAIT coerced BANK — Kuwait",
-      "description": "Avg tone -1.5, 5 mentions.",
-      "lat": 29.5,
-      "lon": 47.75,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://article.wn.com/view/2026/12/06/Kuwait_hospitals_ban_perfumes_power_banks_among_items_visito/"
-    },
-    {
-      "id": "gdelt-1336720880",
-      "date": "2026-12-06",
-      "title": "SENEGAL expressed intent to cooperate with AFRICA — Banjul, Banjul, Gambia",
-      "description": "Avg tone -5.6, 5 mentions.",
-      "lat": 13.4531,
-      "lon": -16.5775,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/"
-    },
-    {
-      "id": "gdelt-1336720272",
-      "date": "2026-12-06",
-      "title": "RUSSIA engaged in diplomatic cooperation — Molodycz, Podkarpackie, Poland",
-      "description": "Avg tone -1.7, 4 mentions.",
-      "lat": 50.1597,
-      "lon": 22.8345,
+      "id": "gdelt-1336914840",
+      "date": "2026-12-08",
+      "title": "A US engaged in diplomatic cooperation with AUSTRALIAN — Australia",
+      "description": "Avg tone -1.2, 20 mentions.",
+      "lat": -25,
+      "lon": 135,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 3.4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.prokerala.com/news/articles/a1845590.html"
+      "sourceUrl": "https://www.northqueenslandregister.com.au/story/9405041/what-a-us-cattle-herd-rebuild-could-mean-for-australian-beef/"
     },
     {
-      "id": "gdelt-1336720308",
-      "date": "2026-12-06",
-      "title": "AUSTRALIA yielded — Townsville, Queensland, Australia",
-      "description": "Avg tone -5.7, 4 mentions.",
-      "lat": -19.2664,
-      "lon": 146.806,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://home.nzcity.co.nz/news/article.aspx?id=459324"
-    },
-    {
-      "id": "gdelt-1336720366",
-      "date": "2026-12-06",
-      "title": "OTTAWA made an appeal — Ottawa, Ontario, Canada",
-      "description": "Avg tone 3.0, 4 mentions.",
+      "id": "gdelt-1336914003",
+      "date": "2026-12-08",
+      "title": "CANADA engaged in diplomatic cooperation — Ottawa, Ontario, Canada",
+      "description": "Avg tone -1.7, 13 mentions.",
       "lat": 45.4167,
       "lon": -75.7,
       "severity": 3,
@@ -1359,67 +729,697 @@
       ],
       "goldstein": 3.4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://cedarnews.net/newstasks/1245709/ottawa-launches-100k-new-funding-incentive-help/"
+      "sourceUrl": "https://theturtleislandnews.com/index.php/2026/12/07/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/"
     },
     {
-      "id": "gdelt-1336720449",
-      "date": "2026-12-06",
-      "title": "EGYPT provided aid — Alexandria, Al Iskandariyah, Egypt",
-      "description": "Avg tone 0.8, 4 mentions.",
-      "lat": 31.1981,
-      "lon": 29.9192,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://nypost.com/2026/12/06/us-news/letitia-james-longtime-adviser-urges-her-to-run-for-schumers-seat/"
-    },
-    {
-      "id": "gdelt-1336720451",
-      "date": "2026-12-06",
-      "title": "EGYPTIAN coerced AUTHORITIES — Ministry Of Education, Al Qahirah, Egypt",
-      "description": "Avg tone -2.5, 4 mentions.",
-      "lat": 30.0364,
-      "lon": 31.235,
+      "id": "gdelt-1336914254",
+      "date": "2026-12-08",
+      "title": "POLICE coerced NIGERIA — Lagos, Lagos, Nigeria",
+      "description": "Avg tone -6.7, 11 mentions.",
+      "lat": 6.45306,
+      "lon": 3.39583,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": -5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.arabtimesonline.com/news/kuwait-school-closed-since-2020-turns-into-hiding-place-for-5-egyptian-expats/"
+      "sourceUrl": "https://www.nigerianeye.com/2026/12/police-arrest-hairstylist-for.html"
     },
     {
-      "id": "gdelt-1336720466",
-      "date": "2026-12-06",
-      "title": "SPAIN engaged in diplomatic cooperation with PREMIER — Barcelona, Comunidad Autonoma de Cataluna, Spain",
-      "description": "Avg tone -0.3, 4 mentions.",
-      "lat": 41.3833,
-      "lon": 2.18333,
+      "id": "gdelt-1336914255",
+      "date": "2026-12-08",
+      "title": "POLICE assaulted NIGERIA — Lagos, Lagos, Nigeria",
+      "description": "Avg tone -6.7, 11 mentions.",
+      "lat": 6.45306,
+      "lon": 3.39583,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nigerianeye.com/2026/12/police-arrest-hairstylist-for.html"
+    },
+    {
+      "id": "gdelt-1336914068",
+      "date": "2026-12-08",
+      "title": "HOLLAND expressed intent to cooperate — Netherlands",
+      "description": "Avg tone 3.9, 10 mentions.",
+      "lat": 52.5,
+      "lon": 5.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.fox17online.com/news/local-news/holland-zeeland-grand-haven/park-theatre-to-ring-in-2027-with-five-west-michigan-acts-midnight-balloon-drop"
+    },
+    {
+      "id": "gdelt-1336914104",
+      "date": "2026-12-08",
+      "title": "VICTORIA made a public statement about — Melbourne, Victoria, Australia",
+      "description": "Avg tone -6.7, 10 mentions.",
+      "lat": -37.8167,
+      "lon": 144.967,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://home.nzcity.co.nz/news/article.aspx?id=459470"
+    },
+    {
+      "id": "gdelt-1336914106",
+      "date": "2026-12-08",
+      "title": "BULGARIA threatened — Bulgaria",
+      "description": "Avg tone -1.4, 10 mentions.",
+      "lat": 43,
+      "lon": 25,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241948"
+    },
+    {
+      "id": "gdelt-1336914125",
+      "date": "2026-12-08",
+      "title": "BULGARIA made an appeal to WEBSITE — Bulgaria",
+      "description": "Avg tone -1.4, 10 mentions.",
+      "lat": 43,
+      "lon": 25,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241948"
+    },
+    {
+      "id": "gdelt-1336914198",
+      "date": "2026-12-08",
+      "title": "PRINCE EDWARD ISLAND made an appeal to STUDENT — Prince Edward Island, Prince Edward Island, Canada",
+      "description": "Avg tone 3.1, 10 mentions.",
+      "lat": 46.3333,
+      "lon": -63.5,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.cbc.ca/news/canada/prince-edward-island/pei-school-food-program-expansion-9.7451292"
+    },
+    {
+      "id": "gdelt-1336914351",
+      "date": "2026-12-08",
+      "title": "LONDON expressed intent to cooperate with DOWNING STREET — Kiev, Ukraine (general), Ukraine",
+      "description": "Avg tone -7.1, 10 mentions.",
+      "lat": 50.4333,
+      "lon": 30.5167,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "http://www.britainnews.net/news/279489459/uk-pledges-more-long-range-missiles-for-ukraine"
+    },
+    {
+      "id": "gdelt-1336914366",
+      "date": "2026-12-08",
+      "title": "BRITAIN expressed intent to cooperate with UKRAINE — Kremlin, Moskva, Russia",
+      "description": "Avg tone -7.1, 10 mentions.",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5.2,
+      "sourceName": "GDELT",
+      "sourceUrl": "http://www.britainnews.net/news/279489459/uk-pledges-more-long-range-missiles-for-ukraine"
+    },
+    {
+      "id": "gdelt-1336914370",
+      "date": "2026-12-08",
+      "title": "DOWNING STREET expressed intent to cooperate with LONDON — Kiev, Ukraine (general), Ukraine",
+      "description": "Avg tone -7.1, 10 mentions.",
+      "lat": 50.4333,
+      "lon": 30.5167,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "http://www.britainnews.net/news/279489459/uk-pledges-more-long-range-missiles-for-ukraine"
+    },
+    {
+      "id": "gdelt-1336914408",
+      "date": "2026-12-08",
+      "title": "MINISTRY made an appeal to CHINA — Sofia, Sofiya-Grad, Bulgaria",
+      "description": "Avg tone 0.5, 10 mentions.",
+      "lat": 42.6833,
+      "lon": 23.3167,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241962"
+    },
+    {
+      "id": "gdelt-1336914411",
+      "date": "2026-12-08",
+      "title": "PRESIDENT engaged in diplomatic cooperation with XI JINPING — Budapest, Budapest, Hungary",
+      "description": "Avg tone 0.5, 10 mentions.",
+      "lat": 47.5,
+      "lon": 19.0833,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 8,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.caughtoffside.com/2026/12/06/phil-foden-transfer-requested-by-bayern-munich/"
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241962"
     },
     {
-      "id": "gdelt-1336720539",
-      "date": "2026-12-06",
-      "title": "PREMIER engaged in diplomatic cooperation with SPAIN — Barcelona, Comunidad Autonoma de Cataluna, Spain",
-      "description": "Avg tone -0.3, 4 mentions.",
-      "lat": 41.3833,
-      "lon": 2.18333,
+      "id": "gdelt-1336914481",
+      "date": "2026-12-08",
+      "title": "IRELAND yielded — Ireland",
+      "description": "Avg tone 2.1, 10 mentions.",
+      "lat": 53,
+      "lon": -8,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.rte.ie/radio/2fm/clips/ac25dd32-0332-4896-8960-b51900fc5f3b/"
+    },
+    {
+      "id": "gdelt-1336914519",
+      "date": "2026-12-08",
+      "title": "ISRAEL made an appeal to PRESIDENT — Gaza, Israel (general), Israel",
+      "description": "Avg tone -0.6, 10 mentions.",
+      "lat": 31.4167,
+      "lon": 34.3333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.crikey.com.au/2026/12/08/israel-election-2026-gadi-eisenkot-netanyahu/"
+    },
+    {
+      "id": "gdelt-1336914554",
+      "date": "2026-12-08",
+      "title": "JAPANESE provided aid to ASEAN — Japan",
+      "description": "Avg tone 7.2, 10 mentions.",
+      "lat": 36,
+      "lon": 138,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dealstreetasia.com/stories/japanese-state-backed-lender-ties-up-with-temasek-for-asean-buyout-fund-503364"
+    },
+    {
+      "id": "gdelt-1336914677",
+      "date": "2026-12-08",
+      "title": "HOLLAND expressed intent to cooperate — Netherlands",
+      "description": "Avg tone 3.9, 10 mentions.",
+      "lat": 52.5,
+      "lon": 5.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.fox17online.com/news/local-news/holland-zeeland-grand-haven/park-theatre-to-ring-in-2027-with-five-west-michigan-acts-midnight-balloon-drop"
+    },
+    {
+      "id": "gdelt-1336914684",
+      "date": "2026-12-08",
+      "title": "NEW ZEALAND provided aid to UNITED NATIONS — New Zealand",
+      "description": "Avg tone 1.8, 10 mentions.",
+      "lat": -42,
+      "lon": 174,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.scoop.co.nz/stories/PO2612/S00037/revealed-23-million-for-un-gender-and-climate-programme.htm"
+    },
+    {
+      "id": "gdelt-1336914727",
+      "date": "2026-12-08",
+      "title": "UGANDA engaged in diplomatic cooperation with MILITARY — Uganda",
+      "description": "Avg tone -8.2, 10 mentions.",
+      "lat": 2,
+      "lon": 33,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://allafrica.com/stories/202612070740.html"
+    },
+    {
+      "id": "gdelt-1336914217",
+      "date": "2026-12-08",
+      "title": "CHINESE protested against AMERICAN — New York, United States",
+      "description": "Avg tone -7.3, 9 mentions.",
+      "lat": 42.1497,
+      "lon": -74.9384,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -6.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nzherald.co.nz/world/teens-charged-with-murder-in-killing-of-chinese-chef-on-ny-subway/PIQCPDUAVREDVD6FP3LQVBSB6I/"
+    },
+    {
+      "id": "gdelt-1336914131",
+      "date": "2026-12-08",
+      "title": "BAHRAIN engaged in diplomatic cooperation — Bapco, Al Janubiyah, Bahrain",
+      "description": "Avg tone 11.1, 8 mentions.",
+      "lat": 26.0844,
+      "lon": 50.5506,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.gdnonline.com:443/Details/1415185"
+    },
+    {
+      "id": "gdelt-1336914133",
+      "date": "2026-12-08",
+      "title": "BAHRAIN engaged in diplomatic cooperation with EMPLOYEE — Bapco, Al Janubiyah, Bahrain",
+      "description": "Avg tone 11.1, 8 mentions.",
+      "lat": 26.0844,
+      "lon": 50.5506,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.gdnonline.com:443/Details/1415185"
+    },
+    {
+      "id": "gdelt-1336914184",
+      "date": "2026-12-08",
+      "title": "CANADA engaged in diplomatic cooperation — United States",
+      "description": "Avg tone -0.9, 8 mentions.",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://theturtleislandnews.com/index.php/2026/12/07/northern-resident-orcas-refuse-to-leave-b-c-bay-despite-rescue-efforts-2/"
+    },
+    {
+      "id": "gdelt-1336914422",
+      "date": "2026-12-08",
+      "title": "KING yielded to UNITED KINGDOM — Sussex, East Sussex, United Kingdom",
+      "description": "Avg tone 3.8, 8 mentions.",
+      "lat": 50.9167,
+      "lon": -0.083333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nydailynews.com/2026/12/07/prince-harry-royal-family-reconciliation/"
+    },
+    {
+      "id": "gdelt-1336914487",
+      "date": "2026-12-08",
+      "title": "IRELAND held consultations with JOURNALIST — Ireland",
+      "description": "Avg tone 2.1, 8 mentions.",
+      "lat": 53,
+      "lon": -8,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.rte.ie/radio/2fm/clips/ac25dd32-0332-4896-8960-b51900fc5f3b/"
+    },
+    {
+      "id": "gdelt-1336914621",
+      "date": "2026-12-08",
+      "title": "JOURNALIST held consultations with IRELAND — Ireland",
+      "description": "Avg tone 2.1, 8 mentions.",
+      "lat": 53,
+      "lon": -8,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.rte.ie/radio/2fm/clips/ac25dd32-0332-4896-8960-b51900fc5f3b/"
+    },
+    {
+      "id": "gdelt-1336914912",
+      "date": "2026-12-08",
+      "title": "UNITED STATES expressed intent to cooperate with ROME — Maine, United States",
+      "description": "Avg tone 6.1, 8 mentions.",
+      "lat": 44.6074,
+      "lon": -69.3977,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://wblm.com/ixp/490/p/oakland-maine-new-bon-vivant-bakery/"
+    },
+    {
+      "id": "gdelt-1336914672",
+      "date": "2026-12-08",
+      "title": "LAGOS coerced CHRISTIAN — Lagos, Lagos, Nigeria",
+      "description": "Avg tone -6.7, 7 mentions.",
+      "lat": 6.45306,
+      "lon": 3.39583,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nigerianeye.com/2026/12/police-arrest-hairstylist-for.html"
+    },
+    {
+      "id": "gdelt-1336914673",
+      "date": "2026-12-08",
+      "title": "LAGOS assaulted CHRISTIAN — Lagos, Lagos, Nigeria",
+      "description": "Avg tone -6.7, 7 mentions.",
+      "lat": 6.45306,
+      "lon": 3.39583,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nigerianeye.com/2026/12/police-arrest-hairstylist-for.html"
+    },
+    {
+      "id": "gdelt-1336914074",
+      "date": "2026-12-08",
+      "title": "UKRAINIAN expressed intent to cooperate — Finland",
+      "description": "Avg tone 3.0, 6 mentions.",
+      "lat": 64,
+      "lon": 26,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241950"
+    },
+    {
+      "id": "gdelt-1336914121",
+      "date": "2026-12-08",
+      "title": "BULGARIAN coerced GREECE — Turkey",
+      "description": "Avg tone -2.2, 6 mentions.",
+      "lat": 39.059012,
+      "lon": 34.911546,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241953"
+    },
+    {
+      "id": "gdelt-1336914189",
+      "date": "2026-12-08",
+      "title": "CANADA made an appeal to COMMUNITY — Parry Sound, Ontario, Canada",
+      "description": "Avg tone 2.7, 6 mentions.",
+      "lat": 45.3333,
+      "lon": -80.0333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.myparrysoundnow.com/78437/news/community/parry-sound-vying-to-be-named-canadas-kindest-community/"
+    },
+    {
+      "id": "gdelt-1336914213",
+      "date": "2026-12-08",
+      "title": "CHINA held consultations with MINISTRY — Beijing, Beijing, China",
+      "description": "Avg tone 0.5, 6 mentions.",
+      "lat": 39.9289,
+      "lon": 116.388,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241962"
+    },
+    {
+      "id": "gdelt-1336914226",
+      "date": "2026-12-08",
+      "title": "XI JINPING engaged in diplomatic cooperation with PRESIDENT — Beijing, Beijing, China",
+      "description": "Avg tone 0.5, 6 mentions.",
+      "lat": 39.9289,
+      "lon": 116.388,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 8,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.caughtoffside.com/2026/12/06/phil-foden-transfer-requested-by-bayern-munich/"
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241962"
+    },
+    {
+      "id": "gdelt-1336914372",
+      "date": "2026-12-08",
+      "title": "BRITAIN provided aid to ARMY — Oxfordshire, Oxfordshire, United Kingdom",
+      "description": "Avg tone 0.0, 6 mentions.",
+      "lat": 51.7823,
+      "lon": -1.31405,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8.3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.irishnews.com/news/northern-ireland/evening-briefing-psni-liaising-over-oxfordshire-postal-bomb-legacy-body-probes-1977-udr-murder-and-definition-of-a-woman-unsettled-court-told-JP6RJZ3DKJBRTOVCTX5U27YYSQ/"
+    },
+    {
+      "id": "gdelt-1336914373",
+      "date": "2026-12-08",
+      "title": "BRITISH engaged in material cooperation — United Kingdom",
+      "description": "Avg tone -2.5, 6 mentions.",
+      "lat": 54,
+      "lon": -4,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.lifenews.com/2026/12/07/uk-canada-and-sweden-are-pushing-to-expand-assisted-suicide/"
+    },
+    {
+      "id": "gdelt-1336914374",
+      "date": "2026-12-08",
+      "title": "BRITISH rejected — Sweden",
+      "description": "Avg tone -2.5, 6 mentions.",
+      "lat": 62,
+      "lon": 15,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.lifenews.com/2026/12/07/uk-canada-and-sweden-are-pushing-to-expand-assisted-suicide/"
+    },
+    {
+      "id": "gdelt-1336914403",
+      "date": "2026-12-08",
+      "title": "MINIST OF JUSTICE made an appeal to CANADIAN — Canada",
+      "description": "Avg tone 0.0, 6 mentions.",
+      "lat": 60,
+      "lon": -96,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.brandonsun.com/national/2026/12/07/second-legal-challenge-filed-against-albertas-redrawn-electoral-maps"
+    },
+    {
+      "id": "gdelt-1336914406",
+      "date": "2026-12-08",
+      "title": "ADMINISTRATION threatened CANADA — Quebec, Quebec, Canada",
+      "description": "Avg tone 0.7, 6 mentions.",
+      "lat": 47.5,
+      "lon": -72,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.wcax.com/2026/12/07/canadian-manufacturer-expands-into-st-johnsbury/"
+    },
+    {
+      "id": "gdelt-1336914409",
+      "date": "2026-12-08",
+      "title": "MINISTRY held consultations with CHINA — Beijing, Beijing, China",
+      "description": "Avg tone 0.5, 6 mentions.",
+      "lat": 39.9289,
+      "lon": 116.388,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241962"
+    },
+    {
+      "id": "gdelt-1336914653",
+      "date": "2026-12-08",
+      "title": "MYANMAR provided aid — Geneva, Genè, Switzerland",
+      "description": "Avg tone -6.5, 6 mentions.",
+      "lat": 46.1956,
+      "lon": 6.14811,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://thefrontierpost.com/myanmar-must-break-cycle-of-impunity-after-genocide-ruling-un-rights-chief/"
+    },
+    {
+      "id": "gdelt-1336914004",
+      "date": "2026-12-08",
+      "title": "MANITOBA engaged in diplomatic cooperation — United States",
+      "description": "Avg tone -1.4, 5 mentions.",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://theturtleislandnews.com/index.php/2026/12/07/manitoba-delays-takeover-of-key-child-services-agency-as-first-nations-push-back/"
+    },
+    {
+      "id": "gdelt-1336914005",
+      "date": "2026-12-08",
+      "title": "CANADA protested against — United States",
+      "description": "Avg tone -0.5, 5 mentions.",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -6.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://theturtleislandnews.com/index.php/2026/12/07/youth-lead-day-of-action-against-bill-c-39-during-assembly-of-first-nations-gathering/"
+    },
+    {
+      "id": "gdelt-1336914042",
+      "date": "2026-12-08",
+      "title": "GREEK engaged in diplomatic cooperation — Greece",
+      "description": "Avg tone -2.2, 5 mentions.",
+      "lat": 39,
+      "lon": 22,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241953"
+    },
+    {
+      "id": "gdelt-1336914043",
+      "date": "2026-12-08",
+      "title": "GREEK coerced — Greece",
+      "description": "Avg tone -2.2, 5 mentions.",
+      "lat": 39,
+      "lon": 22,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241953"
+    },
+    {
+      "id": "gdelt-1336914132",
+      "date": "2026-12-08",
+      "title": "BAHRAIN engaged in diplomatic cooperation with CABINET — Bahrain",
+      "description": "Avg tone 15.4, 5 mentions.",
+      "lat": 26,
+      "lon": 50.5,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.gdnonline.com:443/Details/1415195"
+    },
+    {
+      "id": "gdelt-1336914247",
+      "date": "2026-12-08",
+      "title": "POLICE engaged in diplomatic cooperation with GREEK — Greece",
+      "description": "Avg tone -2.2, 5 mentions.",
+      "lat": 39,
+      "lon": 22,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241953"
     },
     {
       "id": "us6000ufsm",
@@ -1677,9 +1677,9 @@
       "id": "us6000ucfm",
       "date": "2026-11-21",
       "title": "M6.7 earthquake — 7 km ENE of Carhuamayo, Peru",
-      "description": "Magnitude 6.7 recorded 2026-11-21T00:09:21.810Z.",
-      "lat": -10.8889,
-      "lon": -75.966,
+      "description": "Magnitude 6.7 recorded 2026-11-21T00:09:21.812Z.",
+      "lat": -10.8924,
+      "lon": -75.9648,
       "severity": 3,
       "lenses": [
         "security",
@@ -1761,23 +1761,23 @@
   "sectors": [
     {
       "sector": "Energy",
-      "pctChange": 0.1273
+      "pctChange": -0.6676
     },
     {
       "sector": "Technology",
-      "pctChange": -3.7585
+      "pctChange": -2.2262
     },
     {
       "sector": "Agriculture",
-      "pctChange": -0.4511
+      "pctChange": -0.1888
     },
     {
       "sector": "Defense",
-      "pctChange": -0.773
+      "pctChange": -1.681
     },
     {
       "sector": "Consumer Goods",
-      "pctChange": 1.0033
+      "pctChange": -0.1835
     }
   ],
   "metroReadings": [
