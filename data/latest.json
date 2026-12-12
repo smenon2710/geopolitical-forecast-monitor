@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T04:13:16.287Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T03:59:24.887Z",
   "dataQuality": "stale",
   "lenses": [
     {
       "lens": "costOfLiving",
       "severity": 0,
       "oneLiner": "Prices You Pay: calm today. How fast prices are rising — -0.08%.",
-      "narrative": "Prices are rising -0.08%, and gas is $3.46/gal, down -1.2%. Housing costs are 0.41%, food costs are 0.52%, and energy costs are -4.56%.",
+      "narrative": "Overall prices slipped 0.08 percent. Gas is $3.46 a gallon, down 1.2 percent from last week. Housing costs rose 0.41 percent, food costs rose 0.52 percent, and energy costs fell 4.56 percent.",
       "metrics": [
         {
           "label": "How fast prices are rising",
@@ -40,22 +40,22 @@
     {
       "lens": "investments",
       "severity": 2,
-      "oneLiner": "Your Savings: elevated today. The stock market today — -2.93%.",
-      "narrative": "The stock market is down -2.93% today. One industry swung 4.15%. Borrowing costs are 4.92%.",
+      "oneLiner": "Your Savings: elevated today. The stock market today — 0.25%.",
+      "narrative": "The stock market ticked up 0.25 percent today. One industry moved 4.81 percent. Long-term borrowing costs sit at 4.93 percent, up 0.01 point from yesterday.",
       "metrics": [
         {
           "label": "The stock market today",
-          "value": "-2.93%",
+          "value": "0.25%",
           "sourceName": "Alpha Vantage (S&P 500)"
         },
         {
           "label": "Biggest industry swing",
-          "value": "4.15%",
+          "value": "4.81%",
           "sourceName": "Alpha Vantage"
         },
         {
           "label": "Cost of long-term borrowing",
-          "value": "4.92% (-0.09pt today)",
+          "value": "4.93% (+0.01pt today)",
           "sourceName": "FRED (DGS10)"
         }
       ],
@@ -65,7 +65,7 @@
       "lens": "standardOfLiving",
       "severity": 0,
       "oneLiner": "Jobs & Paychecks: calm today. Jobs picture — -0.10pt unemployment.",
-      "narrative": "The jobs picture is -0.10pt. Paychecks vs inflation are +0.29pt. The economy is growing +1.05%.",
+      "narrative": "Unemployment fell by 0.10 point. Wages are beating inflation by 0.29 point. The economy expanded 1.05 percent.",
       "metrics": [
         {
           "label": "Jobs picture",
@@ -89,7 +89,7 @@
       "lens": "security",
       "severity": 3,
       "oneLiner": "Safety & Tension: high today. Global tension level — -10.0.",
-      "narrative": "Tension is -10.0. There was a M7.4 earthquake.",
+      "narrative": "Global tension is at minus 10 on a scale from minus 10 (tense) to plus 10 (cooperative). The largest recent earthquake was magnitude 7.4.",
       "metrics": [
         {
           "label": "Global tension level",
@@ -108,7 +108,7 @@
       "lens": "dailyRoutine",
       "severity": 0,
       "oneLiner": "Everyday Life: calm today. Cost of getting around — -1.2% this week.",
-      "narrative": "Getting around costs -1.2% this week. Weekly travel cost is -1.2%",
+      "narrative": "The cost of getting around dropped 1.2 percent this week. It's down 1.2 percent from last week.",
       "metrics": [
         {
           "label": "Cost of getting around",
@@ -548,123 +548,123 @@
       "unit": "index",
       "points": [
         {
-          "date": "2026-11-12",
+          "date": "2026-11-13",
           "value": 0
         },
         {
-          "date": "2026-11-13",
+          "date": "2026-11-14",
           "value": 0.63
         },
         {
-          "date": "2026-11-14",
+          "date": "2026-11-15",
           "value": 1.25
         },
         {
-          "date": "2026-11-15",
+          "date": "2026-11-16",
           "value": 1.85
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-11-17",
           "value": 2.41
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "value": 2.93
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-11-19",
           "value": 3.4
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-20",
           "value": 3.81
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-21",
           "value": 4.17
         },
         {
-          "date": "2026-11-21",
+          "date": "2026-11-22",
           "value": 4.46
         },
         {
-          "date": "2026-11-22",
+          "date": "2026-11-23",
           "value": 4.7
         },
         {
-          "date": "2026-11-23",
+          "date": "2026-11-24",
           "value": 4.88
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "value": 5.01
         },
         {
-          "date": "2026-11-25",
+          "date": "2026-11-26",
           "value": 5.11
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-11-27",
           "value": 5.17
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-11-28",
           "value": 5.21
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "value": 5.25
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-11-30",
           "value": 5.28
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "value": 5.34
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "value": 5.42
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "value": 5.53
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "value": 5.69
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "value": 5.91
         },
         {
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "value": 6.18
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "value": 6.51
         },
         {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "value": 6.89
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "value": 7.34
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "value": 7.84
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "value": 8.39
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "value": 10
         }
       ]
@@ -1422,6 +1422,20 @@
       "sourceUrl": "https://news.am/en/news/1054539"
     },
     {
+      "id": "aka2026yltogv",
+      "date": "2026-12-11",
+      "title": "M5.2 earthquake — 8 km NNW of Minto, Alaska",
+      "description": "Magnitude 5.2 recorded 2026-12-11T05:00:44.616Z.",
+      "lat": 65.228,
+      "lon": -149.4,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
       "id": "ci41586944",
       "date": "2026-12-07",
       "title": "M3.6 earthquake — 9 km WSW of Hermosa Beach, CA",
@@ -1761,23 +1775,23 @@
   "sectors": [
     {
       "sector": "Energy",
-      "pctChange": -1.6396
+      "pctChange": -4.8066
     },
     {
       "sector": "Technology",
-      "pctChange": -4.1462
+      "pctChange": 1.2127
     },
     {
       "sector": "Agriculture",
-      "pctChange": -0.152
+      "pctChange": -0.8371
     },
     {
       "sector": "Defense",
-      "pctChange": -2.1351
+      "pctChange": 1.2704
     },
     {
       "sector": "Consumer Goods",
-      "pctChange": -1.6194
+      "pctChange": -0.7007
     }
   ],
   "metroReadings": [
