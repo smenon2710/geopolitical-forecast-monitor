@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T02:21:59.881Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T08:21:57.072Z",
   "dataQuality": "stale",
   "lenses": [
     {
       "lens": "costOfLiving",
       "severity": 0,
       "oneLiner": "Prices You Pay: calm today. How fast prices are rising — -0.08%.",
-      "narrative": "Prices You Pay is calm today. How fast prices are rising: -0.08%. Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "narrative": "Prices you pay are -0.08%. Gas at the pump is $3.46/gal, -1.2% wk/wk. Housing costs 0.41%.",
       "metrics": [
         {
           "label": "How fast prices are rising",
@@ -18,29 +18,44 @@
           "label": "Price at the pump",
           "value": "$3.46/gal (-1.2% wk/wk)",
           "sourceName": "EIA"
+        },
+        {
+          "label": "Housing costs",
+          "value": "0.41%",
+          "sourceName": "BLS"
+        },
+        {
+          "label": "Food costs",
+          "value": "0.52%",
+          "sourceName": "BLS"
+        },
+        {
+          "label": "Energy costs",
+          "value": "-4.56%",
+          "sourceName": "BLS"
         }
       ],
       "dataQuality": "live"
     },
     {
       "lens": "investments",
-      "severity": 2,
-      "oneLiner": "Your Savings: elevated today. The stock market today — 0.25%.",
-      "narrative": "Your Savings is elevated today. The stock market today: 0.25%. Biggest industry swing: 4.81%. Cost of long-term borrowing: 4.93% (+0.01pt today).",
+      "severity": 1,
+      "oneLiner": "Your Savings: watch today. The stock market today — -1.11%.",
+      "narrative": "The stock market is -1.11%. One industry swung 1.85%. Long-term borrowing costs 4.88%.",
       "metrics": [
         {
           "label": "The stock market today",
-          "value": "0.25%",
+          "value": "-1.11%",
           "sourceName": "Alpha Vantage (S&P 500)"
         },
         {
           "label": "Biggest industry swing",
-          "value": "4.81%",
+          "value": "1.85%",
           "sourceName": "Alpha Vantage"
         },
         {
           "label": "Cost of long-term borrowing",
-          "value": "4.93% (+0.01pt today)",
+          "value": "4.88% (-0.05pt today)",
           "sourceName": "FRED (DGS10)"
         }
       ],
@@ -50,7 +65,7 @@
       "lens": "standardOfLiving",
       "severity": 0,
       "oneLiner": "Jobs & Paychecks: calm today. Jobs picture — -0.10pt unemployment.",
-      "narrative": "Jobs & Paychecks is calm today. Jobs picture: -0.10pt unemployment. Are paychecks keeping up with prices?: +0.29pt vs inflation. Is the economy growing?: +1.05% GDP.",
+      "narrative": "Jobs picture -0.10pt unemployment. Paychecks +0.29pt vs inflation. Economy +1.05% GDP.",
       "metrics": [
         {
           "label": "Jobs picture",
@@ -74,7 +89,7 @@
       "lens": "security",
       "severity": 3,
       "oneLiner": "Safety & Tension: high today. Global tension level — -10.0.",
-      "narrative": "Safety & Tension is high today. Global tension level: -10.0. Biggest recent earthquake: M7.4.",
+      "narrative": "Global tension -10.0. Recent earthquake M7.4.",
       "metrics": [
         {
           "label": "Global tension level",
@@ -93,7 +108,7 @@
       "lens": "dailyRoutine",
       "severity": 0,
       "oneLiner": "Everyday Life: calm today. Cost of getting around — -1.2% this week.",
-      "narrative": "Everyday Life is calm today. Cost of getting around: -1.2% this week.",
+      "narrative": "Cost of getting around -1.2% this week. Getting around -1.2% this week.",
       "metrics": [
         {
           "label": "Cost of getting around",
@@ -533,123 +548,123 @@
       "unit": "index",
       "points": [
         {
-          "date": "2026-11-15",
+          "date": "2026-11-16",
           "value": 0
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-11-17",
           "value": 0.63
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "value": 1.25
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-11-19",
           "value": 1.85
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-20",
           "value": 2.41
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-21",
           "value": 2.93
         },
         {
-          "date": "2026-11-21",
+          "date": "2026-11-22",
           "value": 3.4
         },
         {
-          "date": "2026-11-22",
+          "date": "2026-11-23",
           "value": 3.81
         },
         {
-          "date": "2026-11-23",
+          "date": "2026-11-24",
           "value": 4.17
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "value": 4.46
         },
         {
-          "date": "2026-11-25",
+          "date": "2026-11-26",
           "value": 4.7
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-11-27",
           "value": 4.88
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-11-28",
           "value": 5.01
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "value": 5.11
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-11-30",
           "value": 5.17
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "value": 5.21
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "value": 5.25
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "value": 5.28
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "value": 5.34
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "value": 5.42
         },
         {
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "value": 5.53
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "value": 5.69
         },
         {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "value": 5.91
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "value": 6.18
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "value": 6.51
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "value": 6.89
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "value": 7.34
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "value": 7.84
         },
         {
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "value": 8.39
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "value": 10
         }
       ]
@@ -1409,10 +1424,10 @@
     {
       "id": "us7000u61t",
       "date": "2026-12-13",
-      "title": "M5.4 earthquake — 79 km ENE of Dingxi, China",
-      "description": "Magnitude 5.4 recorded 2026-12-13T21:13:21.074Z.",
-      "lat": 35.8989,
-      "lon": 105.4051,
+      "title": "M5.4 earthquake — 73 km ENE of Dingxi, China",
+      "description": "Magnitude 5.4 recorded 2026-12-13T21:13:20.947Z.",
+      "lat": 35.8443,
+      "lon": 105.3684,
       "severity": 2,
       "lenses": [
         "security",
@@ -1774,24 +1789,265 @@
   "sectors": [
     {
       "sector": "Energy",
-      "pctChange": -4.8066
+      "pctChange": -0.9181
     },
     {
       "sector": "Technology",
-      "pctChange": 1.2127
+      "pctChange": -1.8453
     },
     {
       "sector": "Agriculture",
-      "pctChange": -0.8371
+      "pctChange": 0.0767
     },
     {
       "sector": "Defense",
-      "pctChange": 1.2704
+      "pctChange": -0.8045
     },
     {
       "sector": "Consumer Goods",
-      "pctChange": -0.7007
+      "pctChange": -0.2576
     }
   ],
-  "metroReadings": []
+  "metroReadings": [
+    {
+      "metroId": "nyc",
+      "metroName": "New York",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — -0.12% since last month.",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: -0.12% since last month. Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.12% since last month",
+          "sourceName": "BLS (New York CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "la",
+      "metroName": "Los Angeles",
+      "severity": 3,
+      "oneLiner": "Prices You Pay: high today. How fast prices are rising here — -0.65% since last month.",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: -0.65% since last month. Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.65% since last month",
+          "sourceName": "BLS (Los Angeles CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "chicago",
+      "metroName": "Chicago",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — -0.49% since last month.",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: -0.49% since last month. Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.49% since last month",
+          "sourceName": "BLS (Chicago CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "houston",
+      "metroName": "Houston",
+      "severity": 3,
+      "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 1.26% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 1.26% since last published reading (2 months ago). Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "1.26% since last published reading (2 months ago)",
+          "sourceName": "BLS (Houston CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "miami",
+      "metroName": "Miami",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.63% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.63% since last published reading (2 months ago). Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.63% since last published reading (2 months ago)",
+          "sourceName": "BLS (Miami CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "dallas",
+      "metroName": "Dallas",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — -0.69% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: -0.69% since last published reading (2 months ago). Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.69% since last published reading (2 months ago)",
+          "sourceName": "BLS (Dallas CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "sf",
+      "metroName": "San Francisco Bay Area",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — 0.46% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.46% since last published reading (2 months ago). Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.46% since last published reading (2 months ago)",
+          "sourceName": "BLS (San Francisco Bay Area CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "seattle",
+      "metroName": "Seattle",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — -0.19% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising here: -0.19% since last published reading (2 months ago). Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.19% since last published reading (2 months ago)",
+          "sourceName": "BLS (Seattle CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "boston",
+      "metroName": "Boston",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — 0.01% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising here: 0.01% since last published reading (2 months ago). Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.01% since last published reading (2 months ago)",
+          "sourceName": "BLS (Boston CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "denver",
+      "metroName": "Denver",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — -0.61% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: -0.61% since last published reading (2 months ago). Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.61% since last published reading (2 months ago)",
+          "sourceName": "BLS (Denver CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "dc",
+      "metroName": "Washington",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — 0.41% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.41% since last published reading (2 months ago). Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.41% since last published reading (2 months ago)",
+          "sourceName": "BLS (Washington CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "atlanta",
+      "metroName": "Atlanta",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — 0.10% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising here: 0.10% since last published reading (2 months ago). Price at the pump: $3.46/gal (-1.2% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.10% since last published reading (2 months ago)",
+          "sourceName": "BLS (Atlanta CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$3.46/gal (-1.2% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    }
+  ]
 }
