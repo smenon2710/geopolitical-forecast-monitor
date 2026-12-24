@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T17:50:38.731Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T17:34:40.689Z",
   "dataQuality": "stale",
   "lenses": [
     {
       "lens": "costOfLiving",
       "severity": 0,
       "oneLiner": "Prices You Pay: calm today. How fast prices are rising — -0.08%.",
-      "narrative": "Overall prices dipped slightly by 0.08%. Gas is $4.08 a gallon, down 0.4% this week. Housing and food costs rose 0.41% and 0.52%, while energy costs fell 4.56%.",
+      "narrative": "Prices overall are barely moving, down 0.08 percent. At the pump, a gallon of gas costs $4.08 and is down 0.4 percent this week; housing costs rose 0.41 percent, food costs rose 0.52 percent, and energy costs dropped 4.56 percent.",
       "metrics": [
         {
           "label": "How fast prices are rising",
@@ -40,22 +40,22 @@
     {
       "lens": "investments",
       "severity": 1,
-      "oneLiner": "Your Savings: watch today. The stock market today — -0.38%.",
-      "narrative": "The stock market slipped 0.38% today. The biggest industry move was a 2.28% swing. Long-term borrowing costs are at 5.02%, up 0.04 points.",
+      "oneLiner": "Your Savings: watch today. The stock market today — 0.79%.",
+      "narrative": "Today the stock market moved up 0.79 percent. The biggest swing in an industry was 1.32 percent. Borrowing money for long periods costs 5.02 percent today.",
       "metrics": [
         {
           "label": "The stock market today",
-          "value": "-0.38%",
+          "value": "0.79%",
           "sourceName": "Alpha Vantage (S&P 500)"
         },
         {
           "label": "Biggest industry swing",
-          "value": "2.28%",
+          "value": "1.32%",
           "sourceName": "Alpha Vantage"
         },
         {
           "label": "Cost of long-term borrowing",
-          "value": "5.02% (+0.04pt today)",
+          "value": "5.02% (+0.00pt today)",
           "sourceName": "FRED (DGS10)"
         }
       ],
@@ -65,7 +65,7 @@
       "lens": "standardOfLiving",
       "severity": 0,
       "oneLiner": "Jobs & Paychecks: calm today. Jobs picture — -0.10pt unemployment.",
-      "narrative": "Unemployment fell by 0.10 points. Paychecks are outpacing prices by 0.29 points. The economy grew 1.05%.",
+      "narrative": "Unemployment fell by 0.10 percent. Your paychecks grew 0.29 percent faster than inflation. The economy expanded by 1.05 percent.",
       "metrics": [
         {
           "label": "Jobs picture",
@@ -89,7 +89,7 @@
       "lens": "security",
       "severity": 3,
       "oneLiner": "Safety & Tension: high today. Global tension level — -10.0.",
-      "narrative": "Global tension is at -10 on a scale from -10 to +10, meaning it's very tense. The biggest recent earthquake was magnitude 7.4.",
+      "narrative": "Global tension is at the most tense spot, marked -10 on the tension gauge. The latest strong quake reached magnitude 7.4.",
       "metrics": [
         {
           "label": "Global tension level",
@@ -102,13 +102,13 @@
           "sourceName": "USGS"
         }
       ],
-      "dataQuality": "stale"
+      "dataQuality": "live"
     },
     {
       "lens": "dailyRoutine",
       "severity": 0,
       "oneLiner": "Everyday Life: calm today. Cost of getting around — -0.4% this week.",
-      "narrative": "The cost of getting around dropped 0.4% this week. That means a little less spent on gas or transit.",
+      "narrative": "Getting around costs 0.4 percent less this week. Overall everyday life is staying calm for now.",
       "metrics": [
         {
           "label": "Cost of getting around",
@@ -548,123 +548,123 @@
       "unit": "index",
       "points": [
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "value": 0
         },
         {
-          "date": "2026-11-25",
+          "date": "2026-11-26",
           "value": 0.63
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-11-27",
           "value": 1.25
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-11-28",
           "value": 1.85
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "value": 2.41
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-11-30",
           "value": 2.93
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "value": 3.4
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "value": 3.81
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "value": 4.17
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "value": 4.46
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "value": 4.7
         },
         {
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "value": 4.88
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "value": 5.01
         },
         {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "value": 5.11
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "value": 5.17
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "value": 5.21
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "value": 5.25
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "value": 5.28
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "value": 5.34
         },
         {
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "value": 5.42
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "value": 5.53
         },
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "value": 5.69
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "value": 5.91
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "value": 6.18
         },
         {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "value": 6.51
         },
         {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "value": 6.89
         },
         {
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "value": 7.34
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "value": 7.84
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "value": 8.39
         },
         {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "value": 10
         }
       ]
@@ -672,754 +672,754 @@
   ],
   "events": [
     {
-      "id": "gdelt-1317613311",
-      "date": "2026-08-10",
-      "title": "FINNISH made an appeal — Helsinki, Eteläuomen Läi, Finland",
-      "description": "Avg tone 1.0, 15 mentions.",
-      "lat": 60.1756,
-      "lon": 24.9342,
+      "id": "gdelt-1339578088",
+      "date": "2026-12-24",
+      "title": "BELGIUM made an appeal — Belgium",
+      "description": "Avg tone -4.5, 30 mentions.",
+      "lat": 50.833333,
+      "lon": 4,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 3,
       "sourceName": "GDELT",
-      "sourceUrl": "https://news.am/en/news/1054374"
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno"
     },
     {
-      "id": "gdelt-1317613228",
-      "date": "2026-08-10",
-      "title": "COMMUNITY engaged in diplomatic cooperation with IRELAND — Belfast, Belfast, United Kingdom",
-      "description": "Avg tone 3.4, 12 mentions.",
-      "lat": 54.5833,
-      "lon": -5.93333,
+      "id": "gdelt-1339578267",
+      "date": "2026-12-24",
+      "title": "GERMANY provided aid to POLICE — Findel, Nordrhein-Westfalen, Germany",
+      "description": "Avg tone -3.9, 20 mentions.",
+      "lat": 52.2333,
+      "lon": 8.91667,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 3.4,
+      "goldstein": 7.4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.dissexpress.co.uk/national/more-than-1-6-million-people-estimated-to-have-attended-fleadh-in-belfast-170383/"
+      "sourceUrl": "https://www.chronicle.lu/category/luxembourg/65413-police-pursue-motorist-into-germany-following-incident-in-luxembourg-hamm"
     },
     {
-      "id": "gdelt-1317612928",
-      "date": "2025-08-10",
-      "title": "AZERBAIJAN engaged in material cooperation — Azerbaijan",
-      "description": "Avg tone -1.6, 10 mentions.",
-      "lat": 40.5,
-      "lon": 47.5,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 6.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://en.apa.az/energy-and-industry/azerbaijans-non-oil-exports-increase-by-over-18-519721"
-    },
-    {
-      "id": "gdelt-1317612985",
-      "date": "2026-08-10",
-      "title": "GREECE made an appeal — Port Said, Bur Said, Egypt",
-      "description": "Avg tone 0.7, 10 mentions.",
-      "lat": 31.2565,
-      "lon": 32.2841,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.rustourismnews.com/2026/08/10/astoria-grande-moves-all-cruise-departures-from-sochi-to-antalya/"
-    },
-    {
-      "id": "gdelt-1317612992",
-      "date": "2026-08-10",
-      "title": "ANDHRA PRADESH held consultations — India",
-      "description": "Avg tone 0.7, 10 mentions.",
-      "lat": 20,
-      "lon": 77,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/rss-coordination-meeting-of-32-outfits-to-be-held-in-andhra-pradesh-from-august-19-21/articleshow/133106102.cms"
-    },
-    {
-      "id": "gdelt-1317613001",
-      "date": "2026-08-10",
-      "title": "ISRAELI expressed intent to cooperate — Tel Aviv, Tel Aviv, Israel",
-      "description": "Avg tone 0.6, 10 mentions.",
-      "lat": 32.0667,
-      "lon": 34.7667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://ejewishphilanthropy.com/philanthropic-entrepreneurs-israeli-giving-13-years-on/"
-    },
-    {
-      "id": "gdelt-1317613046",
-      "date": "2026-08-10",
-      "title": "AFRICA engaged in diplomatic cooperation with CHAD — Chad",
-      "description": "Avg tone 6.1, 10 mentions.",
-      "lat": 15,
-      "lon": 19,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://afreximbank.africa-newsroom.com/press/afreximbank-extends-eur110million-facility-to-chad-in-largest-ever-financing-support-to-the-country"
-    },
-    {
-      "id": "gdelt-1317613048",
-      "date": "2026-08-10",
-      "title": "AFRICA yielded to ZAMBIA — Zambia",
-      "description": "Avg tone -6.8, 10 mentions.",
-      "lat": -15,
-      "lon": 30,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.africa-newsroom.com/press/zambia-stalled-reforms-risk-reversing-human-rights-gains"
-    },
-    {
-      "id": "gdelt-1317613052",
-      "date": "2026-08-10",
-      "title": "DUBAI engaged in diplomatic cooperation with GOVERNMENT — Dubai, Dubayy, United Arab Emirates",
-      "description": "Avg tone 1.0, 10 mentions.",
-      "lat": 25.2522,
-      "lon": 55.28,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 8,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.rustourismnews.com/2026/08/10/what-can-you-pay-for-with-crypto-in-dubai-in-2026/"
-    },
-    {
-      "id": "gdelt-1317613063",
-      "date": "2026-08-10",
-      "title": "AZERBAIJAN engaged in material cooperation — Azerbaijan",
-      "description": "Avg tone -1.6, 10 mentions.",
-      "lat": 40.5,
-      "lon": 47.5,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 6.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://en.apa.az/energy-and-industry/azerbaijans-non-oil-exports-increase-by-over-18-519721"
-    },
-    {
-      "id": "gdelt-1317613081",
-      "date": "2026-08-10",
-      "title": "BAKU engaged in diplomatic cooperation with SIKH — Haryana, Haryana, India",
-      "description": "Avg tone -2.4, 10 mentions.",
-      "lat": 29.6161,
-      "lon": 76.9806,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://news.az/news/baku-initiative-group-voices-solidarity-with-sikhs-protesting-in-india"
-    },
-    {
-      "id": "gdelt-1317613084",
-      "date": "2026-08-10",
-      "title": "ILHAM ALIYEV issued a demand — Azerbaijan",
-      "description": "Avg tone 8.7, 10 mentions.",
-      "lat": 40.5,
-      "lon": 47.5,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://en.apa.az/official-news/azerbaijan-ukraine-healthcare-cooperation-agreement-approved-519702"
-    },
-    {
-      "id": "gdelt-1317613150",
-      "date": "2026-08-10",
-      "title": "XI JINPING made an appeal — Yangtze River, China (general), China",
-      "description": "Avg tone -6.1, 10 mentions.",
-      "lat": 31.7867,
-      "lon": 121.141,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.hindustantimes.com/world-news/typhoon-dolphin-china-shanghai-flights-ferries-trains-landfall-red-alert-101786351394207.html"
-    },
-    {
-      "id": "gdelt-1317613161",
-      "date": "2026-08-10",
-      "title": "COLOMBIA fought REBEL LEADER — Espriella, NariñO, Colombia",
-      "description": "Avg tone -6.3, 10 mentions.",
-      "lat": 1.43333,
-      "lon": -77.4167,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5yrljp9x9eo"
-    },
-    {
-      "id": "gdelt-1317613294",
-      "date": "2026-08-10",
-      "title": "SPAIN protested against — Spain",
-      "description": "Avg tone -5.6, 10 mentions.",
-      "lat": 40,
-      "lon": -4,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -6.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://news.am/en/news/1054552"
-    },
-    {
-      "id": "gdelt-1317613295",
-      "date": "2026-08-10",
-      "title": "SPAIN fought AFRICA — Madrid, Madrid, Spain",
-      "description": "Avg tone -6.7, 10 mentions.",
-      "lat": 40.4,
-      "lon": -3.68333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -9.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.pakistantoday.com.pk/2026/08/10/spain-starts-checks-on-italy-arrivals-as-ceuta-row-deepens"
-    },
-    {
-      "id": "gdelt-1317613296",
-      "date": "2026-08-10",
-      "title": "SPAIN engaged in diplomatic cooperation with EUROPEAN — Spain",
-      "description": "Avg tone 10.4, 10 mentions.",
-      "lat": 40,
-      "lon": -4,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.parking.net/parking-news/go2sim/announces-strategic-partnership-with-stc"
-    },
-    {
-      "id": "gdelt-1317613307",
-      "date": "2026-08-10",
-      "title": "EUROPEAN reduced relations with BOEING — Prague, Praha, Hlavníesto, Czech Republic",
-      "description": "Avg tone -0.9, 10 mentions.",
-      "lat": 50.0833,
-      "lon": 14.4667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.rustourismnews.com/2026/08/10/emirates-suspends-a380-flights-to-prague-and-glasgow/"
-    },
-    {
-      "id": "gdelt-1317613309",
-      "date": "2026-08-10",
-      "title": "EUROPE engaged in material cooperation with RUSSIA — Russia",
-      "description": "Avg tone -0.7, 10 mentions.",
-      "lat": 60,
-      "lon": 100,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 6.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://news.am/en/news/1054499"
-    },
-    {
-      "id": "gdelt-1317613353",
-      "date": "2026-08-10",
-      "title": "UNITED KINGDOM made an appeal to COMPANY — Llanasa, Flintshire, United Kingdom",
-      "description": "Avg tone -0.7, 10 mentions.",
-      "lat": 53.3167,
-      "lon": -3.35,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.walesonline.co.uk/news/wales-news/worries-over-plans-house-asylum-34433389"
-    },
-    {
-      "id": "gdelt-1317613354",
-      "date": "2026-08-10",
-      "title": "UNITED KINGDOM yielded to COMPANY — Flintshire, Flintshire, United Kingdom",
-      "description": "Avg tone -0.7, 10 mentions.",
-      "lat": 53.25,
-      "lon": -3.16667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.walesonline.co.uk/news/wales-news/worries-over-plans-house-asylum-34433389"
-    },
-    {
-      "id": "gdelt-1317613382",
-      "date": "2026-08-10",
-      "title": "UNITED KINGDOM made an appeal — English Channel, United Kingdom (general), United Kingdom",
-      "description": "Avg tone -5.5, 10 mentions.",
-      "lat": 54.5833,
-      "lon": -3.68333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://news.az/news/record-230-migrants-cross-english-channel-in-single-boat"
-    },
-    {
-      "id": "gdelt-1317613419",
-      "date": "2026-08-10",
-      "title": "GOVERNMENT engaged in diplomatic cooperation with DUBAI — Dubai, Dubayy, United Arab Emirates",
-      "description": "Avg tone 1.0, 10 mentions.",
-      "lat": 25.2522,
-      "lon": 55.28,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 8,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.rustourismnews.com/2026/08/10/what-can-you-pay-for-with-crypto-in-dubai-in-2026/"
-    },
-    {
-      "id": "gdelt-1317613508",
-      "date": "2026-08-10",
-      "title": "ANDHRA PRADESH held consultations — India",
-      "description": "Avg tone 0.7, 10 mentions.",
-      "lat": 20,
-      "lon": 77,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://timesofindia.indiatimes.com/india/rss-coordination-meeting-of-32-outfits-to-be-held-in-andhra-pradesh-from-august-19-21/articleshow/133106102.cms"
-    },
-    {
-      "id": "gdelt-1317613529",
-      "date": "2026-08-10",
-      "title": "KOCHI coerced COMMENTATOR — Thiruvananthapuram, Kerala, India",
-      "description": "Avg tone -3.2, 10 mentions.",
-      "lat": 8.50694,
-      "lon": 76.9569,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://organiser.org/2026/08/10/374404/bharat/keralams-witch-hunt-against-tg-mohandas-weekend-arrest-media-drama-congress-political-spectacle/"
-    },
-    {
-      "id": "gdelt-1317613666",
-      "date": "2026-08-10",
-      "title": "TYRE made an appeal — Malaysia",
-      "description": "Avg tone -0.9, 10 mentions.",
-      "lat": 2.5,
-      "lon": 112.5,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://paultan.org/2026/08/10/icaur-v27-spotted-in-malaysia-rhd-rwd-unit-252-ps-300-nm-1-5t-reev-suv-launching-as-ckd/"
-    },
-    {
-      "id": "gdelt-1317613676",
-      "date": "2026-08-10",
-      "title": "MOLDOVA reduced relations with RUSSIA — Crocmaz, Stefan-Voda, Moldova",
-      "description": "Avg tone -3.5, 10 mentions.",
-      "lat": 46.4519,
-      "lon": 29.9825,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://en.apa.az/social/moldova-recalls-ambassador-to-russia-after-drone-explodes-near-homes-519724"
-    },
-    {
-      "id": "gdelt-1317613705",
-      "date": "2026-08-10",
-      "title": "BOEING expressed intent to cooperate with PRAGUE — Prague, Praha, Hlavníesto, Czech Republic",
-      "description": "Avg tone -0.9, 10 mentions.",
-      "lat": 50.0833,
-      "lon": 14.4667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.rustourismnews.com/2026/08/10/emirates-suspends-a380-flights-to-prague-and-glasgow/"
-    },
-    {
-      "id": "gdelt-1317613713",
-      "date": "2026-08-10",
-      "title": "NIGERIA made an appeal to MIGRANT — Israel",
-      "description": "Avg tone -0.7, 10 mentions.",
-      "lat": 31.5,
-      "lon": 34.75,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.dailymail.com/news/article-16041601/Proportion-voters-think-migration-bad-UK-jumps.html"
-    },
-    {
-      "id": "gdelt-1317613729",
-      "date": "2026-08-10",
-      "title": "DEMONSTRATOR protested against SPANISH — Spain",
-      "description": "Avg tone -5.6, 10 mentions.",
-      "lat": 40,
-      "lon": -4,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -6.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://news.am/en/news/1054552"
-    },
-    {
-      "id": "gdelt-1317613755",
-      "date": "2026-08-10",
-      "title": "PAKISTAN held consultations with COMMUNITY — Pakistan",
-      "description": "Avg tone 7.3, 10 mentions.",
-      "lat": 30,
-      "lon": 70,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.pakistantoday.com.pk/2026/08/10/pakistan-envoy-urges-stronger-economic-partnership-with-us"
-    },
-    {
-      "id": "gdelt-1317613791",
-      "date": "2026-08-10",
-      "title": "RUSSIA expressed intent to cooperate — Chennai, Tamil Nadu, India",
-      "description": "Avg tone -1.9, 10 mentions.",
-      "lat": 13.0833,
-      "lon": 80.2833,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 5.2,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/economy/foreign-trade/russia-explores-rail-link-to-india-to-bypass-maritime-chokepoints/articleshow/133105859.cms"
-    },
-    {
-      "id": "gdelt-1317613884",
-      "date": "2026-08-10",
-      "title": "TURKISH rejected — Cappadocia, Turkey (general), Turkey",
-      "description": "Avg tone -0.6, 9 mentions.",
-      "lat": 38.65,
-      "lon": 34.8333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.liverpoolecho.co.uk/travel/cheshire-couple-miss-973-flight-34431914"
-    },
-    {
-      "id": "gdelt-1317613030",
-      "date": "2026-08-10",
-      "title": "KYIV engaged in diplomatic cooperation — Warsaw, (PL67), Poland",
-      "description": "Avg tone -1.5, 8 mentions.",
-      "lat": 52.25,
-      "lon": 21,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://news.am/en/news/1054370"
-    },
-    {
-      "id": "gdelt-1317613072",
-      "date": "2026-08-10",
-      "title": "AZERBAIJAN reduced relations with AMBASSADOR — Azerbaijan",
-      "description": "Avg tone 4.1, 8 mentions.",
-      "lat": 40.5,
-      "lon": 47.5,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://en.apa.az/official-news/azerbaijan-recalls-ambassadors-to-switzerland-and-the-netherlands-519700"
-    },
-    {
-      "id": "gdelt-1317613079",
-      "date": "2026-08-10",
-      "title": "AZERBAIJAN reduced relations with THE NETHERLAND — Azerbaijan",
-      "description": "Avg tone 4.1, 8 mentions.",
-      "lat": 40.5,
-      "lon": 47.5,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://en.apa.az/official-news/azerbaijan-recalls-ambassadors-to-switzerland-and-the-netherlands-519700"
-    },
-    {
-      "id": "gdelt-1317613133",
-      "date": "2026-08-10",
-      "title": "CANADA reduced relations with BRITISH — United Kingdom",
-      "description": "Avg tone -1.0, 8 mentions.",
+      "id": "gdelt-1339578323",
+      "date": "2026-12-24",
+      "title": "SPANISH expressed intent to cooperate with BRITISH — United Kingdom",
+      "description": "Avg tone -4.6, 20 mentions.",
       "lat": 54,
       "lon": -4,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": -4,
+      "goldstein": 4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://organiser.org/2026/08/10/374365/world/canada-wildfire-20000-evacuated-from-british-columbia-pm-carney-assures-relief-support-as-properties-damaged/"
+      "sourceUrl": "https://jonathanturley.org/2026/12/24/john-cleese-expects-the-british-inquisition-comedian-defies-censors-after-conviction-of-retired-police-officer-for-malicious-communications/"
     },
     {
-      "id": "gdelt-1317613159",
-      "date": "2026-08-10",
-      "title": "COLOMBIA fought DISSIDENT — Espriella, NariñO, Colombia",
-      "description": "Avg tone -6.3, 8 mentions.",
-      "lat": 1.43333,
-      "lon": -77.4167,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c5yrljp9x9eo"
-    },
-    {
-      "id": "gdelt-1317613203",
-      "date": "2026-08-10",
-      "title": "MISCREANT assaulted ASSAM — Dhemaji, Assam, India",
-      "description": "Avg tone -9.2, 8 mentions.",
-      "lat": 27.4833,
-      "lon": 94.5833,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -9.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.hindustantimes.com/india-news/injured-toll-in-assam-arunachal-border-firing-situation-almost-resolved-says-cm-sarma-101786363782237.html"
-    },
-    {
-      "id": "gdelt-1317613226",
-      "date": "2026-08-10",
-      "title": "COMMUNITY engaged in diplomatic cooperation with UNITED KINGDOM — Belfast, Belfast, United Kingdom",
-      "description": "Avg tone 3.4, 8 mentions.",
-      "lat": 54.5833,
-      "lon": -5.93333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.dissexpress.co.uk/national/more-than-1-6-million-people-estimated-to-have-attended-fleadh-in-belfast-170383/"
-    },
-    {
-      "id": "gdelt-1317613355",
-      "date": "2026-08-10",
-      "title": "UNITED KINGDOM yielded to BUSINESS — Belfast, Belfast, United Kingdom",
-      "description": "Avg tone 3.4, 8 mentions.",
-      "lat": 54.5833,
-      "lon": -5.93333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.dissexpress.co.uk/national/more-than-1-6-million-people-estimated-to-have-attended-fleadh-in-belfast-170383/"
-    },
-    {
-      "id": "gdelt-1317613367",
-      "date": "2026-08-10",
-      "title": "UNITED KINGDOM engaged in diplomatic cooperation with UNITED KINGDOM — Kenninghall, Norfolk, United Kingdom",
-      "description": "Avg tone 2.7, 8 mentions.",
-      "lat": 52.4333,
-      "lon": 1,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.edp24.co.uk/news/26449683.norfolk-villagers-praised-help-kenninghall-fire/"
-    },
-    {
-      "id": "gdelt-1317613721",
-      "date": "2026-08-10",
-      "title": "NETHERLANDS expressed intent to cooperate — Netherlands",
-      "description": "Avg tone 5.0, 8 mentions.",
-      "lat": 52.5,
-      "lon": 5.75,
+      "id": "gdelt-1339578551",
+      "date": "2026-12-24",
+      "title": "IRELAND expressed intent to cooperate with EMBASSY — Ireland",
+      "description": "Avg tone 2.0, 20 mentions.",
+      "lat": 53,
+      "lon": -8,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.edp24.co.uk/news/26448466.caister-lifeboat-bernard-matthews-returning-village/"
+      "sourceUrl": "https://www.chronicle.lu/category/living-in-luxembourg/65414-irish-embassy-announces-first-cultural-and-business-events-of-2027"
     },
     {
-      "id": "gdelt-1317613361",
-      "date": "2026-08-10",
-      "title": "BRITAIN engaged in diplomatic cooperation with ACTOR — Hartpury, Gloucestershire, United Kingdom",
-      "description": "Avg tone 0.5, 7 mentions.",
-      "lat": 51.9167,
-      "lon": -2.3,
+      "id": "gdelt-1339579315",
+      "date": "2026-12-24",
+      "title": "AMERICAN engaged in diplomatic cooperation with VATICAN — United States",
+      "description": "Avg tone 3.5, 20 mentions.",
+      "lat": 39.828175,
+      "lon": -98.5795,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 3.4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.walesonline.co.uk/lifestyle/showbiz/martin-clunes-shares-major-family-34432461"
+      "sourceUrl": "https://abc7.com/post/pope-leo-xiv-hold-christmas-eve-day-mass/20193336/"
     },
     {
-      "id": "gdelt-1317614006",
-      "date": "2026-08-10",
-      "title": "AMERICAN coerced MADAGASCAR — Ampasindava, Toliara, Madagascar",
-      "description": "Avg tone 5.3, 7 mentions.",
-      "lat": -23.8167,
-      "lon": 44.3667,
+      "id": "gdelt-1339578342",
+      "date": "2026-12-24",
+      "title": "BRITISH expressed intent to cooperate with SPANISH — Spain",
+      "description": "Avg tone -4.6, 16 mentions.",
+      "lat": 40,
+      "lon": -4,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://jonathanturley.org/2026/12/24/john-cleese-expects-the-british-inquisition-comedian-defies-censors-after-conviction-of-retired-police-officer-for-malicious-communications/"
+    },
+    {
+      "id": "gdelt-1339577932",
+      "date": "2026-11-24",
+      "title": "SOUTH EAST ASIA engaged in diplomatic cooperation — Vietnam, Republic Of",
+      "description": "Avg tone -2.1, 10 mentions.",
+      "lat": 16.166667,
+      "lon": 107.833333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dailymail.com/money/pensions/article-16387879/pension-chaos-youre-left-living-pennies.html"
+    },
+    {
+      "id": "gdelt-1339577965",
+      "date": "2026-12-24",
+      "title": "TORONTO expressed intent to cooperate — New York, United States",
+      "description": "Avg tone 1.1, 10 mentions.",
+      "lat": 42.1497,
+      "lon": -74.9384,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.wthitv.com:443/2026/12/24/churchill-downs-agrees-sell-terre-haute-casino-resort-440-million/"
+    },
+    {
+      "id": "gdelt-1339578044",
+      "date": "2026-12-24",
+      "title": "TAIWAN engaged in diplomatic cooperation — Taiwan",
+      "description": "Avg tone 1.3, 10 mentions.",
+      "lat": 24,
+      "lon": 121,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870060"
+    },
+    {
+      "id": "gdelt-1339578129",
+      "date": "2026-12-24",
+      "title": "TORONTO expressed intent to cooperate — New York, United States",
+      "description": "Avg tone 1.1, 10 mentions.",
+      "lat": 42.1497,
+      "lon": -74.9384,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.wthitv.com:443/2026/12/24/churchill-downs-agrees-sell-terre-haute-casino-resort-440-million/"
+    },
+    {
+      "id": "gdelt-1339578228",
+      "date": "2026-12-24",
+      "title": "CUBA issued a demand — Cuba",
+      "description": "Avg tone -2.3, 10 mentions.",
+      "lat": 22,
+      "lon": -79.5,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": -5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.mining-technology.com/news/us-dfc-to-fund-harena-rare-earths/"
+      "sourceUrl": "https://www.cubaheadlines.com/articles/349077"
     },
     {
-      "id": "gdelt-1317614041",
-      "date": "2026-08-10",
-      "title": "YEMEN fought ARMED FORCES — Al-Maha, ?ajjah, Yemen",
-      "description": "Avg tone -8.9, 7 mentions.",
-      "lat": 16.1561,
-      "lon": 43.4487,
+      "id": "gdelt-1339578229",
+      "date": "2026-12-24",
+      "title": "CUBA exhibited military posturing toward MILITARY — Cuba",
+      "description": "Avg tone -0.8, 10 mentions.",
+      "lat": 22,
+      "lon": -79.5,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": -10,
+      "goldstein": -7.2,
       "sourceName": "GDELT",
-      "sourceUrl": "https://news.am/en/news/1054440"
+      "sourceUrl": "https://www.cubaheadlines.com/articles/349074"
     },
     {
-      "id": "gdelt-1317613045",
-      "date": "2026-08-10",
-      "title": "AFGHAN assaulted — Nottinghamshire, Nottinghamshire, United Kingdom",
-      "description": "Avg tone -4.6, 6 mentions.",
-      "lat": 53.1667,
-      "lon": -1,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -9,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.dailymail.com/news/article-16041581/Afghan-asylum-seeker-raped-schoolgirl-woods-masquerading-14-year-old-boy-Snapchat-jailed-nearly-10-years.html"
-    },
-    {
-      "id": "gdelt-1317613057",
-      "date": "2026-08-10",
-      "title": "ARMENIA engaged in material cooperation with UNITED STATES — Georgia, United States",
-      "description": "Avg tone 0.0, 6 mentions.",
-      "lat": 32.9866,
-      "lon": -83.6487,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 6.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://news.am/en/news/1054504"
-    },
-    {
-      "id": "gdelt-1317613070",
-      "date": "2026-08-10",
-      "title": "AZERBAIJAN reduced relations with SWITZERLAND — Liechtenstein",
-      "description": "Avg tone 4.1, 6 mentions.",
-      "lat": 47.166667,
-      "lon": 9.533333,
+      "id": "gdelt-1339578339",
+      "date": "2026-12-24",
+      "title": "LONDON reduced relations — Killerton, Devon, United Kingdom",
+      "description": "Avg tone 0.0, 10 mentions.",
+      "lat": 50.8,
+      "lon": -3.46667,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": -4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://en.apa.az/official-news/azerbaijan-recalls-ambassadors-to-switzerland-and-the-netherlands-519700"
+      "sourceUrl": "https://www.aol.co.uk/articles/christmas-day-set-one-warmest-165712000.html"
     },
     {
-      "id": "gdelt-1317613071",
-      "date": "2026-08-10",
-      "title": "BAKU yielded to STATE MINIST — Baku, Baki*, Azerbaijan",
-      "description": "Avg tone -1.9, 6 mentions.",
+      "id": "gdelt-1339578438",
+      "date": "2026-12-24",
+      "title": "EMBASSY expressed intent to cooperate with IRELAND — Luxembourg",
+      "description": "Avg tone 2.0, 10 mentions.",
+      "lat": 49.75,
+      "lon": 6.166667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.chronicle.lu/category/living-in-luxembourg/65414-irish-embassy-announces-first-cultural-and-business-events-of-2027"
+    },
+    {
+      "id": "gdelt-1339578439",
+      "date": "2026-12-24",
+      "title": "EMBASSY expressed intent to cooperate with IRELAND — Ireland",
+      "description": "Avg tone 2.0, 10 mentions.",
+      "lat": 53,
+      "lon": -8,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.chronicle.lu/category/living-in-luxembourg/65414-irish-embassy-announces-first-cultural-and-business-events-of-2027"
+    },
+    {
+      "id": "gdelt-1339578440",
+      "date": "2026-12-24",
+      "title": "EMBASSY engaged in material cooperation with IRELAND — Ireland",
+      "description": "Avg tone 2.0, 10 mentions.",
+      "lat": 53,
+      "lon": -8,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.chronicle.lu/category/living-in-luxembourg/65414-irish-embassy-announces-first-cultural-and-business-events-of-2027"
+    },
+    {
+      "id": "gdelt-1339578450",
+      "date": "2026-12-24",
+      "title": "AUTHORITIES coerced ISRAEL — Israel",
+      "description": "Avg tone -4.9, 10 mentions.",
+      "lat": 31.5,
+      "lon": 34.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.jns.org/news/israel-news/hold-for-adds-mk-smotrich-slams-authorities-amid-arrest-of-generation-of-victory-founder"
+    },
+    {
+      "id": "gdelt-1339578542",
+      "date": "2026-12-24",
+      "title": "MAHARASHTRA protested against CONGRESS — Mumbai, Maharashtra, India",
+      "description": "Avg tone -8.5, 10 mentions.",
+      "lat": 18.975,
+      "lon": 72.8258,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -6.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.freepressjournal.in/entertainment/mumbai-3-4-congress-workers-arrested-for-spray-painting-gaddar-bjp-dalal-slogans-outside-anupam-khers-office"
+    },
+    {
+      "id": "gdelt-1339578552",
+      "date": "2026-12-24",
+      "title": "IRELAND engaged in material cooperation with EMBASSY — Ireland",
+      "description": "Avg tone 2.0, 10 mentions.",
+      "lat": 53,
+      "lon": -8,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.chronicle.lu/category/living-in-luxembourg/65414-irish-embassy-announces-first-cultural-and-business-events-of-2027"
+    },
+    {
+      "id": "gdelt-1339578608",
+      "date": "2026-12-24",
+      "title": "ISRAEL threatened — Jerusalem, Israel (general), Israel",
+      "description": "Avg tone -2.6, 10 mentions.",
+      "lat": 31.7667,
+      "lon": 35.2333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -7,
+      "sourceName": "GDELT",
+      "sourceUrl": "http://www.jpost.com/israel-news/defense-news/article-919287"
+    },
+    {
+      "id": "gdelt-1339578675",
+      "date": "2026-12-24",
+      "title": "ISRAEL issued a demand to HAMAS — Israel",
+      "description": "Avg tone -1.6, 10 mentions.",
+      "lat": 31.5,
+      "lon": 34.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.jns.org/news/world/catherine-pollard-of-guyana-named-un-leader-for-two-month-term-as-un-leaders"
+    },
+    {
+      "id": "gdelt-1339578745",
+      "date": "2026-12-24",
+      "title": "TOKYO expressed intent to cooperate with JAPANESE — Tokyo, Tokyo, Japan",
+      "description": "Avg tone 2.8, 10 mentions.",
+      "lat": 35.685,
+      "lon": 139.751,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5.2,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nippon.com/en/articles/-/59506"
+    },
+    {
+      "id": "gdelt-1339578811",
+      "date": "2026-12-24",
+      "title": "LAWMAKER engaged in diplomatic cooperation with AZERBAIJAN — Baku, Baki*, Azerbaijan",
+      "description": "Avg tone 6.4, 10 mentions.",
       "lat": 40.3953,
       "lon": 49.8822,
       "severity": 3,
       "lenses": [
         "security"
       ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "http://www.jpost.com/international/article-919284"
+    },
+    {
+      "id": "gdelt-1339579073",
+      "date": "2026-12-24",
+      "title": "SINGAPORE fought — Bukit Timah, Singapore (general), Singapore",
+      "description": "Avg tone -7.1, 10 mentions.",
+      "lat": 1.34028,
+      "lon": 103.776,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://bdnews24.com/world/south-east-asia/kzi7t571dw"
+    },
+    {
+      "id": "gdelt-1339579129",
+      "date": "2026-12-24",
+      "title": "UKRAINE fought RUSSIA — Moscow, Moskva, Russia",
+      "description": "Avg tone -6.3, 10 mentions.",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-ceasefire-strikes-trump-putin-zelensky-b3107939.html"
+    },
+    {
+      "id": "gdelt-1339578156",
+      "date": "2026-12-24",
+      "title": "CHINESE engaged in diplomatic cooperation with JEWISH — China",
+      "description": "Avg tone 5.3, 8 mentions.",
+      "lat": 35,
+      "lon": 105,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://americanisraelite.com/top-chinese-restaurants-for-christmas/"
+    },
+    {
+      "id": "gdelt-1339578206",
+      "date": "2026-12-24",
+      "title": "POLICE assaulted LAHORE — Lahore, Punjab, Pakistan",
+      "description": "Avg tone -18.1, 8 mentions.",
+      "lat": 31.5497,
+      "lon": 74.3436,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://dunyanews.tv/en/Pakistan/990045-lahore-court-grants-bail-to-raza-dar-in-foreign-women-abduction-rape-"
+    },
+    {
+      "id": "gdelt-1339578278",
+      "date": "2026-12-24",
+      "title": "GREENLAND made an appeal to GREENLAND — Sermitsiaq, Kommuneqarfik Sermersooq, Greenland",
+      "description": "Avg tone 1.7, 8 mentions.",
+      "lat": 63.3667,
+      "lon": -50.2667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://icenews.is/2009/02/22/greenland-wants-new-language-policy/"
+    },
+    {
+      "id": "gdelt-1339578340",
+      "date": "2026-12-24",
+      "title": "BRITISH fought ARGENTINE — Russia",
+      "description": "Avg tone -2.1, 8 mentions.",
+      "lat": 60,
+      "lon": 100,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dualshockers.com/sea-power-ncma-best-strategy-release-2026-war-monty-python/"
+    },
+    {
+      "id": "gdelt-1339578417",
+      "date": "2026-12-24",
+      "title": "FOREIGN MINIST yielded to CHINA — Beijing, Beijing, China",
+      "description": "Avg tone -4.3, 8 mentions.",
+      "lat": 39.9289,
+      "lon": 116.388,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
       "goldstein": 7,
       "sourceName": "GDELT",
-      "sourceUrl": "https://news.am/en/news/1054539"
+      "sourceUrl": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/25/2003870076"
+    },
+    {
+      "id": "gdelt-1339578459",
+      "date": "2026-12-24",
+      "title": "PRIME MINISTER held consultations with TOKYO — Okinawa, Okinawa, Japan",
+      "description": "Avg tone 0.8, 8 mentions.",
+      "lat": 26.3358,
+      "lon": 127.801,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nippon.com/en/articles/-/59513"
+    },
+    {
+      "id": "gdelt-1339578463",
+      "date": "2026-12-24",
+      "title": "KING engaged in material cooperation with MALE — Sapol, Bulacan, Philippines",
+      "description": "Avg tone -1.5, 8 mentions.",
+      "lat": 13.365,
+      "lon": 121.189,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.philstar.com/opinion/2026/12/25/2578995/innocents-shall-inherit-earth"
+    },
+    {
+      "id": "gdelt-1339578464",
+      "date": "2026-12-24",
+      "title": "KING coerced MALE — Sapol, Bulacan, Philippines",
+      "description": "Avg tone -1.5, 8 mentions.",
+      "lat": 13.365,
+      "lon": 121.189,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.2,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.philstar.com/opinion/2026/12/25/2578995/innocents-shall-inherit-earth"
+    },
+    {
+      "id": "gdelt-1339578635",
+      "date": "2026-12-24",
+      "title": "ISRAELI protested against GOVERNMENT — Jerusalem, Israel (general), Israel",
+      "description": "Avg tone -7.6, 8 mentions.",
+      "lat": 31.7667,
+      "lon": 35.2333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -6.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.jns.org/analysis/from-democratic-heroes-to-violent-rioters-israels-protest-double-standard"
+    },
+    {
+      "id": "gdelt-1339578669",
+      "date": "2026-12-24",
+      "title": "ISRAELI assaulted PALESTINIAN — Gaza City, Israel (general), Israel",
+      "description": "Avg tone -10.6, 8 mentions.",
+      "lat": 31.4167,
+      "lon": 34.3333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://english.wafa.ps/Pages/Details/178094"
+    },
+    {
+      "id": "gdelt-1339578670",
+      "date": "2026-12-24",
+      "title": "ISRAELI assaulted PALESTINIAN — Gaza City, Israel (general), Israel",
+      "description": "Avg tone -6.6, 8 mentions.",
+      "lat": 31.4167,
+      "lon": 34.3333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://english.wafa.ps/Pages/Details/178096"
+    },
+    {
+      "id": "gdelt-1339578689",
+      "date": "2026-12-24",
+      "title": "ISRAEL expressed intent to cooperate with UNITED STATES — Yerushalayim, Israel (general), Israel",
+      "description": "Avg tone -1.6, 8 mentions.",
+      "lat": 31.7667,
+      "lon": 35.2333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.theyeshivaworld.com/news/israel-news/2641023/trumps-green-light-israel-reportedly-receives-american-backing-to-resume-gaza-war-if-hamas-refuses-to-disarm.html"
+    },
+    {
+      "id": "gdelt-1339578907",
+      "date": "2026-12-24",
+      "title": "NIGERIAN engaged in diplomatic cooperation — Akwa Ibom State, Akwa Ibom, Nigeria",
+      "description": "Avg tone 4.3, 8 mentions.",
+      "lat": 5,
+      "lon": 7.83333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nigerianeye.com/2026/12/christmas-dont-give-up-on-nigeria.html"
+    },
+    {
+      "id": "gdelt-1339578921",
+      "date": "2026-12-24",
+      "title": "ABUJA made an appeal to MEDIA — Tinubu, Lagos, Nigeria",
+      "description": "Avg tone 4.3, 8 mentions.",
+      "lat": 6.51667,
+      "lon": 3.36667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nigerianeye.com/2026/12/christmas-dont-give-up-on-nigeria.html"
+    },
+    {
+      "id": "gdelt-1339579057",
+      "date": "2026-12-24",
+      "title": "RUSSIA fought UKRAINE — Kyiv, Kyyiv, Misto, Ukraine",
+      "description": "Avg tone -2.4, 8 mentions.",
+      "lat": 50.4333,
+      "lon": 30.5167,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.prokerala.com/news/articles/a1853267.html"
+    },
+    {
+      "id": "gdelt-1339579099",
+      "date": "2026-12-24",
+      "title": "TAIWAN made an appeal — Pingtung County, Pingdong Xian, Taiwan",
+      "description": "Avg tone 0.2, 8 mentions.",
+      "lat": 22.4956,
+      "lon": 120.614,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870059"
+    },
+    {
+      "id": "gdelt-1339579322",
+      "date": "2026-12-24",
+      "title": "MINNEAPOLIS engaged in diplomatic cooperation with SOMALIAN — Minnesota, United States",
+      "description": "Avg tone -8.4, 8 mentions.",
+      "lat": 45.7326,
+      "lon": -93.9196,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.taipeitimes.com/News/world/archives/2026/12/25/2003870089"
+    },
+    {
+      "id": "gdelt-1339577959",
+      "date": "2026-12-24",
+      "title": "AUSTRALIAN threatened — Israel",
+      "description": "Avg tone -3.5, 7 mentions.",
+      "lat": 31.5,
+      "lon": 34.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://americanisraelite.com/international-briefs-december-24-2026/"
+    },
+    {
+      "id": "gdelt-1339578034",
+      "date": "2026-12-24",
+      "title": "LAHORE coerced — Lahore, Punjab, Pakistan",
+      "description": "Avg tone -12.8, 7 mentions.",
+      "lat": 31.5497,
+      "lon": 74.3436,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://dunyanews.tv/en/Pakistan/990045-lahore-court-grants-bail-to-raza-dar-in-foreign-women-abduction-rape-"
+    },
+    {
+      "id": "gdelt-1339578163",
+      "date": "2026-12-24",
+      "title": "BEIJING engaged in diplomatic cooperation with TAIWANESE — Hong Kong",
+      "description": "Avg tone 5.4, 7 mentions.",
+      "lat": 22.25,
+      "lon": 114.166667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/25/2003870074"
+    },
+    {
+      "id": "gdelt-1339577995",
+      "date": "2026-12-24",
+      "title": "BHARAT expressed intent to cooperate — India",
+      "description": "Avg tone 2.6, 6 mentions.",
+      "lat": 20,
+      "lon": 77,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.autocarindia.com/industry/exclusive-volkswagen-group-ceo-to-visit-india-in-2027-jsw-deal-in-focus-441690"
+    },
+    {
+      "id": "gdelt-1339578169",
+      "date": "2026-12-24",
+      "title": "CHRISTIANITY rejected PALESTINIAN — United States",
+      "description": "Avg tone -4.4, 6 mentions.",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://americanisraelite.com/its-time-for-another-misleading-and-very-palestinian-christmas/"
+    },
+    {
+      "id": "gdelt-1339578193",
+      "date": "2026-12-24",
+      "title": "POLICE made an appeal to UNITED KINGDOM — London, London, City of, United Kingdom",
+      "description": "Avg tone -10.1, 6 mentions.",
+      "lat": 51.5,
+      "lon": -0.116667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd66vw04228o"
+    },
+    {
+      "id": "gdelt-1339578195",
+      "date": "2026-12-24",
+      "title": "POLICE coerced UNITED KINGDOM — Eltham, Greenwich, United Kingdom",
+      "description": "Avg tone -10.1, 6 mentions.",
+      "lat": 51.45,
+      "lon": 0.05,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd66vw04228o"
+    },
+    {
+      "id": "gdelt-1339578196",
+      "date": "2026-12-24",
+      "title": "POLICE fought UNITED KINGDOM — Eltham, Greenwich, United Kingdom",
+      "description": "Avg tone -10.1, 6 mentions.",
+      "lat": 51.45,
+      "lon": 0.05,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd66vw04228o"
     },
     {
       "id": "us7000u7bn",
@@ -1672,56 +1672,28 @@
         "dailyRoutine"
       ],
       "sourceName": "USGS"
-    },
-    {
-      "id": "aka2026xhgksb",
-      "date": "2026-11-24",
-      "title": "M4.2 earthquake — 10 km WSW of Point MacKenzie, Alaska",
-      "description": "Magnitude 4.2 recorded 2026-11-24T16:37:31.591Z.",
-      "lat": 61.32,
-      "lon": -150.154,
-      "severity": 1,
-      "lenses": [
-        "security",
-        "dailyRoutine"
-      ],
-      "sourceName": "USGS"
-    },
-    {
-      "id": "us6000ud6h",
-      "date": "2026-11-24",
-      "title": "M6.4 earthquake — Mauritius - Reunion region",
-      "description": "Magnitude 6.4 recorded 2026-11-24T11:06:13.590Z.",
-      "lat": -17.7384,
-      "lon": 65.6899,
-      "severity": 3,
-      "lenses": [
-        "security",
-        "dailyRoutine"
-      ],
-      "sourceName": "USGS"
     }
   ],
   "sectors": [
     {
       "sector": "Energy",
-      "pctChange": 1.4864
+      "pctChange": 0.1465
     },
     {
       "sector": "Technology",
-      "pctChange": -2.2836
+      "pctChange": 1.2565
     },
     {
       "sector": "Agriculture",
-      "pctChange": -0.737
+      "pctChange": 0.9379
     },
     {
       "sector": "Defense",
-      "pctChange": -0.4553
+      "pctChange": 1.3184
     },
     {
       "sector": "Consumer Goods",
-      "pctChange": 0.8022
+      "pctChange": 0.4661
     }
   ],
   "metroReadings": [
