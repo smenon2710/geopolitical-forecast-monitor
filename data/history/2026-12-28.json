@@ -1,0 +1,1885 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T21:23:57.356Z",
+  "dataQuality": "stale",
+  "lenses": [
+    {
+      "lens": "costOfLiving",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising — -0.08%.",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising: -0.08%. Price at the pump: $4.08/gal (-0.4% wk/wk). Housing costs: 0.41%. Food costs: 0.52%. Energy costs: -4.56%.",
+      "metrics": [
+        {
+          "label": "How fast prices are rising",
+          "value": "-0.08%",
+          "sourceName": "FRED (CPIAUCSL)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        },
+        {
+          "label": "Housing costs",
+          "value": "0.41%",
+          "sourceName": "BLS"
+        },
+        {
+          "label": "Food costs",
+          "value": "0.52%",
+          "sourceName": "BLS"
+        },
+        {
+          "label": "Energy costs",
+          "value": "-4.56%",
+          "sourceName": "BLS"
+        }
+      ],
+      "dataQuality": "stale"
+    },
+    {
+      "lens": "investments",
+      "severity": 0,
+      "oneLiner": "Your Savings: calm today. The stock market today — -0.22%.",
+      "narrative": "Your Savings is calm today. The stock market today: -0.22%. Biggest industry swing: 1.12%. Cost of long-term borrowing: 5.04% (+0.01pt today).",
+      "metrics": [
+        {
+          "label": "The stock market today",
+          "value": "-0.22%",
+          "sourceName": "Alpha Vantage (S&P 500)"
+        },
+        {
+          "label": "Biggest industry swing",
+          "value": "1.12%",
+          "sourceName": "Alpha Vantage"
+        },
+        {
+          "label": "Cost of long-term borrowing",
+          "value": "5.04% (+0.01pt today)",
+          "sourceName": "FRED (DGS10)"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "lens": "standardOfLiving",
+      "severity": 0,
+      "oneLiner": "Jobs & Paychecks: calm today. Jobs picture — -0.10pt unemployment.",
+      "narrative": "Jobs & Paychecks is calm today. Jobs picture: -0.10pt unemployment. Are paychecks keeping up with prices?: +0.29pt vs inflation. Is the economy growing?: +1.05% GDP.",
+      "metrics": [
+        {
+          "label": "Jobs picture",
+          "value": "-0.10pt unemployment",
+          "sourceName": "FRED (UNRATE)"
+        },
+        {
+          "label": "Are paychecks keeping up with prices?",
+          "value": "+0.29pt vs inflation",
+          "sourceName": "FRED (wages vs CPI)"
+        },
+        {
+          "label": "Is the economy growing?",
+          "value": "+1.05% GDP",
+          "sourceName": "FRED (GDPC1)"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "lens": "security",
+      "severity": 3,
+      "oneLiner": "Safety & Tension: high today. Global tension level — -10.0.",
+      "narrative": "Safety & Tension is high today. Global tension level: -10.0. Biggest recent earthquake: M7.4.",
+      "metrics": [
+        {
+          "label": "Global tension level",
+          "value": "-10.0",
+          "sourceName": "GDELT (Goldstein scale, -10 tense to +10 cooperative)"
+        },
+        {
+          "label": "Biggest recent earthquake",
+          "value": "M7.4",
+          "sourceName": "USGS"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "lens": "dailyRoutine",
+      "severity": 0,
+      "oneLiner": "Everyday Life: calm today. Cost of getting around — -0.4% this week.",
+      "narrative": "Everyday Life is calm today. Cost of getting around: -0.4% this week.",
+      "metrics": [
+        {
+          "label": "Cost of getting around",
+          "value": "-0.4% this week",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "stale"
+    }
+  ],
+  "trends": [
+    {
+      "id": "cpi",
+      "label": "Price Level",
+      "unit": "index",
+      "points": [
+        {
+          "date": "2019-06-01",
+          "value": 255.213
+        },
+        {
+          "date": "2019-07-01",
+          "value": 255.802
+        },
+        {
+          "date": "2019-08-01",
+          "value": 256.036
+        },
+        {
+          "date": "2019-09-01",
+          "value": 256.43
+        },
+        {
+          "date": "2019-10-01",
+          "value": 257.155
+        },
+        {
+          "date": "2019-11-01",
+          "value": 257.879
+        },
+        {
+          "date": "2019-12-01",
+          "value": 258.63
+        },
+        {
+          "date": "2020-01-01",
+          "value": 259.127
+        },
+        {
+          "date": "2020-02-01",
+          "value": 259.25
+        },
+        {
+          "date": "2020-03-01",
+          "value": 258.076
+        },
+        {
+          "date": "2020-04-01",
+          "value": 256.032
+        },
+        {
+          "date": "2020-05-01",
+          "value": 255.802
+        },
+        {
+          "date": "2020-06-01",
+          "value": 257.042
+        },
+        {
+          "date": "2020-07-01",
+          "value": 258.352
+        },
+        {
+          "date": "2020-08-01",
+          "value": 259.316
+        },
+        {
+          "date": "2020-09-01",
+          "value": 259.997
+        },
+        {
+          "date": "2020-10-01",
+          "value": 260.319
+        },
+        {
+          "date": "2020-11-01",
+          "value": 260.911
+        },
+        {
+          "date": "2020-12-01",
+          "value": 262.045
+        },
+        {
+          "date": "2021-01-01",
+          "value": 262.687
+        },
+        {
+          "date": "2021-02-01",
+          "value": 263.579
+        },
+        {
+          "date": "2021-03-01",
+          "value": 264.961
+        },
+        {
+          "date": "2021-04-01",
+          "value": 266.614
+        },
+        {
+          "date": "2021-05-01",
+          "value": 268.383
+        },
+        {
+          "date": "2021-06-01",
+          "value": 270.654
+        },
+        {
+          "date": "2021-07-01",
+          "value": 271.903
+        },
+        {
+          "date": "2021-08-01",
+          "value": 272.676
+        },
+        {
+          "date": "2021-09-01",
+          "value": 273.91
+        },
+        {
+          "date": "2021-10-01",
+          "value": 276.55
+        },
+        {
+          "date": "2021-11-01",
+          "value": 278.919
+        },
+        {
+          "date": "2021-12-01",
+          "value": 280.845
+        },
+        {
+          "date": "2022-01-01",
+          "value": 282.543
+        },
+        {
+          "date": "2022-02-01",
+          "value": 284.5
+        },
+        {
+          "date": "2022-03-01",
+          "value": 287.674
+        },
+        {
+          "date": "2022-04-01",
+          "value": 288.561
+        },
+        {
+          "date": "2022-05-01",
+          "value": 291.298
+        },
+        {
+          "date": "2022-06-01",
+          "value": 294.957
+        },
+        {
+          "date": "2022-07-01",
+          "value": 294.913
+        },
+        {
+          "date": "2022-08-01",
+          "value": 295.097
+        },
+        {
+          "date": "2022-09-01",
+          "value": 296.349
+        },
+        {
+          "date": "2022-10-01",
+          "value": 298.007
+        },
+        {
+          "date": "2022-11-01",
+          "value": 298.786
+        },
+        {
+          "date": "2022-12-01",
+          "value": 298.832
+        },
+        {
+          "date": "2023-01-01",
+          "value": 300.42
+        },
+        {
+          "date": "2023-02-01",
+          "value": 301.45
+        },
+        {
+          "date": "2023-03-01",
+          "value": 301.821
+        },
+        {
+          "date": "2023-04-01",
+          "value": 302.845
+        },
+        {
+          "date": "2023-05-01",
+          "value": 303.334
+        },
+        {
+          "date": "2023-06-01",
+          "value": 304.014
+        },
+        {
+          "date": "2023-07-01",
+          "value": 304.609
+        },
+        {
+          "date": "2023-08-01",
+          "value": 306.082
+        },
+        {
+          "date": "2023-09-01",
+          "value": 307.276
+        },
+        {
+          "date": "2023-10-01",
+          "value": 307.696
+        },
+        {
+          "date": "2023-11-01",
+          "value": 308.148
+        },
+        {
+          "date": "2023-12-01",
+          "value": 308.741
+        },
+        {
+          "date": "2024-01-01",
+          "value": 309.698
+        },
+        {
+          "date": "2024-02-01",
+          "value": 310.967
+        },
+        {
+          "date": "2024-03-01",
+          "value": 312.345
+        },
+        {
+          "date": "2024-04-01",
+          "value": 313.023
+        },
+        {
+          "date": "2024-05-01",
+          "value": 313.175
+        },
+        {
+          "date": "2024-06-01",
+          "value": 313.044
+        },
+        {
+          "date": "2024-07-01",
+          "value": 313.569
+        },
+        {
+          "date": "2024-08-01",
+          "value": 314.062
+        },
+        {
+          "date": "2024-09-01",
+          "value": 314.732
+        },
+        {
+          "date": "2024-10-01",
+          "value": 315.631
+        },
+        {
+          "date": "2024-11-01",
+          "value": 316.528
+        },
+        {
+          "date": "2024-12-01",
+          "value": 317.604
+        },
+        {
+          "date": "2025-01-01",
+          "value": 318.961
+        },
+        {
+          "date": "2025-02-01",
+          "value": 319.679
+        },
+        {
+          "date": "2025-03-01",
+          "value": 319.785
+        },
+        {
+          "date": "2025-04-01",
+          "value": 320.302
+        },
+        {
+          "date": "2025-05-01",
+          "value": 320.62
+        },
+        {
+          "date": "2025-06-01",
+          "value": 321.435
+        },
+        {
+          "date": "2025-07-01",
+          "value": 322.169
+        },
+        {
+          "date": "2025-08-01",
+          "value": 323.291
+        },
+        {
+          "date": "2025-09-01",
+          "value": 324.245
+        },
+        {
+          "date": "2025-11-01",
+          "value": 325.063
+        },
+        {
+          "date": "2025-12-01",
+          "value": 326.031
+        },
+        {
+          "date": "2026-01-01",
+          "value": 326.588
+        },
+        {
+          "date": "2026-02-01",
+          "value": 327.46
+        },
+        {
+          "date": "2026-03-01",
+          "value": 330.293
+        },
+        {
+          "date": "2026-04-01",
+          "value": 332.407
+        },
+        {
+          "date": "2026-05-01",
+          "value": 333.979
+        },
+        {
+          "date": "2026-06-01",
+          "value": 332.568
+        },
+        {
+          "date": "2026-07-01",
+          "value": 332.813
+        },
+        {
+          "date": "2026-08-01",
+          "value": 334.131
+        },
+        {
+          "date": "2026-09-01",
+          "value": 336.298
+        },
+        {
+          "date": "2026-10-01",
+          "value": 337.476
+        },
+        {
+          "date": "2026-11-01",
+          "value": 337.196
+        }
+      ]
+    },
+    {
+      "id": "gas",
+      "label": "Gas Price",
+      "unit": "$/gal",
+      "points": [
+        {
+          "date": "2026-05-11",
+          "value": 4.5
+        },
+        {
+          "date": "2026-05-18",
+          "value": 4.49
+        },
+        {
+          "date": "2026-05-25",
+          "value": 4.475
+        },
+        {
+          "date": "2026-06-01",
+          "value": 4.305
+        },
+        {
+          "date": "2026-06-08",
+          "value": 4.146
+        },
+        {
+          "date": "2026-06-15",
+          "value": 4.052
+        },
+        {
+          "date": "2026-06-22",
+          "value": 3.914
+        },
+        {
+          "date": "2026-06-29",
+          "value": 3.831
+        },
+        {
+          "date": "2026-07-06",
+          "value": 3.777
+        },
+        {
+          "date": "2026-07-13",
+          "value": 3.855
+        },
+        {
+          "date": "2026-07-20",
+          "value": 4.001
+        },
+        {
+          "date": "2026-07-27",
+          "value": 4.096
+        },
+        {
+          "date": "2026-08-03",
+          "value": 4.079
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "label": "Global Tension",
+      "unit": "index",
+      "points": [
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0.63
+        },
+        {
+          "date": "2026-12-01",
+          "value": 1.25
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1.85
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2.41
+        },
+        {
+          "date": "2026-12-04",
+          "value": 2.93
+        },
+        {
+          "date": "2026-12-05",
+          "value": 3.4
+        },
+        {
+          "date": "2026-12-06",
+          "value": 3.81
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.17
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.46
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.7
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.88
+        },
+        {
+          "date": "2026-12-11",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-12",
+          "value": 5.11
+        },
+        {
+          "date": "2026-12-13",
+          "value": 5.17
+        },
+        {
+          "date": "2026-12-14",
+          "value": 5.21
+        },
+        {
+          "date": "2026-12-15",
+          "value": 5.25
+        },
+        {
+          "date": "2026-12-16",
+          "value": 5.28
+        },
+        {
+          "date": "2026-12-17",
+          "value": 5.34
+        },
+        {
+          "date": "2026-12-18",
+          "value": 5.42
+        },
+        {
+          "date": "2026-12-19",
+          "value": 5.53
+        },
+        {
+          "date": "2026-12-20",
+          "value": 5.69
+        },
+        {
+          "date": "2026-12-21",
+          "value": 5.91
+        },
+        {
+          "date": "2026-12-22",
+          "value": 6.18
+        },
+        {
+          "date": "2026-12-23",
+          "value": 6.51
+        },
+        {
+          "date": "2026-12-24",
+          "value": 6.89
+        },
+        {
+          "date": "2026-12-25",
+          "value": 7.34
+        },
+        {
+          "date": "2026-12-26",
+          "value": 7.84
+        },
+        {
+          "date": "2026-12-27",
+          "value": 8.39
+        },
+        {
+          "date": "2026-12-28",
+          "value": 10
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "gdelt-1340035935",
+      "date": "2026-12-28",
+      "title": "KENYAN protested against — Michigan, United States",
+      "description": "Avg tone 0.6, 32 mentions.",
+      "lat": 43.3504,
+      "lon": -84.5603,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -6.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://news.crossmap.com/2026/12/28/kenyan-dj-takes-the-gospel-to-the-streets-attracting-thousands-of-young-people-with-praise/"
+    },
+    {
+      "id": "gdelt-1340035392",
+      "date": "2026-12-28",
+      "title": "VIENNA expressed intent to cooperate with MUNICH — Munich, Bayern, Germany",
+      "description": "Avg tone 4.5, 10 mentions.",
+      "lat": 48.15,
+      "lon": 11.5833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.webwire.com/ViewPressRel.asp?aId=365922"
+    },
+    {
+      "id": "gdelt-1340035441",
+      "date": "2026-12-28",
+      "title": "CHINA fought — White House, District of Columbia, United States",
+      "description": "Avg tone -1.6, 10 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.wealthdaily.com/china-aims-to-dominate-the-globe-from-orbit/"
+    },
+    {
+      "id": "gdelt-1340035507",
+      "date": "2026-12-28",
+      "title": "POLICE coerced MAHARASHTRA — Bengaluru, Karnataka, India",
+      "description": "Avg tone -9.3, 10 mentions.",
+      "lat": 12.9833,
+      "lon": 77.5833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://tv.rediff.com/news/police-uncover-organised-network-in-rs-9254-crore-bank-of-maharashtra-cyber-fraud/420583"
+    },
+    {
+      "id": "gdelt-1340035508",
+      "date": "2026-12-28",
+      "title": "POLICE coerced ISRAEL — Israel",
+      "description": "Avg tone -4.8, 10 mentions.",
+      "lat": 31.5,
+      "lon": 34.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.theamericanconservative.com/iran-war-day-304-anti-government-protests-in-israel-continue/"
+    },
+    {
+      "id": "gdelt-1340035539",
+      "date": "2026-12-28",
+      "title": "CUBA fought — Minnesota, United States",
+      "description": "Avg tone -1.9, 10 mentions.",
+      "lat": 45.7326,
+      "lon": -93.9196,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://news.crossmap.com/2026/12/28/washington-school-district-allows-father-to-opt-child-out-of-lgbt-lessons-after-lawsuit/"
+    },
+    {
+      "id": "gdelt-1340035638",
+      "date": "2026-12-28",
+      "title": "CUBA made an appeal to CUBAN — Mozambique",
+      "description": "Avg tone -6.0, 10 mentions.",
+      "lat": -18.25,
+      "lon": 35,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://news.crossmap.com/2026/12/28/catholic-bishops-of-cuba-u-s-call-for-prioritizing-the-well-being-of-the-cuban-people/"
+    },
+    {
+      "id": "gdelt-1340036040",
+      "date": "2026-12-28",
+      "title": "PANAMA provided aid to PERU — Panama",
+      "description": "Avg tone -3.9, 10 mentions.",
+      "lat": 9,
+      "lon": -80,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/panama-aid-floods-landslides-peru-ecuador-paraguay-603541"
+    },
+    {
+      "id": "gdelt-1340036114",
+      "date": "2026-12-28",
+      "title": "MONTEVIDEO made an appeal to RESIDENTS — Montevideo, Montevideo, Uruguay",
+      "description": "Avg tone -1.1, 10 mentions.",
+      "lat": -34.8581,
+      "lon": -56.1708,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://doorcountydailynews.com/news/972568"
+    },
+    {
+      "id": "gdelt-1340035526",
+      "date": "2026-12-28",
+      "title": "CUBAN engaged in diplomatic cooperation — Iowa, United States",
+      "description": "Avg tone -3.2, 8 mentions.",
+      "lat": 42.0046,
+      "lon": -93.214,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://600wmtradio.iheart.com/content/2026-12-28-iowa-hispanic-organization-condemns-us-strike-on-cuba/"
+    },
+    {
+      "id": "gdelt-1340035556",
+      "date": "2026-12-28",
+      "title": "CUBA held consultations with CUBA — Washington, District of Columbia, United States",
+      "description": "Avg tone 0.0, 8 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://kxly920.com/2026/12/28/watch-cubas-un-ambassador-condemns-military-strikes-by-us/"
+    },
+    {
+      "id": "gdelt-1340035570",
+      "date": "2026-12-28",
+      "title": "HAVANA coerced CITIZEN — Havana, Ciudad de La Habana, Cuba",
+      "description": "Avg tone -5.9, 8 mentions.",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thedailybeast.com/americans-in-cuba-get-chilling-warning-after-trump-drops-bombs"
+    },
+    {
+      "id": "gdelt-1340035646",
+      "date": "2026-12-28",
+      "title": "CUBA held consultations with CUBA — Washington, District of Columbia, United States",
+      "description": "Avg tone 0.0, 8 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://kxly920.com/2026/12/28/watch-cubas-un-ambassador-condemns-military-strikes-by-us/"
+    },
+    {
+      "id": "gdelt-1340035700",
+      "date": "2026-12-28",
+      "title": "MUNICH expressed intent to cooperate with VIENNA — Munich, Bayern, Germany",
+      "description": "Avg tone 4.5, 8 mentions.",
+      "lat": 48.15,
+      "lon": 11.5833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.webwire.com/ViewPressRel.asp?aId=365922"
+    },
+    {
+      "id": "gdelt-1340035767",
+      "date": "2026-12-28",
+      "title": "ST HELENA fought IRELAND — Ballymun, Dublin City, Ireland",
+      "description": "Avg tone -2.3, 8 mentions.",
+      "lat": 53.3964,
+      "lon": -6.28278,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.irishmirror.ie/news/irish-news/such-character-tributes-pour-young-38018834"
+    },
+    {
+      "id": "gdelt-1340035833",
+      "date": "2026-12-28",
+      "title": "PRESIDENT coerced RUSSIAN — Romania",
+      "description": "Avg tone -0.8, 8 mentions.",
+      "lat": 46,
+      "lon": 25,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.stiripesurse.ro/president-dan-promulgates-law-extending-ban-on-russian-cybersecurity-products-until-2035_3947713"
+    },
+    {
+      "id": "gdelt-1340035887",
+      "date": "2026-12-28",
+      "title": "IRAN rejected — Havana, Ciudad de La Habana, Cuba",
+      "description": "Avg tone -3.6, 8 mentions.",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thedailybeast.com/trumps-awkward-rubio-snub-caught-on-camera"
+    },
+    {
+      "id": "gdelt-1340035892",
+      "date": "2026-12-28",
+      "title": "IRAN made an appeal to BRITISH — Iran",
+      "description": "Avg tone -7.0, 8 mentions.",
+      "lat": 32,
+      "lon": 53,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.citizen.co.za/news/news-world/british-couple-jailed-in-iran-appeal-for-international-help/"
+    },
+    {
+      "id": "gdelt-1340035897",
+      "date": "2026-12-28",
+      "title": "ISRAEL protested against POLICE — Beirut, Beyrouth, Lebanon",
+      "description": "Avg tone -4.8, 8 mentions.",
+      "lat": 33.8719,
+      "lon": 35.5097,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -7.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.theamericanconservative.com/iran-war-day-304-anti-government-protests-in-israel-continue/"
+    },
+    {
+      "id": "gdelt-1340035933",
+      "date": "2026-12-28",
+      "title": "KENYAN engaged in diplomatic cooperation — Michigan, United States",
+      "description": "Avg tone 0.6, 8 mentions.",
+      "lat": 43.3504,
+      "lon": -84.5603,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://news.crossmap.com/2026/12/28/kenyan-dj-takes-the-gospel-to-the-streets-attracting-thousands-of-young-people-with-praise/"
+    },
+    {
+      "id": "gdelt-1340035934",
+      "date": "2026-12-28",
+      "title": "KENYAN protested against — Iran",
+      "description": "Avg tone 0.4, 8 mentions.",
+      "lat": 32,
+      "lon": 53,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -6.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://news.crossmap.com/2026/12/28/michigan-christians-lead-call-to-prayer-in-city-dominated-by-muslims/"
+    },
+    {
+      "id": "gdelt-1340035955",
+      "date": "2026-12-28",
+      "title": "CONGRESS fought CUBA — Utah, United States",
+      "description": "Avg tone -6.7, 8 mentions.",
+      "lat": 40.1135,
+      "lon": -111.854,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/trump-f35-strike-cuba-war-powers-dispute-603550"
+    },
+    {
+      "id": "gdelt-1340036036",
+      "date": "2026-12-28",
+      "title": "PANAMA made a public statement about — Panama",
+      "description": "Avg tone -3.9, 8 mentions.",
+      "lat": 9,
+      "lon": -80,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/panama-aid-floods-landslides-peru-ecuador-paraguay-603541"
+    },
+    {
+      "id": "gdelt-1340036039",
+      "date": "2026-12-28",
+      "title": "PANAMA provided aid to ECUADOR — Huancavelica, Huancavelica, Peru",
+      "description": "Avg tone -3.9, 8 mentions.",
+      "lat": -12.7667,
+      "lon": -74.9833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/panama-aid-floods-landslides-peru-ecuador-paraguay-603541"
+    },
+    {
+      "id": "gdelt-1340036042",
+      "date": "2026-12-28",
+      "title": "PANAMA provided aid to PARAGUAY — Huancavelica, Huancavelica, Peru",
+      "description": "Avg tone -3.9, 8 mentions.",
+      "lat": -12.7667,
+      "lon": -74.9833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/panama-aid-floods-landslides-peru-ecuador-paraguay-603541"
+    },
+    {
+      "id": "gdelt-1340036053",
+      "date": "2026-12-28",
+      "title": "PERU made an appeal to CUBA — Havana, Ciudad de La Habana, Cuba",
+      "description": "Avg tone -3.2, 8 mentions.",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/south-america-reactions-us-strikes-cuba-603567"
+    },
+    {
+      "id": "gdelt-1340036331",
+      "date": "2026-12-28",
+      "title": "VENEZUELA engaged in diplomatic cooperation — Quito, Pichincha, Ecuador",
+      "description": "Avg tone -3.2, 8 mentions.",
+      "lat": -0.216667,
+      "lon": -78.5,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/south-america-reactions-us-strikes-cuba-603567"
+    },
+    {
+      "id": "gdelt-1340035378",
+      "date": "2026-12-28",
+      "title": "ARGENTINA engaged in diplomatic cooperation with BRAZIL — Colombia",
+      "description": "Avg tone -3.2, 7 mentions.",
+      "lat": 4,
+      "lon": -72,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/south-america-reactions-us-strikes-cuba-603567"
+    },
+    {
+      "id": "gdelt-1340035383",
+      "date": "2026-12-28",
+      "title": "ARGENTINA engaged in diplomatic cooperation with MEXICO — Colombia",
+      "description": "Avg tone -3.2, 7 mentions.",
+      "lat": 4,
+      "lon": -72,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/south-america-reactions-us-strikes-cuba-603567"
+    },
+    {
+      "id": "gdelt-1340035385",
+      "date": "2026-12-28",
+      "title": "ARGENTINA rejected MEXICO — Mexico",
+      "description": "Avg tone -3.2, 7 mentions.",
+      "lat": 23,
+      "lon": -102,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/south-america-reactions-us-strikes-cuba-603567"
+    },
+    {
+      "id": "gdelt-1340035386",
+      "date": "2026-12-28",
+      "title": "ARGENTINA engaged in diplomatic cooperation with WASHINGTON — Colombia",
+      "description": "Avg tone -3.2, 7 mentions.",
+      "lat": 4,
+      "lon": -72,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/south-america-reactions-us-strikes-cuba-603567"
+    },
+    {
+      "id": "gdelt-1340035489",
+      "date": "2026-12-28",
+      "title": "COLOMBIA engaged in diplomatic cooperation with BRAZIL — Colombia",
+      "description": "Avg tone -3.2, 7 mentions.",
+      "lat": 4,
+      "lon": -72,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/south-america-reactions-us-strikes-cuba-603567"
+    },
+    {
+      "id": "gdelt-1340035494",
+      "date": "2026-12-28",
+      "title": "COLOMBIA engaged in diplomatic cooperation with MEXICO — Colombia",
+      "description": "Avg tone -3.2, 7 mentions.",
+      "lat": 4,
+      "lon": -72,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/south-america-reactions-us-strikes-cuba-603567"
+    },
+    {
+      "id": "gdelt-1340035496",
+      "date": "2026-12-28",
+      "title": "COLOMBIA rejected MEXICO — Mexico",
+      "description": "Avg tone -3.2, 7 mentions.",
+      "lat": 23,
+      "lon": -102,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/south-america-reactions-us-strikes-cuba-603567"
+    },
+    {
+      "id": "gdelt-1340035602",
+      "date": "2026-12-28",
+      "title": "HAVANA assaulted NAVAL — Manhattan, New York, United States",
+      "description": "Avg tone -5.1, 7 mentions.",
+      "lat": 40.7834,
+      "lon": -73.9662,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thedailybeast.com/2028-hopeful-demands-trump-impeachment-on-day-one"
+    },
+    {
+      "id": "gdelt-1340035724",
+      "date": "2026-12-28",
+      "title": "EGYPTIAN expressed intent to cooperate with SYRIA — Turkey",
+      "description": "Avg tone -1.3, 7 mentions.",
+      "lat": 39.059012,
+      "lon": 34.911546,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5.2,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.arabnews.com/middle-east/egyptian-fm-says-countrys-firms-ready-to-help-rebuild-syria-3018097"
+    },
+    {
+      "id": "gdelt-1340035562",
+      "date": "2026-12-28",
+      "title": "CUBA reduced relations with HAVANA — France",
+      "description": "Avg tone -6.2, 6 mentions.",
+      "lat": 46,
+      "lon": 2,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.cjme.com/2026/12/28/cuba-severs-diplomatic-ties-with-u-s-after-strikes-on-havana-naval-shipyard/"
+    },
+    {
+      "id": "gdelt-1340035765",
+      "date": "2026-12-28",
+      "title": "ST HELENA fought IRELAND — Finglas, Dublin City, Ireland",
+      "description": "Avg tone -2.3, 6 mentions.",
+      "lat": 53.3892,
+      "lon": -6.29694,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.irishmirror.ie/news/irish-news/such-character-tributes-pour-young-38018834"
+    },
+    {
+      "id": "gdelt-1340036056",
+      "date": "2026-12-28",
+      "title": "PERSIAN GULF fought IRANIAN — Iran",
+      "description": "Avg tone -4.8, 6 mentions.",
+      "lat": 32,
+      "lon": 53,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.theamericanconservative.com/iran-war-day-304-anti-government-protests-in-israel-continue/"
+    },
+    {
+      "id": "gdelt-1340036087",
+      "date": "2026-12-28",
+      "title": "RUSSIA threatened — Piltun, Sakhalinskaya Oblast', Russia",
+      "description": "Avg tone -2.4, 6 mentions.",
+      "lat": 52.7333,
+      "lon": 143.083,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://royaldutchshellplc.com/2026/12/28/the-shell-leaks-files-28-december-2026/"
+    },
+    {
+      "id": "gdelt-1340035314",
+      "date": "2026-12-21",
+      "title": "ONTARIO coerced CANADA — Canada",
+      "description": "Avg tone -7.1, 5 mentions.",
+      "lat": 60,
+      "lon": -96,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dailymail.com/crime-desk/article-16389221/canada-ontario-father-john-brady-dovak-new-trial-manslaughter-son-shaken-baby-syndrome.html"
+    },
+    {
+      "id": "gdelt-1340035393",
+      "date": "2026-12-28",
+      "title": "BELIZE made an appeal to BELIZE — Belize",
+      "description": "Avg tone -0.6, 5 mentions.",
+      "lat": 17.25,
+      "lon": -88.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.sanpedrosun.com/community-and-society/2026/12/28/possible-flight-delays-at-the-philip-s-w-goldson-international-airport/"
+    },
+    {
+      "id": "gdelt-1340035394",
+      "date": "2026-12-28",
+      "title": "BELIZE made an appeal — Belize",
+      "description": "Avg tone -0.6, 5 mentions.",
+      "lat": 17.25,
+      "lon": -88.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.sanpedrosun.com/community-and-society/2026/12/28/possible-flight-delays-at-the-philip-s-w-goldson-international-airport/"
+    },
+    {
+      "id": "gdelt-1340035829",
+      "date": "2026-12-28",
+      "title": "PRESIDENT expressed intent to cooperate with PERU — Huancavelica, Huancavelica, Peru",
+      "description": "Avg tone -3.9, 5 mentions.",
+      "lat": -12.7667,
+      "lon": -74.9833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.latintimes.com/panama-aid-floods-landslides-peru-ecuador-paraguay-603541"
+    },
+    {
+      "id": "gdelt-1340035932",
+      "date": "2026-12-28",
+      "title": "KENYAN engaged in diplomatic cooperation — Moscow, Moskva, Russia",
+      "description": "Avg tone 0.0, 5 mentions.",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://news.crossmap.com/2026/12/28/kenyan-dj-takes-the-gospel-to-the-streets-attracting-thousands-of-young-people-with-praise/"
+    },
+    {
+      "id": "gdelt-1340036031",
+      "date": "2026-12-28",
+      "title": "BRAC engaged in material cooperation — Florida, United States",
+      "description": "Avg tone 0.3, 5 mentions.",
+      "lat": 27.8333,
+      "lon": -81.717,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.rrdailyherald.com/news/local/enfield-family-displaced-by-christmas-day-fire-seeks-community-s-help/article_8982108b-e9b7-53d2-8f70-7a06014a210f.html"
+    },
+    {
+      "id": "gdelt-1340035558",
+      "date": "2026-12-28",
+      "title": "CUBAN issued a demand to HAVANA — Havana, Ciudad de La Habana, Cuba",
+      "description": "Avg tone -2.7, 4 mentions.",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thedailybeast.com/french-president-macron-torches-trump-for-bombing-cuba-ally"
+    },
+    {
+      "id": "gdelt-1340035617",
+      "date": "2026-12-28",
+      "title": "CUBA threatened UNITED STATES — Minnesota, United States",
+      "description": "Avg tone -2.3, 4 mentions.",
+      "lat": 45.7326,
+      "lon": -93.9196,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.arkansasonline.com/news/2026/dec/28/cotton-crawford-and-womack-applaud-military-strikes-in-cuba/"
+    },
+    {
+      "id": "gdelt-1340035649",
+      "date": "2026-12-28",
+      "title": "CUBAN reduced relations with DIPLOMAT — Havana, Ciudad de La Habana, Cuba",
+      "description": "Avg tone -5.9, 4 mentions.",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thedailybeast.com/americans-in-cuba-get-chilling-warning-after-trump-drops-bombs"
+    },
+    {
+      "id": "gdelt-1340035653",
+      "date": "2026-12-28",
+      "title": "CUBAN issued a demand to AMERICAN — United States",
+      "description": "Avg tone -4.0, 4 mentions.",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://sanangelolive.com/news/national/2026-12-28/us-launches-military-strikes-against-cuba"
+    },
+    {
+      "id": "us7000u7bn",
+      "date": "2026-12-19",
+      "title": "M5.8 earthquake — 34 km ESE of Erciş, Turkey",
+      "description": "Magnitude 5.8 recorded 2026-12-19T21:36:22.332Z.",
+      "lat": 38.91,
+      "lon": 43.7259,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us7000u727",
+      "date": "2026-12-18",
+      "title": "M7.1 earthquake — East of Hokkaido, Japan",
+      "description": "Magnitude 7.1 recorded 2026-12-18T12:54:45.853Z.",
+      "lat": 44.0264,
+      "lon": 147.6085,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us7000u61t",
+      "date": "2026-12-13",
+      "title": "M5.4 earthquake — 75 km ENE of Dingxi, China",
+      "description": "Magnitude 5.4 recorded 2026-12-13T21:13:20.863Z.",
+      "lat": 35.8327,
+      "lon": 105.3882,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "aka2026yltogv",
+      "date": "2026-12-11",
+      "title": "M5.2 earthquake — 8 km NNW of Minto, Alaska",
+      "description": "Magnitude 5.2 recorded 2026-12-11T05:00:44.616Z.",
+      "lat": 65.228,
+      "lon": -149.4,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41586944",
+      "date": "2026-12-07",
+      "title": "M3.6 earthquake — 9 km WSW of Hermosa Beach, CA",
+      "description": "Magnitude 3.65 recorded 2026-12-07T22:58:49.960Z.",
+      "lat": 33.84033,
+      "lon": -118.49833,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000ufsm",
+      "date": "2026-12-04",
+      "title": "M6.4 earthquake — Fiji region",
+      "description": "Magnitude 6.4 recorded 2026-12-04T22:15:57.511Z.",
+      "lat": -21.877,
+      "lon": -179.6487,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41584824",
+      "date": "2026-12-03",
+      "title": "M4.0 earthquake — 7 km WSW of Manhattan Beach, CA",
+      "description": "Magnitude 4.01 recorded 2026-12-03T20:05:50.510Z.",
+      "lat": 33.84967,
+      "lon": -118.47667,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "aka2026xvdqji",
+      "date": "2026-12-02",
+      "title": "M4.8 earthquake — 9 km NW of Point MacKenzie, Alaska",
+      "description": "Magnitude 4.8 recorded 2026-12-02T05:09:15.116Z.",
+      "lat": 61.414,
+      "lon": -150.122,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "aka2026xuzgkh",
+      "date": "2026-12-02",
+      "title": "M5.2 earthquake — 33 km WSW of Nanwalek, Alaska",
+      "description": "Magnitude 5.2 recorded 2026-12-02T02:57:25.806Z.",
+      "lat": 59.243,
+      "lon": -152.47,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "nn00927657",
+      "date": "2026-11-30",
+      "title": "M4.4 earthquake — 18 km SE of Silver Springs, Nevada",
+      "description": "Magnitude 4.44 recorded 2026-11-30T18:01:30.621Z.",
+      "lat": 39.2964,
+      "lon": -119.07,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000uei4",
+      "date": "2026-11-30",
+      "title": "M6.8 earthquake — 3 km S of Nueva Palestina, Mexico",
+      "description": "Magnitude 6.8 recorded 2026-11-30T13:35:59.722Z.",
+      "lat": 16.4652,
+      "lon": -93.6344,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000uee5",
+      "date": "2026-11-30",
+      "title": "M7.4 earthquake — 274 km ESE of Attu Station, Alaska",
+      "description": "Magnitude 7.4 recorded 2026-11-30T03:07:41.209Z.",
+      "lat": 51.8675,
+      "lon": 176.8881,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41582168",
+      "date": "2026-11-29",
+      "title": "M4.0 earthquake — 5 km WSW of Hermosa Beach, CA",
+      "description": "Magnitude 3.95 recorded 2026-11-29T04:08:59.750Z.",
+      "lat": 33.84833,
+      "lon": -118.45117,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41581824",
+      "date": "2026-11-28",
+      "title": "M4.0 earthquake — 7 km WSW of Manhattan Beach, CA",
+      "description": "Magnitude 4.01 recorded 2026-11-28T22:08:11.390Z.",
+      "lat": 33.851,
+      "lon": -118.47683,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Energy",
+      "pctChange": 0.3544
+    },
+    {
+      "sector": "Technology",
+      "pctChange": -0.1313
+    },
+    {
+      "sector": "Agriculture",
+      "pctChange": -1.1245
+    },
+    {
+      "sector": "Defense",
+      "pctChange": -0.4351
+    },
+    {
+      "sector": "Consumer Goods",
+      "pctChange": 0.3146
+    }
+  ],
+  "metroReadings": [
+    {
+      "metroId": "nyc",
+      "metroName": "New York",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — -0.12% since last month.",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: -0.12% since last month. Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.12% since last month",
+          "sourceName": "BLS (New York CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "la",
+      "metroName": "Los Angeles",
+      "severity": 3,
+      "oneLiner": "Prices You Pay: high today. How fast prices are rising here — -0.65% since last month.",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: -0.65% since last month. Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.65% since last month",
+          "sourceName": "BLS (Los Angeles CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "chicago",
+      "metroName": "Chicago",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — -0.49% since last month.",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: -0.49% since last month. Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.49% since last month",
+          "sourceName": "BLS (Chicago CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "houston",
+      "metroName": "Houston",
+      "severity": 3,
+      "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 1.26% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 1.26% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "1.26% since last published reading (2 months ago)",
+          "sourceName": "BLS (Houston CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "miami",
+      "metroName": "Miami",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.63% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.63% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.63% since last published reading (2 months ago)",
+          "sourceName": "BLS (Miami CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "dallas",
+      "metroName": "Dallas",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — -0.69% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: -0.69% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.69% since last published reading (2 months ago)",
+          "sourceName": "BLS (Dallas CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "sf",
+      "metroName": "San Francisco Bay Area",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — 0.46% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.46% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.46% since last published reading (2 months ago)",
+          "sourceName": "BLS (San Francisco Bay Area CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "seattle",
+      "metroName": "Seattle",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — -0.19% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising here: -0.19% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.19% since last published reading (2 months ago)",
+          "sourceName": "BLS (Seattle CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "boston",
+      "metroName": "Boston",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — 0.01% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising here: 0.01% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.01% since last published reading (2 months ago)",
+          "sourceName": "BLS (Boston CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "denver",
+      "metroName": "Denver",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — -0.61% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: -0.61% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.61% since last published reading (2 months ago)",
+          "sourceName": "BLS (Denver CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "dc",
+      "metroName": "Washington",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — 0.41% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.41% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.41% since last published reading (2 months ago)",
+          "sourceName": "BLS (Washington CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "atlanta",
+      "metroName": "Atlanta",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — 0.10% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising here: 0.10% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.10% since last published reading (2 months ago)",
+          "sourceName": "BLS (Atlanta CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    }
+  ]
+}
