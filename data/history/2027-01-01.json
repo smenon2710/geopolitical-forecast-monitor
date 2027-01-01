@@ -1,0 +1,1787 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T18:45:38.652Z",
+  "dataQuality": "stale",
+  "lenses": [
+    {
+      "lens": "costOfLiving",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising — -0.08%.",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising: -0.08%. Price at the pump: $4.08/gal (-0.4% wk/wk). Housing costs: 0.41%. Food costs: 0.52%. Energy costs: -4.56%.",
+      "metrics": [
+        {
+          "label": "How fast prices are rising",
+          "value": "-0.08%",
+          "sourceName": "FRED (CPIAUCSL)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        },
+        {
+          "label": "Housing costs",
+          "value": "0.41%",
+          "sourceName": "BLS"
+        },
+        {
+          "label": "Food costs",
+          "value": "0.52%",
+          "sourceName": "BLS"
+        },
+        {
+          "label": "Energy costs",
+          "value": "-4.56%",
+          "sourceName": "BLS"
+        }
+      ],
+      "dataQuality": "stale"
+    },
+    {
+      "lens": "investments",
+      "severity": 1,
+      "oneLiner": "Your Savings: watch today. The stock market today — -0.85%.",
+      "narrative": "Your Savings is watch today. The stock market today: -0.85%. Biggest industry swing: 1.87%. Cost of long-term borrowing: 5.06% (-0.01pt today).",
+      "metrics": [
+        {
+          "label": "The stock market today",
+          "value": "-0.85%",
+          "sourceName": "Alpha Vantage (S&P 500)"
+        },
+        {
+          "label": "Biggest industry swing",
+          "value": "1.87%",
+          "sourceName": "Alpha Vantage"
+        },
+        {
+          "label": "Cost of long-term borrowing",
+          "value": "5.06% (-0.01pt today)",
+          "sourceName": "FRED (DGS10)"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "lens": "standardOfLiving",
+      "severity": 0,
+      "oneLiner": "Jobs & Paychecks: calm today. Jobs picture — -0.10pt unemployment.",
+      "narrative": "Jobs & Paychecks is calm today. Jobs picture: -0.10pt unemployment. Are paychecks keeping up with prices?: -0.02pt vs inflation. Is the economy growing?: +1.05% GDP.",
+      "metrics": [
+        {
+          "label": "Jobs picture",
+          "value": "-0.10pt unemployment",
+          "sourceName": "FRED (UNRATE)"
+        },
+        {
+          "label": "Are paychecks keeping up with prices?",
+          "value": "-0.02pt vs inflation",
+          "sourceName": "FRED (wages vs CPI)"
+        },
+        {
+          "label": "Is the economy growing?",
+          "value": "+1.05% GDP",
+          "sourceName": "FRED (GDPC1)"
+        }
+      ],
+      "dataQuality": "stale"
+    },
+    {
+      "lens": "security",
+      "severity": 3,
+      "oneLiner": "Safety & Tension: high today. Global tension level — -10.0.",
+      "narrative": "Safety & Tension is high today. Global tension level: -10.0. Biggest recent earthquake: M7.1.",
+      "metrics": [
+        {
+          "label": "Global tension level",
+          "value": "-10.0",
+          "sourceName": "GDELT (Goldstein scale, -10 tense to +10 cooperative)"
+        },
+        {
+          "label": "Biggest recent earthquake",
+          "value": "M7.1",
+          "sourceName": "USGS"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "lens": "dailyRoutine",
+      "severity": 0,
+      "oneLiner": "Everyday Life: calm today. Cost of getting around — -0.4% this week.",
+      "narrative": "Everyday Life is calm today. Cost of getting around: -0.4% this week.",
+      "metrics": [
+        {
+          "label": "Cost of getting around",
+          "value": "-0.4% this week",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "stale"
+    }
+  ],
+  "trends": [
+    {
+      "id": "cpi",
+      "label": "Price Level",
+      "unit": "index",
+      "points": [
+        {
+          "date": "2019-06-01",
+          "value": 255.213
+        },
+        {
+          "date": "2019-07-01",
+          "value": 255.802
+        },
+        {
+          "date": "2019-08-01",
+          "value": 256.036
+        },
+        {
+          "date": "2019-09-01",
+          "value": 256.43
+        },
+        {
+          "date": "2019-10-01",
+          "value": 257.155
+        },
+        {
+          "date": "2019-11-01",
+          "value": 257.879
+        },
+        {
+          "date": "2019-12-01",
+          "value": 258.63
+        },
+        {
+          "date": "2020-01-01",
+          "value": 259.127
+        },
+        {
+          "date": "2020-02-01",
+          "value": 259.25
+        },
+        {
+          "date": "2020-03-01",
+          "value": 258.076
+        },
+        {
+          "date": "2020-04-01",
+          "value": 256.032
+        },
+        {
+          "date": "2020-05-01",
+          "value": 255.802
+        },
+        {
+          "date": "2020-06-01",
+          "value": 257.042
+        },
+        {
+          "date": "2020-07-01",
+          "value": 258.352
+        },
+        {
+          "date": "2020-08-01",
+          "value": 259.316
+        },
+        {
+          "date": "2020-09-01",
+          "value": 259.997
+        },
+        {
+          "date": "2020-10-01",
+          "value": 260.319
+        },
+        {
+          "date": "2020-11-01",
+          "value": 260.911
+        },
+        {
+          "date": "2020-12-01",
+          "value": 262.045
+        },
+        {
+          "date": "2021-01-01",
+          "value": 262.687
+        },
+        {
+          "date": "2021-02-01",
+          "value": 263.579
+        },
+        {
+          "date": "2021-03-01",
+          "value": 264.961
+        },
+        {
+          "date": "2021-04-01",
+          "value": 266.614
+        },
+        {
+          "date": "2021-05-01",
+          "value": 268.383
+        },
+        {
+          "date": "2021-06-01",
+          "value": 270.654
+        },
+        {
+          "date": "2021-07-01",
+          "value": 271.903
+        },
+        {
+          "date": "2021-08-01",
+          "value": 272.676
+        },
+        {
+          "date": "2021-09-01",
+          "value": 273.91
+        },
+        {
+          "date": "2021-10-01",
+          "value": 276.55
+        },
+        {
+          "date": "2021-11-01",
+          "value": 278.919
+        },
+        {
+          "date": "2021-12-01",
+          "value": 280.845
+        },
+        {
+          "date": "2022-01-01",
+          "value": 282.543
+        },
+        {
+          "date": "2022-02-01",
+          "value": 284.5
+        },
+        {
+          "date": "2022-03-01",
+          "value": 287.674
+        },
+        {
+          "date": "2022-04-01",
+          "value": 288.561
+        },
+        {
+          "date": "2022-05-01",
+          "value": 291.298
+        },
+        {
+          "date": "2022-06-01",
+          "value": 294.957
+        },
+        {
+          "date": "2022-07-01",
+          "value": 294.913
+        },
+        {
+          "date": "2022-08-01",
+          "value": 295.097
+        },
+        {
+          "date": "2022-09-01",
+          "value": 296.349
+        },
+        {
+          "date": "2022-10-01",
+          "value": 298.007
+        },
+        {
+          "date": "2022-11-01",
+          "value": 298.786
+        },
+        {
+          "date": "2022-12-01",
+          "value": 298.832
+        },
+        {
+          "date": "2023-01-01",
+          "value": 300.42
+        },
+        {
+          "date": "2023-02-01",
+          "value": 301.45
+        },
+        {
+          "date": "2023-03-01",
+          "value": 301.821
+        },
+        {
+          "date": "2023-04-01",
+          "value": 302.845
+        },
+        {
+          "date": "2023-05-01",
+          "value": 303.334
+        },
+        {
+          "date": "2023-06-01",
+          "value": 304.014
+        },
+        {
+          "date": "2023-07-01",
+          "value": 304.609
+        },
+        {
+          "date": "2023-08-01",
+          "value": 306.082
+        },
+        {
+          "date": "2023-09-01",
+          "value": 307.276
+        },
+        {
+          "date": "2023-10-01",
+          "value": 307.696
+        },
+        {
+          "date": "2023-11-01",
+          "value": 308.148
+        },
+        {
+          "date": "2023-12-01",
+          "value": 308.741
+        },
+        {
+          "date": "2024-01-01",
+          "value": 309.698
+        },
+        {
+          "date": "2024-02-01",
+          "value": 310.967
+        },
+        {
+          "date": "2024-03-01",
+          "value": 312.345
+        },
+        {
+          "date": "2024-04-01",
+          "value": 313.023
+        },
+        {
+          "date": "2024-05-01",
+          "value": 313.175
+        },
+        {
+          "date": "2024-06-01",
+          "value": 313.044
+        },
+        {
+          "date": "2024-07-01",
+          "value": 313.569
+        },
+        {
+          "date": "2024-08-01",
+          "value": 314.062
+        },
+        {
+          "date": "2024-09-01",
+          "value": 314.732
+        },
+        {
+          "date": "2024-10-01",
+          "value": 315.631
+        },
+        {
+          "date": "2024-11-01",
+          "value": 316.528
+        },
+        {
+          "date": "2024-12-01",
+          "value": 317.604
+        },
+        {
+          "date": "2025-01-01",
+          "value": 318.961
+        },
+        {
+          "date": "2025-02-01",
+          "value": 319.679
+        },
+        {
+          "date": "2025-03-01",
+          "value": 319.785
+        },
+        {
+          "date": "2025-04-01",
+          "value": 320.302
+        },
+        {
+          "date": "2025-05-01",
+          "value": 320.62
+        },
+        {
+          "date": "2025-06-01",
+          "value": 321.435
+        },
+        {
+          "date": "2025-07-01",
+          "value": 322.169
+        },
+        {
+          "date": "2025-08-01",
+          "value": 323.291
+        },
+        {
+          "date": "2025-09-01",
+          "value": 324.245
+        },
+        {
+          "date": "2025-11-01",
+          "value": 325.063
+        },
+        {
+          "date": "2025-12-01",
+          "value": 326.031
+        },
+        {
+          "date": "2026-01-01",
+          "value": 326.588
+        },
+        {
+          "date": "2026-02-01",
+          "value": 327.46
+        },
+        {
+          "date": "2026-03-01",
+          "value": 330.293
+        },
+        {
+          "date": "2026-04-01",
+          "value": 332.407
+        },
+        {
+          "date": "2026-05-01",
+          "value": 333.979
+        },
+        {
+          "date": "2026-06-01",
+          "value": 332.568
+        },
+        {
+          "date": "2026-07-01",
+          "value": 332.813
+        },
+        {
+          "date": "2026-08-01",
+          "value": 334.131
+        },
+        {
+          "date": "2026-09-01",
+          "value": 336.298
+        },
+        {
+          "date": "2026-10-01",
+          "value": 337.476
+        },
+        {
+          "date": "2026-11-01",
+          "value": 337.196
+        }
+      ]
+    },
+    {
+      "id": "gas",
+      "label": "Gas Price",
+      "unit": "$/gal",
+      "points": [
+        {
+          "date": "2026-05-11",
+          "value": 4.5
+        },
+        {
+          "date": "2026-05-18",
+          "value": 4.49
+        },
+        {
+          "date": "2026-05-25",
+          "value": 4.475
+        },
+        {
+          "date": "2026-06-01",
+          "value": 4.305
+        },
+        {
+          "date": "2026-06-08",
+          "value": 4.146
+        },
+        {
+          "date": "2026-06-15",
+          "value": 4.052
+        },
+        {
+          "date": "2026-06-22",
+          "value": 3.914
+        },
+        {
+          "date": "2026-06-29",
+          "value": 3.831
+        },
+        {
+          "date": "2026-07-06",
+          "value": 3.777
+        },
+        {
+          "date": "2026-07-13",
+          "value": 3.855
+        },
+        {
+          "date": "2026-07-20",
+          "value": 4.001
+        },
+        {
+          "date": "2026-07-27",
+          "value": 4.096
+        },
+        {
+          "date": "2026-08-03",
+          "value": 4.079
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "label": "Global Tension",
+      "unit": "index",
+      "points": [
+        {
+          "date": "2026-12-03",
+          "value": 0
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.63
+        },
+        {
+          "date": "2026-12-05",
+          "value": 1.25
+        },
+        {
+          "date": "2026-12-06",
+          "value": 1.85
+        },
+        {
+          "date": "2026-12-07",
+          "value": 2.41
+        },
+        {
+          "date": "2026-12-08",
+          "value": 2.93
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.4
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.81
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.17
+        },
+        {
+          "date": "2026-12-12",
+          "value": 4.46
+        },
+        {
+          "date": "2026-12-13",
+          "value": 4.7
+        },
+        {
+          "date": "2026-12-14",
+          "value": 4.88
+        },
+        {
+          "date": "2026-12-15",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-16",
+          "value": 5.11
+        },
+        {
+          "date": "2026-12-17",
+          "value": 5.17
+        },
+        {
+          "date": "2026-12-18",
+          "value": 5.21
+        },
+        {
+          "date": "2026-12-19",
+          "value": 5.25
+        },
+        {
+          "date": "2026-12-20",
+          "value": 5.28
+        },
+        {
+          "date": "2026-12-21",
+          "value": 5.34
+        },
+        {
+          "date": "2026-12-22",
+          "value": 5.42
+        },
+        {
+          "date": "2026-12-23",
+          "value": 5.53
+        },
+        {
+          "date": "2026-12-24",
+          "value": 5.69
+        },
+        {
+          "date": "2026-12-25",
+          "value": 5.91
+        },
+        {
+          "date": "2026-12-26",
+          "value": 6.18
+        },
+        {
+          "date": "2026-12-27",
+          "value": 6.51
+        },
+        {
+          "date": "2026-12-28",
+          "value": 6.89
+        },
+        {
+          "date": "2026-12-29",
+          "value": 7.34
+        },
+        {
+          "date": "2026-12-30",
+          "value": 7.84
+        },
+        {
+          "date": "2026-12-31",
+          "value": 8.39
+        },
+        {
+          "date": "2027-01-01",
+          "value": 10
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "gdelt-1340609428",
+      "date": "2027-01-01",
+      "title": "PRISON coerced LEBANON — Lebanon",
+      "description": "Avg tone -3.1, 10 mentions.",
+      "lat": 33.833333,
+      "lon": 35.833333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.tribstar.com/indiana/news/former-lebanon-resident-faces-up-to-life-in-prison-if-convicted-on-federal-drug-charge/article_26cdf168-eda0-5bda-af94-e52bf8609218.html"
+    },
+    {
+      "id": "gdelt-1340609433",
+      "date": "2027-01-01",
+      "title": "CABO VERDE held consultations with INVESTOR — Cape Verde",
+      "description": "Avg tone 1.3, 10 mentions.",
+      "lat": 16,
+      "lon": -24,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.brava.news/en/Andy%20Andrade%20Returns%20to%20CV%20Fast%20Ferry%20and%20Promises%20a%20New%20Chapter%20for%20the%20Ferry%20Service%20Between%20the%20Islands"
+    },
+    {
+      "id": "gdelt-1340609464",
+      "date": "2027-01-01",
+      "title": "CAYMAN ISLAND provided aid — Cayman, , Cayman Islands",
+      "description": "Avg tone -2.6, 10 mentions.",
+      "lat": 19.5,
+      "lon": -80.6667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://caymannewsservice.com/2026/12/"
+    },
+    {
+      "id": "gdelt-1340609465",
+      "date": "2027-01-01",
+      "title": "CAYMAN ISLAND made an appeal to BANK — Cayman, , Cayman Islands",
+      "description": "Avg tone -2.6, 10 mentions.",
+      "lat": 19.5,
+      "lon": -80.6667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://caymannewsservice.com/2026/12/"
+    },
+    {
+      "id": "gdelt-1340609496",
+      "date": "2027-01-01",
+      "title": "UNITED KINGDOM yielded to IRAN — United Kingdom",
+      "description": "Avg tone -4.8, 10 mentions.",
+      "lat": 54,
+      "lon": -4,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.newsday.com/news/nation/mideast-gaza-january-1-2027-y92247"
+    },
+    {
+      "id": "gdelt-1340609543",
+      "date": "2027-01-01",
+      "title": "REGULATOR threatened JAPAN — Mizuho, Hokkaido, Japan",
+      "description": "Avg tone -8.9, 10 mentions.",
+      "lat": 43.8886,
+      "lon": 143.637,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.investmentwatchblog.com/japans-mizuho-shuts-down-online-banking-for-54-hours-cyber-warnings-hit-financial-institutions-days-earlier/"
+    },
+    {
+      "id": "gdelt-1340609575",
+      "date": "2027-01-01",
+      "title": "UNITED NATIONS yielded to LEBANON — Lebanon",
+      "description": "Avg tone -3.3, 10 mentions.",
+      "lat": 33.833333,
+      "lon": 35.833333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.graphic.com.gh/international/international-news/ghanas-625-peacekeepers-set-for-withdrawal-as-unifil-begins-yearlong-exit-from-lebanon.html"
+    },
+    {
+      "id": "gdelt-1340609680",
+      "date": "2027-01-01",
+      "title": "MOZAMBIQUE made an appeal — Nampula, Nampula, Mozambique",
+      "description": "Avg tone -4.8, 10 mentions.",
+      "lat": -15.1197,
+      "lon": 39.2647,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.garoweonline.com/en/health/cholera-outbreak-in-mozambiques-nampula-province-reaches-766-cases-and-nine-deaths"
+    },
+    {
+      "id": "gdelt-1340609690",
+      "date": "2027-01-01",
+      "title": "NIGERIA engaged in diplomatic cooperation — Kogi State, Kogi, Nigeria",
+      "description": "Avg tone 6.4, 9 mentions.",
+      "lat": 7.75,
+      "lon": 6.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://thesun.ng/favour-ebiloma-first-baby-of-2027-gets-presidential-welcome/"
+    },
+    {
+      "id": "gdelt-1340609368",
+      "date": "2027-01-01",
+      "title": "AUSTRALIA expressed intent to cooperate — Australia",
+      "description": "Avg tone 1.7, 8 mentions.",
+      "lat": -25,
+      "lon": 135,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.hellomagazine.com/royalty/943960/king-frederik-denmark-breaks-silence-death-queen-mary-father-new-years-eve-address/"
+    },
+    {
+      "id": "gdelt-1340609381",
+      "date": "2027-01-01",
+      "title": "BANGLADESH made an appeal to PRIME MINISTER — New Delhi, Delhi, India",
+      "description": "Avg tone 5.7, 8 mentions.",
+      "lat": 28.6,
+      "lon": 77.2,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.oneindia.com/international/reset-relations-in-2027-tarique-rahman-reaches-out-to-india-pm-modi-responds-peace-and-progress-8306107.html"
+    },
+    {
+      "id": "gdelt-1340609382",
+      "date": "2027-01-01",
+      "title": "BANGLADESH engaged in diplomatic cooperation with PRIME MINISTER — Dhaka, Dhaka, Bangladesh",
+      "description": "Avg tone 5.7, 8 mentions.",
+      "lat": 23.7231,
+      "lon": 90.4086,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.oneindia.com/international/reset-relations-in-2027-tarique-rahman-reaches-out-to-india-pm-modi-responds-peace-and-progress-8306107.html"
+    },
+    {
+      "id": "gdelt-1340609472",
+      "date": "2027-01-01",
+      "title": "PRAGUE coerced IRISH — Prague, Praha, Hlavníesto, Czech Republic",
+      "description": "Avg tone 0.0, 8 mentions.",
+      "lat": 50.0833,
+      "lon": 14.4667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.breakingnews.ie/news/irish-dad-says-he-and-his-son-are-being-held-at-prague-airport-1174606935.html"
+    },
+    {
+      "id": "gdelt-1340609542",
+      "date": "2027-01-01",
+      "title": "PRESIDENT threatened IRANIAN — Tehran, Tehran, Iran",
+      "description": "Avg tone -1.6, 8 mentions.",
+      "lat": 35.75,
+      "lon": 51.5148,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.independent.co.uk/news/world/americas/us-politics/trump-new-year-mar-a-lago-iran-b3111075.html"
+    },
+    {
+      "id": "gdelt-1340609674",
+      "date": "2027-01-01",
+      "title": "ARMY OFFICER held consultations with MOGADISHU — Mogadishu, Banaadir, Somalia",
+      "description": "Avg tone -2.0, 8 mentions.",
+      "lat": 2.06667,
+      "lon": 45.3667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-mogadishu-prepares-another-offensive-against-south-west-state"
+    },
+    {
+      "id": "gdelt-1340609726",
+      "date": "2027-01-01",
+      "title": "RUSSIAN fought — Millerovo, Rostovskaya Oblast', Russia",
+      "description": "Avg tone -3.0, 7 mentions.",
+      "lat": 48.9227,
+      "lon": 40.3967,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dailykos.com/stories/2027/1/1/800149394/community/russian-stuff-blowing-up/"
+    },
+    {
+      "id": "gdelt-1340609395",
+      "date": "2027-01-01",
+      "title": "CHINA threatened — United States",
+      "description": "Avg tone 0.5, 6 mentions.",
+      "lat": 39.828175,
+      "lon": -98.5795,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html"
+    },
+    {
+      "id": "gdelt-1340609469",
+      "date": "2027-01-01",
+      "title": "CAYMAN ISLAND held consultations with LONDON — London, London, City of, United Kingdom",
+      "description": "Avg tone -2.6, 6 mentions.",
+      "lat": 51.5,
+      "lon": -0.116667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://caymannewsservice.com/2026/12/"
+    },
+    {
+      "id": "gdelt-1340609620",
+      "date": "2027-01-01",
+      "title": "HASSAN coerced SOMALIA — Buurhakaba, Bay, Somalia",
+      "description": "Avg tone -2.0, 6 mentions.",
+      "lat": 2.80257,
+      "lon": 44.0781,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-mogadishu-prepares-another-offensive-against-south-west-state"
+    },
+    {
+      "id": "gdelt-1340609658",
+      "date": "2027-01-01",
+      "title": "CONGRESS held consultations with UTTAR PRADESH — Uttar Pradesh, Uttar Pradesh, India",
+      "description": "Avg tone 2.1, 6 mentions.",
+      "lat": 27.25,
+      "lon": 80.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thehindu.com/newsletter/the-morning-brew/the-morning-filter-here-are-the-latest-news-and-big-news-to-follow/article71881406.ece"
+    },
+    {
+      "id": "gdelt-1340609691",
+      "date": "2027-01-01",
+      "title": "NIGERIA engaged in diplomatic cooperation with FIRST LADY — Maitama, Nigeria (general), Nigeria",
+      "description": "Avg tone 6.4, 6 mentions.",
+      "lat": 9.10306,
+      "lon": 7.49444,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://thesun.ng/favour-ebiloma-first-baby-of-2027-gets-presidential-welcome/"
+    },
+    {
+      "id": "gdelt-1340609750",
+      "date": "2027-01-01",
+      "title": "MOGADISHU held consultations with ARMY OFFICER — Baidoa, Bay, Somalia",
+      "description": "Avg tone -2.0, 6 mentions.",
+      "lat": 3.11383,
+      "lon": 43.6498,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-mogadishu-prepares-another-offensive-against-south-west-state"
+    },
+    {
+      "id": "gdelt-1340609761",
+      "date": "2027-01-01",
+      "title": "TAIWAN made an appeal to CHINA — China",
+      "description": "Avg tone 1.5, 6 mentions.",
+      "lat": 35,
+      "lon": 105,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html"
+    },
+    {
+      "id": "gdelt-1340609901",
+      "date": "2027-01-01",
+      "title": "KONO made an appeal to CHAD — Minnesota, United States",
+      "description": "Avg tone 1.9, 6 mentions.",
+      "lat": 45.7326,
+      "lon": -93.9196,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.republicaneagle.com/news/group-advocating-for-red-wing-childrens-museum-takes-next-step/article_a95c2117-90e4-4a38-8b81-f4e4943cfc0a.html"
+    },
+    {
+      "id": "gdelt-1340609441",
+      "date": "2027-01-01",
+      "title": "CUBA engaged in material cooperation — Havana, Ciudad de La Habana, Cuba",
+      "description": "Avg tone -1.2, 5 mentions.",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.investmentwatchblog.com/eu-poured-e200-million-into-cuba-brussels-claims-the-regime-isnt-getting-the-money-its-own-records-show-millions-went-directly-to-the-cuban-state/"
+    },
+    {
+      "id": "gdelt-1340609290",
+      "date": "2027-01-01",
+      "title": "LONDON expressed intent to cooperate — Newport River, Mayo, Ireland",
+      "description": "Avg tone 2.6, 4 mentions.",
+      "lat": 53.8828,
+      "lon": -9.55806,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thejournal.ie/amber-odonoghue-funeral-mayo-7272487-Jan2027/"
+    },
+    {
+      "id": "gdelt-1340609394",
+      "date": "2027-01-01",
+      "title": "CHINA threatened — Wuling, Hunan, China",
+      "description": "Avg tone 0.5, 4 mentions.",
+      "lat": 29.0194,
+      "lon": 111.68,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html"
+    },
+    {
+      "id": "gdelt-1340609536",
+      "date": "2027-01-01",
+      "title": "GOVERNOR held consultations with LONDON — London, London, City of, United Kingdom",
+      "description": "Avg tone -2.6, 4 mentions.",
+      "lat": 51.5,
+      "lon": -0.116667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://caymannewsservice.com/2026/12/"
+    },
+    {
+      "id": "gdelt-1340609539",
+      "date": "2027-01-01",
+      "title": "PRESIDENT expressed intent to cooperate with JABALPUR — Jabalpur, Madhya Pradesh, India",
+      "description": "Avg tone 2.1, 4 mentions.",
+      "lat": 23.1667,
+      "lon": 79.95,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thehindu.com/newsletter/the-morning-brew/the-morning-filter-here-are-the-latest-news-and-big-news-to-follow/article71881406.ece"
+    },
+    {
+      "id": "gdelt-1340609706",
+      "date": "2027-01-01",
+      "title": "NORTH KOREAN expressed intent to cooperate with RUSSIAN — Moscow, Moskva, Russia",
+      "description": "Avg tone 2.8, 4 mentions.",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.independent.co.uk/asia/east-asia/kim-jong-un-putin-north-korea-russia-ties-b3110970.html"
+    },
+    {
+      "id": "gdelt-1340609712",
+      "date": "2027-01-01",
+      "title": "NORTH KOREAN expressed intent to cooperate with RUSSIAN — Moscow, Moskva, Russia",
+      "description": "Avg tone 2.8, 4 mentions.",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.independent.co.uk/asia/east-asia/kim-jong-un-putin-north-korea-russia-ties-b3110970.html"
+    },
+    {
+      "id": "gdelt-1340609715",
+      "date": "2027-01-01",
+      "title": "GAZA provided aid to ISRAEL — Civil Defence, Gaza Strip (general), Gaza Strip",
+      "description": "Avg tone -8.0, 4 mentions.",
+      "lat": 31.5017,
+      "lon": 34.4398,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.independent.co.uk/news/world/middle-east/gaza-floods-israel-children-hypothermia-b3109257.html"
+    },
+    {
+      "id": "gdelt-1340609739",
+      "date": "2027-01-01",
+      "title": "RUSSIA engaged in diplomatic cooperation with FIGHTER — Rubikon, Chukotskiy Avtonomnyy Okrug, Russia",
+      "description": "Avg tone -3.0, 4 mentions.",
+      "lat": 61.95,
+      "lon": 174.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 8,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dailykos.com/stories/2027/1/1/800149394/community/russian-stuff-blowing-up/"
+    },
+    {
+      "id": "gdelt-1340609762",
+      "date": "2027-01-01",
+      "title": "TAIWAN made an appeal to CHINA — Taiwan",
+      "description": "Avg tone 1.5, 4 mentions.",
+      "lat": 24,
+      "lon": 121,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html"
+    },
+    {
+      "id": "gdelt-1340609538",
+      "date": "2027-01-01",
+      "title": "PRINCE engaged in diplomatic cooperation with BIRMINGHAM — Ukraine",
+      "description": "Avg tone 3.0, 3 mentions.",
+      "lat": 49,
+      "lon": 32,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.hellomagazine.com/royalty/943962/prince-harry-meghan-markle-to-begin-uk-house-hunt/"
+    },
+    {
+      "id": "gdelt-1340609874",
+      "date": "2027-01-01",
+      "title": "CHICAGO coerced JORDAN — Chicago, Illinois, United States",
+      "description": "Avg tone -11.3, 3 mentions.",
+      "lat": 41.85,
+      "lon": -87.6501,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.fox32chicago.com/news/chicago-man-accused-shooting-woman-park-manor"
+    },
+    {
+      "id": "gdelt-1340609898",
+      "date": "2027-01-01",
+      "title": "VENEZUELA engaged in diplomatic cooperation with ARGENTINA — Maracaibo, Zulia, Venezuela",
+      "description": "Avg tone 0.0, 3 mentions.",
+      "lat": 10.6317,
+      "lon": -71.6406,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.rigzone.com/news/wire/karpowership_deploys_1st_of_2_power_barges_in_venezuela-01-jan-2027-185431-article/"
+    },
+    {
+      "id": "gdelt-1340609367",
+      "date": "2027-01-01",
+      "title": "AUSTRALIA expressed intent to cooperate — Copenhagen, Køavn*, Denmark",
+      "description": "Avg tone 1.7, 2 mentions.",
+      "lat": 55.6667,
+      "lon": 12.5833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.hellomagazine.com/royalty/943960/king-frederik-denmark-breaks-silence-death-queen-mary-father-new-years-eve-address/"
+    },
+    {
+      "id": "gdelt-1340609380",
+      "date": "2027-01-01",
+      "title": "BANGLADESH made an appeal to PRIME MINISTER — Dhaka, Dhaka, Bangladesh",
+      "description": "Avg tone 5.7, 2 mentions.",
+      "lat": 23.7231,
+      "lon": 90.4086,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.oneindia.com/international/reset-relations-in-2027-tarique-rahman-reaches-out-to-india-pm-modi-responds-peace-and-progress-8306107.html"
+    },
+    {
+      "id": "gdelt-1340609383",
+      "date": "2027-01-01",
+      "title": "BANGLADESH engaged in diplomatic cooperation with PRIME MINISTER — Dhaka, Dhaka, Bangladesh",
+      "description": "Avg tone 5.7, 2 mentions.",
+      "lat": 23.7231,
+      "lon": 90.4086,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.oneindia.com/international/reset-relations-in-2027-tarique-rahman-reaches-out-to-india-pm-modi-responds-peace-and-progress-8306107.html"
+    },
+    {
+      "id": "gdelt-1340609426",
+      "date": "2027-01-01",
+      "title": "POLICE fought JORDAN — Park Manor, Illinois, United States",
+      "description": "Avg tone -11.3, 2 mentions.",
+      "lat": 41.7698,
+      "lon": -87.6181,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.fox32chicago.com/news/chicago-man-accused-shooting-woman-park-manor"
+    },
+    {
+      "id": "gdelt-1340609436",
+      "date": "2027-01-01",
+      "title": "CUBA engaged in diplomatic cooperation with CUBA — Washington, District of Columbia, United States",
+      "description": "Avg tone -4.8, 2 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://econotimes.com/White-House-Reports-57-Back-Hypothetical-Cuba-Airstrikes-1791385"
+    },
+    {
+      "id": "gdelt-1340609451",
+      "date": "2027-01-01",
+      "title": "POPULATION engaged in diplomatic cooperation with AUSTRALIA — Glasgow, Glasgow City, United Kingdom",
+      "description": "Avg tone 3.0, 2 mentions.",
+      "lat": 55.8333,
+      "lon": -4.25,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thescottishfarmer.co.uk/opinion/26850703.highland-pony-society-banks-semen-protect-breed-diversity/"
+    },
+    {
+      "id": "gdelt-1340609456",
+      "date": "2027-01-01",
+      "title": "COMMUNITY engaged in material cooperation with TARA — City Of Red Wing, Minnesota, United States",
+      "description": "Avg tone 1.9, 2 mentions.",
+      "lat": 44.5818,
+      "lon": -92.6041,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.republicaneagle.com/news/group-advocating-for-red-wing-childrens-museum-takes-next-step/article_a95c2117-90e4-4a38-8b81-f4e4943cfc0a.html"
+    },
+    {
+      "id": "gdelt-1340609471",
+      "date": "2027-01-01",
+      "title": "CZECH REPUBLIC coerced IRELAND — Ireland",
+      "description": "Avg tone 0.0, 2 mentions.",
+      "lat": 53,
+      "lon": -8,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.breakingnews.ie/news/irish-dad-says-he-and-his-son-are-being-held-at-prague-airport-1174606935.html"
+    },
+    {
+      "id": "gdelt-1340609476",
+      "date": "2027-01-01",
+      "title": "DENMARK engaged in diplomatic cooperation with KING — Copenhagen, Køavn*, Denmark",
+      "description": "Avg tone 1.7, 2 mentions.",
+      "lat": 55.6667,
+      "lon": 12.5833,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.hellomagazine.com/royalty/943960/king-frederik-denmark-breaks-silence-death-queen-mary-father-new-years-eve-address/"
+    },
+    {
+      "id": "gdelt-1340609500",
+      "date": "2027-01-01",
+      "title": "UNITED KINGDOM threatened REUTERS — Hindustan, India (general), India",
+      "description": "Avg tone 1.0, 2 mentions.",
+      "lat": 28,
+      "lon": 76,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html"
+    },
+    {
+      "id": "gdelt-1340609540",
+      "date": "2027-01-01",
+      "title": "PRESIDENT expressed intent to cooperate with JABALPUR — Madhya Pradesh, Madhya Pradesh, India",
+      "description": "Avg tone 2.1, 2 mentions.",
+      "lat": 23.5,
+      "lon": 78.5,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thehindu.com/newsletter/the-morning-brew/the-morning-filter-here-are-the-latest-news-and-big-news-to-follow/article71881406.ece"
+    },
+    {
+      "id": "gdelt-1340609586",
+      "date": "2027-01-01",
+      "title": "UTTAR PRADESH held consultations with CONGRESS — Jabalpur, Madhya Pradesh, India",
+      "description": "Avg tone 2.1, 2 mentions.",
+      "lat": 23.1667,
+      "lon": 79.95,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thehindu.com/newsletter/the-morning-brew/the-morning-filter-here-are-the-latest-news-and-big-news-to-follow/article71881406.ece"
+    },
+    {
+      "id": "gdelt-1340609587",
+      "date": "2027-01-01",
+      "title": "UTTAR PRADESH held consultations with CONGRESS — Madhya Pradesh, Madhya Pradesh, India",
+      "description": "Avg tone 2.1, 2 mentions.",
+      "lat": 23.5,
+      "lon": 78.5,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.thehindu.com/newsletter/the-morning-brew/the-morning-filter-here-are-the-latest-news-and-big-news-to-follow/article71881406.ece"
+    },
+    {
+      "id": "us7000u7bn",
+      "date": "2026-12-19",
+      "title": "M5.8 earthquake — 34 km ESE of Erciş, Turkey",
+      "description": "Magnitude 5.8 recorded 2026-12-19T21:36:22.332Z.",
+      "lat": 38.91,
+      "lon": 43.7259,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us7000u727",
+      "date": "2026-12-18",
+      "title": "M7.1 earthquake — East of Hokkaido, Japan",
+      "description": "Magnitude 7.1 recorded 2026-12-18T12:54:45.853Z.",
+      "lat": 44.0264,
+      "lon": 147.6085,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us7000u61t",
+      "date": "2026-12-13",
+      "title": "M5.4 earthquake — 75 km ENE of Dingxi, China",
+      "description": "Magnitude 5.4 recorded 2026-12-13T21:13:20.863Z.",
+      "lat": 35.8327,
+      "lon": 105.3882,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "aka2026yltogv",
+      "date": "2026-12-11",
+      "title": "M5.2 earthquake — 8 km NNW of Minto, Alaska",
+      "description": "Magnitude 5.2 recorded 2026-12-11T05:00:44.616Z.",
+      "lat": 65.228,
+      "lon": -149.4,
+      "severity": 2,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41586944",
+      "date": "2026-12-07",
+      "title": "M3.6 earthquake — 9 km WSW of Hermosa Beach, CA",
+      "description": "Magnitude 3.65 recorded 2026-12-07T22:58:49.960Z.",
+      "lat": 33.84033,
+      "lon": -118.49833,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "us6000ufsm",
+      "date": "2026-12-04",
+      "title": "M6.4 earthquake — Fiji region",
+      "description": "Magnitude 6.4 recorded 2026-12-04T22:15:57.511Z.",
+      "lat": -21.877,
+      "lon": -179.6487,
+      "severity": 3,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    },
+    {
+      "id": "ci41584824",
+      "date": "2026-12-03",
+      "title": "M4.0 earthquake — 7 km WSW of Manhattan Beach, CA",
+      "description": "Magnitude 4.01 recorded 2026-12-03T20:05:50.510Z.",
+      "lat": 33.84967,
+      "lon": -118.47667,
+      "severity": 1,
+      "lenses": [
+        "security",
+        "dailyRoutine"
+      ],
+      "sourceName": "USGS"
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "Energy",
+      "pctChange": 0.1117
+    },
+    {
+      "sector": "Technology",
+      "pctChange": -1.3676
+    },
+    {
+      "sector": "Agriculture",
+      "pctChange": 0
+    },
+    {
+      "sector": "Defense",
+      "pctChange": -1.8709
+    },
+    {
+      "sector": "Consumer Goods",
+      "pctChange": -0.2497
+    }
+  ],
+  "metroReadings": [
+    {
+      "metroId": "nyc",
+      "metroName": "New York",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — -0.12% since last month.",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: -0.12% since last month. Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.12% since last month",
+          "sourceName": "BLS (New York CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "la",
+      "metroName": "Los Angeles",
+      "severity": 3,
+      "oneLiner": "Prices You Pay: high today. How fast prices are rising here — -0.65% since last month.",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: -0.65% since last month. Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.65% since last month",
+          "sourceName": "BLS (Los Angeles CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "chicago",
+      "metroName": "Chicago",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — -0.49% since last month.",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: -0.49% since last month. Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.49% since last month",
+          "sourceName": "BLS (Chicago CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "houston",
+      "metroName": "Houston",
+      "severity": 3,
+      "oneLiner": "Prices You Pay: high today. How fast prices are rising here — 1.26% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is high today. How fast prices are rising here: 1.26% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "1.26% since last published reading (2 months ago)",
+          "sourceName": "BLS (Houston CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "miami",
+      "metroName": "Miami",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — 0.63% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: 0.63% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.63% since last published reading (2 months ago)",
+          "sourceName": "BLS (Miami CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "dallas",
+      "metroName": "Dallas",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — -0.69% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: -0.69% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.69% since last published reading (2 months ago)",
+          "sourceName": "BLS (Dallas CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "sf",
+      "metroName": "San Francisco Bay Area",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — 0.46% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.46% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.46% since last published reading (2 months ago)",
+          "sourceName": "BLS (San Francisco Bay Area CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "seattle",
+      "metroName": "Seattle",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — -0.19% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising here: -0.19% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.19% since last published reading (2 months ago)",
+          "sourceName": "BLS (Seattle CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "boston",
+      "metroName": "Boston",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — 0.01% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising here: 0.01% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.01% since last published reading (2 months ago)",
+          "sourceName": "BLS (Boston CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "denver",
+      "metroName": "Denver",
+      "severity": 2,
+      "oneLiner": "Prices You Pay: elevated today. How fast prices are rising here — -0.61% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is elevated today. How fast prices are rising here: -0.61% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "-0.61% since last published reading (2 months ago)",
+          "sourceName": "BLS (Denver CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "dc",
+      "metroName": "Washington",
+      "severity": 1,
+      "oneLiner": "Prices You Pay: watch today. How fast prices are rising here — 0.41% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is watch today. How fast prices are rising here: 0.41% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.41% since last published reading (2 months ago)",
+          "sourceName": "BLS (Washington CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    },
+    {
+      "metroId": "atlanta",
+      "metroName": "Atlanta",
+      "severity": 0,
+      "oneLiner": "Prices You Pay: calm today. How fast prices are rising here — 0.10% since last published reading (2 months ago).",
+      "narrative": "Prices You Pay is calm today. How fast prices are rising here: 0.10% since last published reading (2 months ago). Price at the pump: $4.08/gal (-0.4% wk/wk).",
+      "metrics": [
+        {
+          "label": "How fast prices are rising here",
+          "value": "0.10% since last published reading (2 months ago)",
+          "sourceName": "BLS (Atlanta CPI)"
+        },
+        {
+          "label": "Price at the pump",
+          "value": "$4.08/gal (-0.4% wk/wk)",
+          "sourceName": "EIA"
+        }
+      ],
+      "dataQuality": "live"
+    }
+  ]
+}
