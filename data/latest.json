@@ -1,13 +1,13 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T18:45:38.652Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T17:17:38.755Z",
   "dataQuality": "stale",
   "lenses": [
     {
       "lens": "costOfLiving",
       "severity": 0,
       "oneLiner": "Prices You Pay: calm today. How fast prices are rising — -0.08%.",
-      "narrative": "Prices You Pay is calm today. How fast prices are rising: -0.08%. Price at the pump: $4.08/gal (-0.4% wk/wk). Housing costs: 0.41%. Food costs: 0.52%. Energy costs: -4.56%.",
+      "narrative": "Prices are down 0.08%. Gas costs $4.08 per gallon, down 0.4%. Housing costs are up 0.41%, food up 0.52%, and energy down 4.56%.",
       "metrics": [
         {
           "label": "How fast prices are rising",
@@ -41,7 +41,7 @@
       "lens": "investments",
       "severity": 1,
       "oneLiner": "Your Savings: watch today. The stock market today — -0.85%.",
-      "narrative": "Your Savings is watch today. The stock market today: -0.85%. Biggest industry swing: 1.87%. Cost of long-term borrowing: 5.06% (-0.01pt today).",
+      "narrative": "The stock market fell 0.85% today. The biggest industry swing was 1.87%. Borrowing costs are 5.06% and down 0.01 point today.",
       "metrics": [
         {
           "label": "The stock market today",
@@ -63,9 +63,9 @@
     },
     {
       "lens": "standardOfLiving",
-      "severity": 0,
-      "oneLiner": "Jobs & Paychecks: calm today. Jobs picture — -0.10pt unemployment.",
-      "narrative": "Jobs & Paychecks is calm today. Jobs picture: -0.10pt unemployment. Are paychecks keeping up with prices?: -0.02pt vs inflation. Is the economy growing?: +1.05% GDP.",
+      "severity": 3,
+      "oneLiner": "Jobs & Paychecks: high today. Jobs picture — -0.10pt unemployment.",
+      "narrative": "Unemployment is down 0.10 point. Paychecks are up 0.29 point versus price rises. The economy grew 1.05% and excessive heat hit 85 of 1000 stations, with temperatures at least 38°C.",
       "metrics": [
         {
           "label": "Jobs picture",
@@ -74,13 +74,18 @@
         },
         {
           "label": "Are paychecks keeping up with prices?",
-          "value": "-0.02pt vs inflation",
+          "value": "+0.29pt vs inflation",
           "sourceName": "FRED (wages vs CPI)"
         },
         {
           "label": "Is the economy growing?",
           "value": "+1.05% GDP",
           "sourceName": "FRED (GDPC1)"
+        },
+        {
+          "label": "Extreme weather",
+          "value": "Excessive heat (85/1000 sampled US stations ≥ 38°C) — United States (sampled stations)",
+          "sourceName": "NOAA"
         }
       ],
       "dataQuality": "stale"
@@ -89,7 +94,7 @@
       "lens": "security",
       "severity": 3,
       "oneLiner": "Safety & Tension: high today. Global tension level — -10.0.",
-      "narrative": "Safety & Tension is high today. Global tension level: -10.0. Biggest recent earthquake: M7.1.",
+      "narrative": "Global tension is -10.0. The biggest recent earthquake was M7.1.",
       "metrics": [
         {
           "label": "Global tension level",
@@ -106,14 +111,19 @@
     },
     {
       "lens": "dailyRoutine",
-      "severity": 0,
-      "oneLiner": "Everyday Life: calm today. Cost of getting around — -0.4% this week.",
-      "narrative": "Everyday Life is calm today. Cost of getting around: -0.4% this week.",
+      "severity": 2,
+      "oneLiner": "Everyday Life: elevated today. Cost of getting around — -0.4% this week.",
+      "narrative": "Cost of getting around is down 0.4% this week. Excessive heat hit 85 of 1000 stations, with temperatures at least 38°C.",
       "metrics": [
         {
           "label": "Cost of getting around",
           "value": "-0.4% this week",
           "sourceName": "EIA"
+        },
+        {
+          "label": "Weather disruption",
+          "value": "Excessive heat (85/1000 sampled US stations ≥ 38°C)",
+          "sourceName": "NOAA"
         }
       ],
       "dataQuality": "stale"
@@ -548,123 +558,123 @@
       "unit": "index",
       "points": [
         {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "value": 0
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "value": 0.63
         },
         {
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "value": 1.25
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "value": 1.85
         },
         {
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "value": 2.41
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "value": 2.93
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "value": 3.4
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-11",
           "value": 3.81
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "value": 4.17
         },
         {
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "value": 4.46
         },
         {
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "value": 4.7
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "value": 4.88
         },
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "value": 5.01
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "value": 5.11
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "value": 5.17
         },
         {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "value": 5.21
         },
         {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "value": 5.25
         },
         {
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "value": 5.28
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "value": 5.34
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "value": 5.42
         },
         {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "value": 5.53
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "value": 5.69
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "value": 5.91
         },
         {
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "value": 6.18
         },
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "value": 6.51
         },
         {
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "value": 6.89
         },
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "value": 7.34
         },
         {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "value": 7.84
         },
         {
-          "date": "2026-12-31",
+          "date": "2027-01-01",
           "value": 8.39
         },
         {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "value": 10
         }
       ]
@@ -672,754 +682,754 @@
   ],
   "events": [
     {
-      "id": "gdelt-1340609428",
-      "date": "2027-01-01",
-      "title": "PRISON coerced LEBANON — Lebanon",
-      "description": "Avg tone -3.1, 10 mentions.",
-      "lat": 33.833333,
-      "lon": 35.833333,
+      "id": "gdelt-1340720950",
+      "date": "2027-01-02",
+      "title": "CHINA coerced PRISON — Zhejiang, Zhejiang, China",
+      "description": "Avg tone -6.3, 10 mentions.",
+      "lat": 29,
+      "lon": 120,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": -5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.tribstar.com/indiana/news/former-lebanon-resident-faces-up-to-life-in-prison-if-convicted-on-federal-drug-charge/article_26cdf168-eda0-5bda-af94-e52bf8609218.html"
+      "sourceUrl": "https://thealabamabaptist.org/praying-for-persecuted-christians-pastor-supplies-audio-sermons-gets-78-month-prison-term/"
     },
     {
-      "id": "gdelt-1340609433",
-      "date": "2027-01-01",
-      "title": "CABO VERDE held consultations with INVESTOR — Cape Verde",
-      "description": "Avg tone 1.3, 10 mentions.",
-      "lat": 16,
-      "lon": -24,
+      "id": "gdelt-1340721073",
+      "date": "2027-01-02",
+      "title": "CHIEF MINISTER engaged in material cooperation with VIJAYAWADA — Visakhapatnam, Andhra Pradesh, India",
+      "description": "Avg tone 1.6, 10 mentions.",
+      "lat": 17.7,
+      "lon": 83.3,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 5,
+      "goldstein": 6,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.brava.news/en/Andy%20Andrade%20Returns%20to%20CV%20Fast%20Ferry%20and%20Promises%20a%20New%20Chapter%20for%20the%20Ferry%20Service%20Between%20the%20Islands"
+      "sourceUrl": "https://www.thehindu.com/news/cities/Visakhapatnam/apepdcl-starts-training-for-134-newly-recruited-aees-in-visakhapatnam/article71884418.ece"
     },
     {
-      "id": "gdelt-1340609464",
-      "date": "2027-01-01",
-      "title": "CAYMAN ISLAND provided aid — Cayman, , Cayman Islands",
-      "description": "Avg tone -2.6, 10 mentions.",
-      "lat": 19.5,
-      "lon": -80.6667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://caymannewsservice.com/2026/12/"
-    },
-    {
-      "id": "gdelt-1340609465",
-      "date": "2027-01-01",
-      "title": "CAYMAN ISLAND made an appeal to BANK — Cayman, , Cayman Islands",
-      "description": "Avg tone -2.6, 10 mentions.",
-      "lat": 19.5,
-      "lon": -80.6667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://caymannewsservice.com/2026/12/"
-    },
-    {
-      "id": "gdelt-1340609496",
-      "date": "2027-01-01",
-      "title": "UNITED KINGDOM yielded to IRAN — United Kingdom",
-      "description": "Avg tone -4.8, 10 mentions.",
-      "lat": 54,
-      "lon": -4,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.newsday.com/news/nation/mideast-gaza-january-1-2027-y92247"
-    },
-    {
-      "id": "gdelt-1340609543",
-      "date": "2027-01-01",
-      "title": "REGULATOR threatened JAPAN — Mizuho, Hokkaido, Japan",
-      "description": "Avg tone -8.9, 10 mentions.",
-      "lat": 43.8886,
-      "lon": 143.637,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.investmentwatchblog.com/japans-mizuho-shuts-down-online-banking-for-54-hours-cyber-warnings-hit-financial-institutions-days-earlier/"
-    },
-    {
-      "id": "gdelt-1340609575",
-      "date": "2027-01-01",
-      "title": "UNITED NATIONS yielded to LEBANON — Lebanon",
-      "description": "Avg tone -3.3, 10 mentions.",
-      "lat": 33.833333,
-      "lon": 35.833333,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 10,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.graphic.com.gh/international/international-news/ghanas-625-peacekeepers-set-for-withdrawal-as-unifil-begins-yearlong-exit-from-lebanon.html"
-    },
-    {
-      "id": "gdelt-1340609680",
-      "date": "2027-01-01",
-      "title": "MOZAMBIQUE made an appeal — Nampula, Nampula, Mozambique",
-      "description": "Avg tone -4.8, 10 mentions.",
-      "lat": -15.1197,
-      "lon": 39.2647,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.garoweonline.com/en/health/cholera-outbreak-in-mozambiques-nampula-province-reaches-766-cases-and-nine-deaths"
-    },
-    {
-      "id": "gdelt-1340609690",
-      "date": "2027-01-01",
-      "title": "NIGERIA engaged in diplomatic cooperation — Kogi State, Kogi, Nigeria",
-      "description": "Avg tone 6.4, 9 mentions.",
-      "lat": 7.75,
-      "lon": 6.75,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://thesun.ng/favour-ebiloma-first-baby-of-2027-gets-presidential-welcome/"
-    },
-    {
-      "id": "gdelt-1340609368",
-      "date": "2027-01-01",
-      "title": "AUSTRALIA expressed intent to cooperate — Australia",
-      "description": "Avg tone 1.7, 8 mentions.",
-      "lat": -25,
-      "lon": 135,
+      "id": "gdelt-1340721108",
+      "date": "2027-01-02",
+      "title": "HINDU expressed intent to cooperate with ABU DHABI — Iran",
+      "description": "Avg tone 0.0, 10 mentions.",
+      "lat": 32,
+      "lon": 53,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.hellomagazine.com/royalty/943960/king-frederik-denmark-breaks-silence-death-queen-mary-father-new-years-eve-address/"
+      "sourceUrl": "https://news.webindia123.com/news/Articles/World/20270102/4539805.html"
     },
     {
-      "id": "gdelt-1340609381",
-      "date": "2027-01-01",
-      "title": "BANGLADESH made an appeal to PRIME MINISTER — New Delhi, Delhi, India",
-      "description": "Avg tone 5.7, 8 mentions.",
-      "lat": 28.6,
-      "lon": 77.2,
+      "id": "gdelt-1340721124",
+      "date": "2027-01-02",
+      "title": "UNITED NATIONS provided aid to MOROCCO — Sidi Omar, Doukkala-Abda, Morocco",
+      "description": "Avg tone -4.6, 10 mentions.",
+      "lat": 32.4044,
+      "lon": -8.35487,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 3,
+      "goldstein": 8.5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.oneindia.com/international/reset-relations-in-2027-tarique-rahman-reaches-out-to-india-pm-modi-responds-peace-and-progress-8306107.html"
+      "sourceUrl": "https://allafrica.com/stories/202701020082.html"
     },
     {
-      "id": "gdelt-1340609382",
-      "date": "2027-01-01",
-      "title": "BANGLADESH engaged in diplomatic cooperation with PRIME MINISTER — Dhaka, Dhaka, Bangladesh",
-      "description": "Avg tone 5.7, 8 mentions.",
-      "lat": 23.7231,
-      "lon": 90.4086,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.oneindia.com/international/reset-relations-in-2027-tarique-rahman-reaches-out-to-india-pm-modi-responds-peace-and-progress-8306107.html"
-    },
-    {
-      "id": "gdelt-1340609472",
-      "date": "2027-01-01",
-      "title": "PRAGUE coerced IRISH — Prague, Praha, Hlavníesto, Czech Republic",
-      "description": "Avg tone 0.0, 8 mentions.",
-      "lat": 50.0833,
-      "lon": 14.4667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.breakingnews.ie/news/irish-dad-says-he-and-his-son-are-being-held-at-prague-airport-1174606935.html"
-    },
-    {
-      "id": "gdelt-1340609542",
-      "date": "2027-01-01",
-      "title": "PRESIDENT threatened IRANIAN — Tehran, Tehran, Iran",
-      "description": "Avg tone -1.6, 8 mentions.",
+      "id": "gdelt-1340721220",
+      "date": "2027-01-02",
+      "title": "ISRAELI engaged in diplomatic cooperation with GOVERNMENT — Tehran, Tehran, Iran",
+      "description": "Avg tone 4.4, 10 mentions.",
       "lat": 35.75,
       "lon": 51.5148,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": -7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.independent.co.uk/news/world/americas/us-politics/trump-new-year-mar-a-lago-iran-b3111075.html"
-    },
-    {
-      "id": "gdelt-1340609674",
-      "date": "2027-01-01",
-      "title": "ARMY OFFICER held consultations with MOGADISHU — Mogadishu, Banaadir, Somalia",
-      "description": "Avg tone -2.0, 8 mentions.",
-      "lat": 2.06667,
-      "lon": 45.3667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-mogadishu-prepares-another-offensive-against-south-west-state"
-    },
-    {
-      "id": "gdelt-1340609726",
-      "date": "2027-01-01",
-      "title": "RUSSIAN fought — Millerovo, Rostovskaya Oblast', Russia",
-      "description": "Avg tone -3.0, 7 mentions.",
-      "lat": 48.9227,
-      "lon": 40.3967,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -9.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.dailykos.com/stories/2027/1/1/800149394/community/russian-stuff-blowing-up/"
-    },
-    {
-      "id": "gdelt-1340609395",
-      "date": "2027-01-01",
-      "title": "CHINA threatened — United States",
-      "description": "Avg tone 0.5, 6 mentions.",
-      "lat": 39.828175,
-      "lon": -98.5795,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html"
-    },
-    {
-      "id": "gdelt-1340609469",
-      "date": "2027-01-01",
-      "title": "CAYMAN ISLAND held consultations with LONDON — London, London, City of, United Kingdom",
-      "description": "Avg tone -2.6, 6 mentions.",
-      "lat": 51.5,
-      "lon": -0.116667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://caymannewsservice.com/2026/12/"
-    },
-    {
-      "id": "gdelt-1340609620",
-      "date": "2027-01-01",
-      "title": "HASSAN coerced SOMALIA — Buurhakaba, Bay, Somalia",
-      "description": "Avg tone -2.0, 6 mentions.",
-      "lat": 2.80257,
-      "lon": 44.0781,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-mogadishu-prepares-another-offensive-against-south-west-state"
-    },
-    {
-      "id": "gdelt-1340609658",
-      "date": "2027-01-01",
-      "title": "CONGRESS held consultations with UTTAR PRADESH — Uttar Pradesh, Uttar Pradesh, India",
-      "description": "Avg tone 2.1, 6 mentions.",
-      "lat": 27.25,
-      "lon": 80.75,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.thehindu.com/newsletter/the-morning-brew/the-morning-filter-here-are-the-latest-news-and-big-news-to-follow/article71881406.ece"
-    },
-    {
-      "id": "gdelt-1340609691",
-      "date": "2027-01-01",
-      "title": "NIGERIA engaged in diplomatic cooperation with FIRST LADY — Maitama, Nigeria (general), Nigeria",
-      "description": "Avg tone 6.4, 6 mentions.",
-      "lat": 9.10306,
-      "lon": 7.49444,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
       "goldstein": 3.4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://thesun.ng/favour-ebiloma-first-baby-of-2027-gets-presidential-welcome/"
+      "sourceUrl": "https://www.islamicinvitationturkey.com/tehran-residents-hold-night-prayers-as-crowds-support-government/"
     },
     {
-      "id": "gdelt-1340609750",
-      "date": "2027-01-01",
-      "title": "MOGADISHU held consultations with ARMY OFFICER — Baidoa, Bay, Somalia",
-      "description": "Avg tone -2.0, 6 mentions.",
-      "lat": 3.11383,
-      "lon": 43.6498,
+      "id": "gdelt-1340721221",
+      "date": "2027-01-02",
+      "title": "ISRAELI protested against GOVERNMENT — Tehran, Tehran, Iran",
+      "description": "Avg tone 4.4, 10 mentions.",
+      "lat": 35.75,
+      "lon": 51.5148,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 7,
+      "goldstein": -6.5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-mogadishu-prepares-another-offensive-against-south-west-state"
+      "sourceUrl": "https://www.islamicinvitationturkey.com/tehran-residents-hold-night-prayers-as-crowds-support-government/"
     },
     {
-      "id": "gdelt-1340609761",
-      "date": "2027-01-01",
-      "title": "TAIWAN made an appeal to CHINA — China",
-      "description": "Avg tone 1.5, 6 mentions.",
-      "lat": 35,
-      "lon": 105,
+      "id": "gdelt-1340721234",
+      "date": "2027-01-02",
+      "title": "ISRAELI protested against ARMED FORCES — Tehran, Tehran, Iran",
+      "description": "Avg tone 4.4, 10 mentions.",
+      "lat": 35.75,
+      "lon": 51.5148,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 4,
+      "goldstein": -6.5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html"
+      "sourceUrl": "https://www.islamicinvitationturkey.com/tehran-residents-hold-night-prayers-as-crowds-support-government/"
     },
     {
-      "id": "gdelt-1340609901",
-      "date": "2027-01-01",
-      "title": "KONO made an appeal to CHAD — Minnesota, United States",
-      "description": "Avg tone 1.9, 6 mentions.",
-      "lat": 45.7326,
-      "lon": -93.9196,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.republicaneagle.com/news/group-advocating-for-red-wing-childrens-museum-takes-next-step/article_a95c2117-90e4-4a38-8b81-f4e4943cfc0a.html"
-    },
-    {
-      "id": "gdelt-1340609441",
-      "date": "2027-01-01",
-      "title": "CUBA engaged in material cooperation — Havana, Ciudad de La Habana, Cuba",
-      "description": "Avg tone -1.2, 5 mentions.",
-      "lat": 23.1319,
-      "lon": -82.3642,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 6,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.investmentwatchblog.com/eu-poured-e200-million-into-cuba-brussels-claims-the-regime-isnt-getting-the-money-its-own-records-show-millions-went-directly-to-the-cuban-state/"
-    },
-    {
-      "id": "gdelt-1340609290",
-      "date": "2027-01-01",
-      "title": "LONDON expressed intent to cooperate — Newport River, Mayo, Ireland",
-      "description": "Avg tone 2.6, 4 mentions.",
-      "lat": 53.8828,
-      "lon": -9.55806,
+      "id": "gdelt-1340721242",
+      "date": "2027-01-02",
+      "title": "MILAN expressed intent to cooperate — Milan, Lombardia, Italy",
+      "description": "Avg tone 1.7, 10 mentions.",
+      "lat": 45.4667,
+      "lon": 9.2,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.thejournal.ie/amber-odonoghue-funeral-mayo-7272487-Jan2027/"
+      "sourceUrl": "https://nowyny.eu/news/milano-expo-1906-rewind-exhibition/"
     },
     {
-      "id": "gdelt-1340609394",
-      "date": "2027-01-01",
-      "title": "CHINA threatened — Wuling, Hunan, China",
-      "description": "Avg tone 0.5, 4 mentions.",
-      "lat": 29.0194,
-      "lon": 111.68,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html"
-    },
-    {
-      "id": "gdelt-1340609536",
-      "date": "2027-01-01",
-      "title": "GOVERNOR held consultations with LONDON — London, London, City of, United Kingdom",
-      "description": "Avg tone -2.6, 4 mentions.",
-      "lat": 51.5,
-      "lon": -0.116667,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://caymannewsservice.com/2026/12/"
-    },
-    {
-      "id": "gdelt-1340609539",
-      "date": "2027-01-01",
-      "title": "PRESIDENT expressed intent to cooperate with JABALPUR — Jabalpur, Madhya Pradesh, India",
-      "description": "Avg tone 2.1, 4 mentions.",
-      "lat": 23.1667,
-      "lon": 79.95,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.thehindu.com/newsletter/the-morning-brew/the-morning-filter-here-are-the-latest-news-and-big-news-to-follow/article71881406.ece"
-    },
-    {
-      "id": "gdelt-1340609706",
-      "date": "2027-01-01",
-      "title": "NORTH KOREAN expressed intent to cooperate with RUSSIAN — Moscow, Moskva, Russia",
-      "description": "Avg tone 2.8, 4 mentions.",
-      "lat": 55.7522,
-      "lon": 37.6156,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.independent.co.uk/asia/east-asia/kim-jong-un-putin-north-korea-russia-ties-b3110970.html"
-    },
-    {
-      "id": "gdelt-1340609712",
-      "date": "2027-01-01",
-      "title": "NORTH KOREAN expressed intent to cooperate with RUSSIAN — Moscow, Moskva, Russia",
-      "description": "Avg tone 2.8, 4 mentions.",
-      "lat": 55.7522,
-      "lon": 37.6156,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.independent.co.uk/asia/east-asia/kim-jong-un-putin-north-korea-russia-ties-b3110970.html"
-    },
-    {
-      "id": "gdelt-1340609715",
-      "date": "2027-01-01",
-      "title": "GAZA provided aid to ISRAEL — Civil Defence, Gaza Strip (general), Gaza Strip",
-      "description": "Avg tone -8.0, 4 mentions.",
-      "lat": 31.5017,
-      "lon": 34.4398,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 7,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.independent.co.uk/news/world/middle-east/gaza-floods-israel-children-hypothermia-b3109257.html"
-    },
-    {
-      "id": "gdelt-1340609739",
-      "date": "2027-01-01",
-      "title": "RUSSIA engaged in diplomatic cooperation with FIGHTER — Rubikon, Chukotskiy Avtonomnyy Okrug, Russia",
-      "description": "Avg tone -3.0, 4 mentions.",
-      "lat": 61.95,
-      "lon": 174.75,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 8,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.dailykos.com/stories/2027/1/1/800149394/community/russian-stuff-blowing-up/"
-    },
-    {
-      "id": "gdelt-1340609762",
-      "date": "2027-01-01",
-      "title": "TAIWAN made an appeal to CHINA — Taiwan",
-      "description": "Avg tone 1.5, 4 mentions.",
-      "lat": 24,
-      "lon": 121,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html"
-    },
-    {
-      "id": "gdelt-1340609538",
-      "date": "2027-01-01",
-      "title": "PRINCE engaged in diplomatic cooperation with BIRMINGHAM — Ukraine",
-      "description": "Avg tone 3.0, 3 mentions.",
-      "lat": 49,
-      "lon": 32,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.hellomagazine.com/royalty/943962/prince-harry-meghan-markle-to-begin-uk-house-hunt/"
-    },
-    {
-      "id": "gdelt-1340609874",
-      "date": "2027-01-01",
-      "title": "CHICAGO coerced JORDAN — Chicago, Illinois, United States",
-      "description": "Avg tone -11.3, 3 mentions.",
-      "lat": 41.85,
-      "lon": -87.6501,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.fox32chicago.com/news/chicago-man-accused-shooting-woman-park-manor"
-    },
-    {
-      "id": "gdelt-1340609898",
-      "date": "2027-01-01",
-      "title": "VENEZUELA engaged in diplomatic cooperation with ARGENTINA — Maracaibo, Zulia, Venezuela",
-      "description": "Avg tone 0.0, 3 mentions.",
-      "lat": 10.6317,
-      "lon": -71.6406,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.rigzone.com/news/wire/karpowership_deploys_1st_of_2_power_barges_in_venezuela-01-jan-2027-185431-article/"
-    },
-    {
-      "id": "gdelt-1340609367",
-      "date": "2027-01-01",
-      "title": "AUSTRALIA expressed intent to cooperate — Copenhagen, Køavn*, Denmark",
-      "description": "Avg tone 1.7, 2 mentions.",
-      "lat": 55.6667,
-      "lon": 12.5833,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.hellomagazine.com/royalty/943960/king-frederik-denmark-breaks-silence-death-queen-mary-father-new-years-eve-address/"
-    },
-    {
-      "id": "gdelt-1340609380",
-      "date": "2027-01-01",
-      "title": "BANGLADESH made an appeal to PRIME MINISTER — Dhaka, Dhaka, Bangladesh",
-      "description": "Avg tone 5.7, 2 mentions.",
-      "lat": 23.7231,
-      "lon": 90.4086,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.oneindia.com/international/reset-relations-in-2027-tarique-rahman-reaches-out-to-india-pm-modi-responds-peace-and-progress-8306107.html"
-    },
-    {
-      "id": "gdelt-1340609383",
-      "date": "2027-01-01",
-      "title": "BANGLADESH engaged in diplomatic cooperation with PRIME MINISTER — Dhaka, Dhaka, Bangladesh",
-      "description": "Avg tone 5.7, 2 mentions.",
-      "lat": 23.7231,
-      "lon": 90.4086,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.oneindia.com/international/reset-relations-in-2027-tarique-rahman-reaches-out-to-india-pm-modi-responds-peace-and-progress-8306107.html"
-    },
-    {
-      "id": "gdelt-1340609426",
-      "date": "2027-01-01",
-      "title": "POLICE fought JORDAN — Park Manor, Illinois, United States",
-      "description": "Avg tone -11.3, 2 mentions.",
-      "lat": 41.7698,
-      "lon": -87.6181,
+      "id": "gdelt-1340721263",
+      "date": "2027-01-02",
+      "title": "CONGRESS fought IRAN — Iran",
+      "description": "Avg tone -10.1, 10 mentions.",
+      "lat": 32,
+      "lon": 53,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": -10,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.fox32chicago.com/news/chicago-man-accused-shooting-woman-park-manor"
+      "sourceUrl": "https://www.dailykos.com/stories/2027/1/2/800149779/community/trump-launching-all-out-war-againstdemocrats/"
     },
     {
-      "id": "gdelt-1340609436",
-      "date": "2027-01-01",
-      "title": "CUBA engaged in diplomatic cooperation with CUBA — Washington, District of Columbia, United States",
-      "description": "Avg tone -4.8, 2 mentions.",
+      "id": "gdelt-1340721269",
+      "date": "2027-01-02",
+      "title": "COLOMBO made an appeal — Colombo, Western, Sri Lanka",
+      "description": "Avg tone -3.8, 10 mentions.",
+      "lat": 6.93194,
+      "lon": 79.8478,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-calls-for-restraint-amid-escalating-Middle-East-tensions/108-358606"
+    },
+    {
+      "id": "gdelt-1340721295",
+      "date": "2027-01-02",
+      "title": "MILITARY fought IRAN — London, London, City of, United Kingdom",
+      "description": "Avg tone -5.1, 10 mentions.",
+      "lat": 51.5,
+      "lon": -0.116667,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dailyrecord.co.uk/news/scottish-news/edinburgh-airport-flight-qatar-cancelled-38031966"
+    },
+    {
+      "id": "gdelt-1340721373",
+      "date": "2027-01-02",
+      "title": "INTELLIGENCE protested against IRAN — Tehran, Tehran, Iran",
+      "description": "Avg tone -1.2, 10 mentions.",
+      "lat": 35.75,
+      "lon": 51.5148,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -6.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://albeu.com/english/reuters-iran-considered-dispersing-fentanyl-from-the-air-after-february-28-us-israeli-strikes/1162825/"
+    },
+    {
+      "id": "gdelt-1340721400",
+      "date": "2027-01-02",
+      "title": "UKRAINE fought CIVILIAN — Kremlin, Moskva, Russia",
+      "description": "Avg tone -8.0, 10 mentions.",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dailysabah.com/world/europe/russia-renews-aerial-strikes-on-ukraine-as-new-year-truce-ends"
+    },
+    {
+      "id": "gdelt-1340721039",
+      "date": "2027-01-02",
+      "title": "FRENCH fought RUSSIAN — Dudinka, Taymyrskiy (Dolgano-Nenetskiy) Avtonomnyy Okrug, Russia",
+      "description": "Avg tone -2.8, 8 mentions.",
+      "lat": 69.4058,
+      "lon": 86.1778,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dailykos.com/stories/2027/1/2/800149562/community/russian-stuff-blowing-up/"
+    },
+    {
+      "id": "gdelt-1340721328",
+      "date": "2027-01-02",
+      "title": "PAKISTAN held consultations with WASHINGTON — Washington, District of Columbia, United States",
+      "description": "Avg tone -4.3, 8 mentions.",
       "lat": 38.8951,
       "lon": -77.0364,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 3.4,
+      "goldstein": 5,
       "sourceName": "GDELT",
-      "sourceUrl": "https://econotimes.com/White-House-Reports-57-Back-Hypothetical-Cuba-Airstrikes-1791385"
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
     },
     {
-      "id": "gdelt-1340609451",
-      "date": "2027-01-01",
-      "title": "POPULATION engaged in diplomatic cooperation with AUSTRALIA — Glasgow, Glasgow City, United Kingdom",
-      "description": "Avg tone 3.0, 2 mentions.",
-      "lat": 55.8333,
-      "lon": -4.25,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.thescottishfarmer.co.uk/opinion/26850703.highland-pony-society-banks-semen-protect-breed-diversity/"
-    },
-    {
-      "id": "gdelt-1340609456",
-      "date": "2027-01-01",
-      "title": "COMMUNITY engaged in material cooperation with TARA — City Of Red Wing, Minnesota, United States",
-      "description": "Avg tone 1.9, 2 mentions.",
-      "lat": 44.5818,
-      "lon": -92.6041,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 6,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.republicaneagle.com/news/group-advocating-for-red-wing-childrens-museum-takes-next-step/article_a95c2117-90e4-4a38-8b81-f4e4943cfc0a.html"
-    },
-    {
-      "id": "gdelt-1340609471",
-      "date": "2027-01-01",
-      "title": "CZECH REPUBLIC coerced IRELAND — Ireland",
-      "description": "Avg tone 0.0, 2 mentions.",
-      "lat": 53,
-      "lon": -8,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -5,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.breakingnews.ie/news/irish-dad-says-he-and-his-son-are-being-held-at-prague-airport-1174606935.html"
-    },
-    {
-      "id": "gdelt-1340609476",
-      "date": "2027-01-01",
-      "title": "DENMARK engaged in diplomatic cooperation with KING — Copenhagen, Køavn*, Denmark",
-      "description": "Avg tone 1.7, 2 mentions.",
-      "lat": 55.6667,
-      "lon": 12.5833,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": 3.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.hellomagazine.com/royalty/943960/king-frederik-denmark-breaks-silence-death-queen-mary-father-new-years-eve-address/"
-    },
-    {
-      "id": "gdelt-1340609500",
-      "date": "2027-01-01",
-      "title": "UNITED KINGDOM threatened REUTERS — Hindustan, India (general), India",
-      "description": "Avg tone 1.0, 2 mentions.",
-      "lat": 28,
-      "lon": 76,
-      "severity": 3,
-      "lenses": [
-        "security"
-      ],
-      "goldstein": -4.4,
-      "sourceName": "GDELT",
-      "sourceUrl": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html"
-    },
-    {
-      "id": "gdelt-1340609540",
-      "date": "2027-01-01",
-      "title": "PRESIDENT expressed intent to cooperate with JABALPUR — Madhya Pradesh, Madhya Pradesh, India",
-      "description": "Avg tone 2.1, 2 mentions.",
-      "lat": 23.5,
-      "lon": 78.5,
+      "id": "gdelt-1340721335",
+      "date": "2027-01-02",
+      "title": "QATAR expressed intent to cooperate with TEHRAN — Qatar",
+      "description": "Avg tone -4.3, 8 mentions.",
+      "lat": 25.5,
+      "lon": 51.25,
       "severity": 3,
       "lenses": [
         "security"
       ],
       "goldstein": 4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.thehindu.com/newsletter/the-morning-brew/the-morning-filter-here-are-the-latest-news-and-big-news-to-follow/article71881406.ece"
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
     },
     {
-      "id": "gdelt-1340609586",
-      "date": "2027-01-01",
-      "title": "UTTAR PRADESH held consultations with CONGRESS — Jabalpur, Madhya Pradesh, India",
-      "description": "Avg tone 2.1, 2 mentions.",
-      "lat": 23.1667,
-      "lon": 79.95,
+      "id": "gdelt-1340720944",
+      "date": "2027-01-02",
+      "title": "CANADA expressed intent to cooperate with IRAQ — Israel",
+      "description": "Avg tone -5.8, 7 mentions.",
+      "lat": 31.5,
+      "lon": 34.75,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 7,
+      "goldstein": 4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.thehindu.com/newsletter/the-morning-brew/the-morning-filter-here-are-the-latest-news-and-big-news-to-follow/article71881406.ece"
+      "sourceUrl": "https://globalnews.ca/news/12212620/travel-risk-middle-east/"
     },
     {
-      "id": "gdelt-1340609587",
-      "date": "2027-01-01",
-      "title": "UTTAR PRADESH held consultations with CONGRESS — Madhya Pradesh, Madhya Pradesh, India",
-      "description": "Avg tone 2.1, 2 mentions.",
-      "lat": 23.5,
-      "lon": 78.5,
+      "id": "gdelt-1340720902",
+      "date": "2027-01-02",
+      "title": "CHERNOBYL threatened — Munga, Vologodskaya Oblast', Russia",
+      "description": "Avg tone -3.7, 6 mentions.",
+      "lat": 60.2253,
+      "lon": 38.0057,
       "severity": 3,
       "lenses": [
         "security"
       ],
-      "goldstein": 7,
+      "goldstein": -4.4,
       "sourceName": "GDELT",
-      "sourceUrl": "https://www.thehindu.com/newsletter/the-morning-brew/the-morning-filter-here-are-the-latest-news-and-big-news-to-follow/article71881406.ece"
+      "sourceUrl": "https://theintercept.com/2027/01/01/nuclear-weapons-ban-treaty-ican/"
+    },
+    {
+      "id": "gdelt-1340720918",
+      "date": "2027-01-02",
+      "title": "ARMENIAN made an appeal to CITIZEN — Armenia",
+      "description": "Avg tone 7.2, 6 mentions.",
+      "lat": 40,
+      "lon": 45,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.panorama.am/en/news/2027/01/02/Armenian-Embassy-Iran/3177038"
+    },
+    {
+      "id": "gdelt-1340720976",
+      "date": "2027-01-02",
+      "title": "CUBA made a public statement about IRAN — Iran",
+      "description": "Avg tone -12.5, 6 mentions.",
+      "lat": 32,
+      "lon": 53,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://punchng.com/cuba-slams-total-disregard-for-international-law-after-attacks-on-iran/"
+    },
+    {
+      "id": "gdelt-1340720980",
+      "date": "2027-01-02",
+      "title": "CUBAN fought CUBA — Havana, Ciudad de La Habana, Cuba",
+      "description": "Avg tone -12.5, 6 mentions.",
+      "lat": 23.1319,
+      "lon": -82.3642,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -10,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://punchng.com/cuba-slams-total-disregard-for-international-law-after-attacks-on-iran/"
+    },
+    {
+      "id": "gdelt-1340720981",
+      "date": "2027-01-02",
+      "title": "CUBAN made a public statement about IRAN — Israel",
+      "description": "Avg tone -12.5, 6 mentions.",
+      "lat": 31.5,
+      "lon": 34.75,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://punchng.com/cuba-slams-total-disregard-for-international-law-after-attacks-on-iran/"
+    },
+    {
+      "id": "gdelt-1340721022",
+      "date": "2027-01-02",
+      "title": "EGYPT expressed intent to cooperate with TEHRAN — Qatar",
+      "description": "Avg tone -4.3, 6 mentions.",
+      "lat": 25.5,
+      "lon": 51.25,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
+    },
+    {
+      "id": "gdelt-1340721025",
+      "date": "2027-01-02",
+      "title": "EGYPT held consultations with TEHRAN — Washington, District of Columbia, United States",
+      "description": "Avg tone -4.3, 6 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
+    },
+    {
+      "id": "gdelt-1340721028",
+      "date": "2027-01-02",
+      "title": "EGYPT held consultations with WASHINGTON — Washington, District of Columbia, United States",
+      "description": "Avg tone -4.3, 6 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
+    },
+    {
+      "id": "gdelt-1340721033",
+      "date": "2027-01-02",
+      "title": "EUROPEAN expressed intent to cooperate with PRESIDENT — Cyprus",
+      "description": "Avg tone 1.7, 6 mentions.",
+      "lat": 35,
+      "lon": 33,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://cyprus-mail.com/2027/01/02/eu-offers-unwavering-support-for-cyprus-kallas-convenes-eu-foreign-ministers"
+    },
+    {
+      "id": "gdelt-1340721061",
+      "date": "2027-01-02",
+      "title": "EMBASSY engaged in material cooperation with ARMENIAN — Armenia",
+      "description": "Avg tone 7.2, 6 mentions.",
+      "lat": 40,
+      "lon": 45,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.panorama.am/en/news/2027/01/02/Armenian-Embassy-Iran/3177038"
+    },
+    {
+      "id": "gdelt-1340721223",
+      "date": "2027-01-02",
+      "title": "ISRAEL engaged in material cooperation with IRAN — Washington, District of Columbia, United States",
+      "description": "Avg tone -1.5, 6 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://article.wn.com/view/2027/01/02/Israel_on_high_alert_as_Trump_weighs_strikes_on_Iran/"
+    },
+    {
+      "id": "gdelt-1340721243",
+      "date": "2027-01-02",
+      "title": "ITALY made an appeal to VILLAGE — Centuripe, Sicilia, Italy",
+      "description": "Avg tone 0.5, 6 mentions.",
+      "lat": 37.6167,
+      "lon": 14.7333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dailykos.com/stories/2027/1/2/800149730/community/new/"
+    },
+    {
+      "id": "gdelt-1340721325",
+      "date": "2027-01-02",
+      "title": "PAKISTAN held consultations with TEHRAN — Washington, District of Columbia, United States",
+      "description": "Avg tone -4.3, 6 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
+    },
+    {
+      "id": "gdelt-1340721358",
+      "date": "2027-01-02",
+      "title": "SAUDI ARABIA expressed intent to cooperate with TEHRAN — Qatar",
+      "description": "Avg tone -4.3, 6 mentions.",
+      "lat": 25.5,
+      "lon": 51.25,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
+    },
+    {
+      "id": "gdelt-1340721361",
+      "date": "2027-01-02",
+      "title": "SAUDI ARABIA held consultations with TEHRAN — Washington, District of Columbia, United States",
+      "description": "Avg tone -4.3, 6 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
+    },
+    {
+      "id": "gdelt-1340721368",
+      "date": "2027-01-02",
+      "title": "SAUDI ARABIA held consultations with WASHINGTON — Washington, District of Columbia, United States",
+      "description": "Avg tone -4.3, 6 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
+    },
+    {
+      "id": "gdelt-1340721386",
+      "date": "2027-01-02",
+      "title": "TURKEY expressed intent to cooperate with TEHRAN — Qatar",
+      "description": "Avg tone -4.3, 6 mentions.",
+      "lat": 25.5,
+      "lon": 51.25,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
+    },
+    {
+      "id": "gdelt-1340721389",
+      "date": "2027-01-02",
+      "title": "TURKEY held consultations with TEHRAN — Washington, District of Columbia, United States",
+      "description": "Avg tone -4.3, 6 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
+    },
+    {
+      "id": "gdelt-1340721394",
+      "date": "2027-01-02",
+      "title": "TURKEY held consultations with WASHINGTON — Washington, District of Columbia, United States",
+      "description": "Avg tone -4.3, 6 mentions.",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://reason.com/2027/01/02/trump-and-israel-restart-iran-and-iraq-wars/"
+    },
+    {
+      "id": "gdelt-1340720994",
+      "date": "2027-01-02",
+      "title": "CYPRUS expressed intent to cooperate — Finland",
+      "description": "Avg tone 1.7, 5 mentions.",
+      "lat": 64,
+      "lon": 26,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://cyprus-mail.com/2027/01/02/eu-offers-unwavering-support-for-cyprus-kallas-convenes-eu-foreign-ministers"
+    },
+    {
+      "id": "gdelt-1340721032",
+      "date": "2027-01-02",
+      "title": "EUROPE protested against — Madrid, Madrid, Spain",
+      "description": "Avg tone -6.6, 5 mentions.",
+      "lat": 40.4,
+      "lon": -3.68333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -6.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://truthout.org/articles/we-need-political-strikes-not-just-elections-to-win-in-2027/"
+    },
+    {
+      "id": "gdelt-1340721035",
+      "date": "2027-01-02",
+      "title": "EUROPE protested against WORKER — Madrid, Madrid, Spain",
+      "description": "Avg tone -6.6, 5 mentions.",
+      "lat": 40.4,
+      "lon": -3.68333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -6.5,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://truthout.org/articles/we-need-political-strikes-not-just-elections-to-win-in-2027/"
+    },
+    {
+      "id": "gdelt-1340721085",
+      "date": "2027-01-02",
+      "title": "PRESIDENT made an appeal to LEBANESE — Lebanon",
+      "description": "Avg tone -10.0, 5 mentions.",
+      "lat": 33.833333,
+      "lon": 35.833333,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://cyprus-mail.com/2027/01/02/lebanese-officials-say-country-should-avoid-new-war-in-message-meant-for-hezbollah"
+    },
+    {
+      "id": "gdelt-1340721136",
+      "date": "2027-01-02",
+      "title": "IRAN expressed intent to cooperate — Ankara, Ankara, Turkey",
+      "description": "Avg tone -3.7, 5 mentions.",
+      "lat": 39.9272,
+      "lon": 32.8644,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.dailysabah.com/politics/diplomacy/turkiye-offers-to-help-revive-diplomacy-amid-iran-conflict-fidan"
+    },
+    {
+      "id": "gdelt-1340721140",
+      "date": "2027-01-02",
+      "title": "IRAN assaulted TANKER — Tehran, Tehran, Iran",
+      "description": "Avg tone -4.3, 5 mentions.",
+      "lat": 35.75,
+      "lon": 51.5148,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.voanews.com/a/oil-prices-rise-as-middle-east-conflict-resumes/8243159.html"
+    },
+    {
+      "id": "gdelt-1340721466",
+      "date": "2027-01-02",
+      "title": "THE US engaged in diplomatic cooperation with IRAQI — Baghdad, Baghdad, Iraq",
+      "description": "Avg tone -3.2, 5 mentions.",
+      "lat": 33.3386,
+      "lon": 44.3939,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3.4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.islamicinvitationturkey.com/new-footage-shows-drone-attack-on-us-embassy-in/"
+    },
+    {
+      "id": "gdelt-1340720864",
+      "date": "2027-01-02",
+      "title": "CANADA assaulted — Canada",
+      "description": "Avg tone -12.7, 4 mentions.",
+      "lat": 60,
+      "lon": -96,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -9,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.cp24.com/news/entertainment/2027/01/02/kiefer-sutherland-faces-three-charges-in-alleged-assault-on-la-ride-share-driver/"
+    },
+    {
+      "id": "gdelt-1340720897",
+      "date": "2027-01-02",
+      "title": "NEW ZEALAND expressed intent to cooperate — New Plymouth, New Zealand (general), New Zealand",
+      "description": "Avg tone 4.1, 4 mentions.",
+      "lat": -39.0667,
+      "lon": 174.083,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.nzherald.co.nz/travel/nzs-best-beach-2027-taika-waititi-suzanne-paul-morgan-penn-jeremy-corbett-and-more-share-their-favourites/VNMCYKF7YNG6VCKMQVX656PRVY/"
+    },
+    {
+      "id": "gdelt-1340720913",
+      "date": "2027-01-02",
+      "title": "AFRICA made an appeal — Pretoria, Gauteng, South Africa",
+      "description": "Avg tone -0.9, 4 mentions.",
+      "lat": -25.7069,
+      "lon": 28.2294,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 3,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://cyprus-mail.com/2027/01/02/root-dismisses-suggestions-brook-is-scared-of-south-africa-pace-attack"
+    },
+    {
+      "id": "gdelt-1340720914",
+      "date": "2027-01-02",
+      "title": "AFRICA rejected — Pretoria, Gauteng, South Africa",
+      "description": "Avg tone -0.9, 4 mentions.",
+      "lat": -25.7069,
+      "lon": 28.2294,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://cyprus-mail.com/2027/01/02/root-dismisses-suggestions-brook-is-scared-of-south-africa-pace-attack"
+    },
+    {
+      "id": "gdelt-1340721034",
+      "date": "2027-01-02",
+      "title": "EUROPEAN expressed intent to cooperate with PRESIDENT — Cyprus",
+      "description": "Avg tone 1.7, 4 mentions.",
+      "lat": 35,
+      "lon": 33,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 4,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://cyprus-mail.com/2027/01/02/eu-offers-unwavering-support-for-cyprus-kallas-convenes-eu-foreign-ministers"
+    },
+    {
+      "id": "gdelt-1340721060",
+      "date": "2027-01-02",
+      "title": "EMBASSY engaged in material cooperation with ARMENIAN — Armenia",
+      "description": "Avg tone 7.2, 4 mentions.",
+      "lat": 40,
+      "lon": 45,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": 6,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://www.panorama.am/en/news/2027/01/02/Armenian-Embassy-Iran/3177038"
+    },
+    {
+      "id": "gdelt-1340721079",
+      "date": "2027-01-02",
+      "title": "PRESIDENT threatened IRANIAN — Ras Laffan, Al Khawr, Qatar",
+      "description": "Avg tone -4.5, 4 mentions.",
+      "lat": 25.9086,
+      "lon": 51.5783,
+      "severity": 3,
+      "lenses": [
+        "security"
+      ],
+      "goldstein": -7,
+      "sourceName": "GDELT",
+      "sourceUrl": "https://gcaptain.com/gulf-shipping-crisis-enters-dangerous-new-phase-as-u-s-resumes-iran-offensive/"
     },
     {
       "id": "us7000u7bn",
